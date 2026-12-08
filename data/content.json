@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:23:45-03:00",
+  "generated_at": "2026-12-08T09:38:08-03:00",
   "workbook_sha256": "0a8891f64c525ce69fa5122cffc2b6dc0351ad2f0e7a64d079872783c08fabbe",
   "map": [
     {
@@ -976,7 +976,7 @@
       "url": "media/publicacion-asistencia-2026.pdf",
       "cover": "media/publicacion-asistencia-2026.jpg",
       "status": "publicado",
-      "order": 1,
+      "order": 2,
       "updated_at": "2026-12-08T09:23:44-03:00"
     },
     {
@@ -991,7 +991,7 @@
       "url": "media/publicacion-biie-2026.pdf",
       "cover": "media/publicacion-biie-2026.jpg",
       "status": "publicado",
-      "order": 2,
+      "order": 1,
       "updated_at": "2026-12-08T09:23:45-03:00"
     },
     {

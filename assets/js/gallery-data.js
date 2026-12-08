@@ -58,5 +58,65 @@ window.SIGED_GALLERY = [
     "alt": "Vista de los asistentes a un encuentro de las Mesas SIGED",
     "width": 1200,
     "height": 675
+  },
+  {
+    "src": "assets/photos/encuentro-11.jpg",
+    "alt": "Intercambio durante una presentación en las Mesas SIGED",
+    "width": 1200,
+    "height": 672
+  },
+  {
+    "src": "assets/photos/encuentro-12.jpg",
+    "alt": "Participantes siguiendo una conversación de trabajo",
+    "width": 1200,
+    "height": 672
+  },
+  {
+    "src": "assets/photos/encuentro-13.jpg",
+    "alt": "Vista de una sesión de las Mesas SIGED",
+    "width": 1200,
+    "height": 665
+  },
+  {
+    "src": "assets/photos/encuentro-14.jpg",
+    "alt": "Intervención durante una sesión de trabajo",
+    "width": 1200,
+    "height": 665
+  },
+  {
+    "src": "assets/photos/encuentro-15.jpg",
+    "alt": "Participantes tomando notas durante el encuentro",
+    "width": 1200,
+    "height": 666
+  },
+  {
+    "src": "assets/photos/encuentro-16.jpg",
+    "alt": "Diálogo entre integrantes de la mesa",
+    "width": 1200,
+    "height": 672
+  },
+  {
+    "src": "assets/photos/encuentro-17.jpg",
+    "alt": "Participación en el intercambio de las Mesas SIGED",
+    "width": 1200,
+    "height": 646
+  },
+  {
+    "src": "assets/photos/encuentro-18.jpg",
+    "alt": "Conversación durante una reunión de trabajo",
+    "width": 1200,
+    "height": 672
+  },
+  {
+    "src": "assets/photos/encuentro-19.jpg",
+    "alt": "Participantes escuchando una exposición",
+    "width": 1200,
+    "height": 639
+  },
+  {
+    "src": "assets/photos/encuentro-20.jpg",
+    "alt": "Vista general de asistentes a una mesa de diálogo",
+    "width": 1200,
+    "height": 675
   }
 ];
