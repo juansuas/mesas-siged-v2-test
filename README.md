@@ -19,4 +19,4 @@ Incluye 24 jurisdicciones actualizadas desde el Excel suministrado en diciembre 
 
 Los documentos y enlaces institucionales conservan sus respectivas fuentes y autorías.
 
-El pie incluye un carrusel automático con veinte fotos seleccionadas de los encuentros. Tiene avance automático suave y un botón para pausarlo. El avance se pausa cuando el carrusel no está visible y respeta la preferencia de movimiento reducido. Los fondos y círculos decorativos por sección respetan la preferencia de movimiento reducido.
+El pie incluye un carrusel automático con veinte fotos seleccionadas de los encuentros. Las fotografías se mueven con una animación continua, sin scroll ni temporizadores. Incluye pausa y respeta la preferencia de movimiento reducido. Los fondos y círculos decorativos por sección respetan la preferencia de movimiento reducido.
