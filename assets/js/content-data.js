@@ -1,6 +1,6 @@
 window.SIGED_DATA = {
-  "generated_at": "2026-11-20T08:26:00-03:00",
-  "workbook_sha256": "6ca705fc03a8262a77079fb86e55bb07602cdd3fa2e3a730166c0a7b2a5ce133",
+  "generated_at": "2026-12-08T09:23:45-03:00",
+  "workbook_sha256": "0a8891f64c525ce69fa5122cffc2b6dc0351ad2f0e7a64d079872783c08fabbe",
   "map": [
     {
       "Código": "ARB",
@@ -13,9 +13,9 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones\nNivel educativo de padre, madre y/o tutor",
       "Perfiles": "Ministerio\nEquipo directivo",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
@@ -29,7 +29,7 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones\nNivel educativo de padre, madre y/o tutor",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores\nEstudiantes\nFamiliares",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
       "Fecha de referencia": "",
       "Observaciones": ""
@@ -38,16 +38,16 @@ window.SIGED_DATA = {
       "Código": "ARX",
       "Jurisdicción": "Córdoba",
       "Tipo de sistema": "SIGED",
-      "Nombre del sistema": "Gestión Educativa Córdoba",
+      "Nombre del sistema": "Gestión de Estudiantes",
       "Año de inicio": "2014",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "Unidades educativas\nEdificios escolares\nAulas\nEstudiantes\nDocentes",
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones Sanciones disciplinarias",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores\nEstudiantes",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
@@ -61,25 +61,25 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARE",
       "Jurisdicción": "Entre Ríos",
       "Tipo de sistema": "SIGED",
-      "Nombre del sistema": "Sistema de Administración y Gestión Educativa",
+      "Nombre del sistema": "Sistema de Administración de la Gestión Educativa",
       "Año de inicio": "2014",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "Unidades educativas\nEdificios escolares\nEstudiantes\nDocentes",
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones Sanciones disciplinarias\nNivel educativo de padre, madre y/o tutor",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores\nAsesores pedagógicos\nEquipos de orientación\nTutores\nEstudiantes\nFamiliares",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
@@ -93,9 +93,9 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones",
       "Perfiles": "Ministerio\nEquipo directivo",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
@@ -109,41 +109,41 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones Sanciones disciplinarias\nNivel educativo de padre, madre y/o tutor",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores\nEstudiantes\nFamiliares",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARN",
       "Jurisdicción": "Misiones",
       "Tipo de sistema": "SIGED",
-      "Nombre del sistema": "Sistema de Información y Gestión Educativa",
+      "Nombre del sistema": "Sistema de Información de Evaluación y Gestión Educativa",
       "Año de inicio": "2000",
       "Sectores de gestión": "Estatal",
       "Indicadores": "Unidades educativas\nEstudiantes\nDocentes",
       "Unidades de registro": "",
       "Variables": "Inasistencias",
       "Perfiles": "Ministerio\nEquipo directivo\nDocentes\nPreceptores",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARQ",
       "Jurisdicción": "Neuquén",
       "Tipo de sistema": "SIGED",
-      "Nombre del sistema": "Sistema Integral de Unidades Educativas",
+      "Nombre del sistema": "Sistema de Educación de Neuquén",
       "Año de inicio": "2001",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "Unidades educativas\nAulas\nEstudiantes\nDocentes",
       "Unidades de registro": "",
       "Variables": "Calificaciones",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nPreceptores",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
@@ -157,23 +157,23 @@ window.SIGED_DATA = {
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones Sanciones disciplinarias\nNivel educativo de padre, madre y/o tutor",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nDocentes\nPreceptores\nFamiliares",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARJ",
       "Jurisdicción": "San Juan",
       "Tipo de sistema": "SIGED",
-      "Nombre del sistema": "Sistema de Información y Gestión Educativa",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
       "Año de inicio": "2012",
       "Sectores de gestión": "Estatal",
       "Indicadores": "Edificios escolares",
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones Sanciones disciplinarias",
       "Perfiles": "Ministerio\nSupervisores\nEquipo directivo\nPreceptores",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
       "Fecha de referencia": "",
       "Observaciones": ""
@@ -182,140 +182,60 @@ window.SIGED_DATA = {
       "Código": "ARK",
       "Jurisdicción": "Catamarca",
       "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
+      "Año de inicio": "2022",
+      "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "Estudiantes (con validaciones de RENAPER y SINTyS)",
       "Unidades de registro": "",
       "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
       "Perfiles": "",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARU",
       "Jurisdicción": "Chubut",
       "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
+      "Nombre del sistema": "Sistema de Gestión Educativa (LUAN)",
+      "Año de inicio": "2013",
+      "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
       "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
       "Perfiles": "",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARY",
       "Jurisdicción": "Jujuy",
       "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
+      "Año de inicio": "2022",
+      "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
       "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
       "Perfiles": "",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARF",
       "Jurisdicción": "La Rioja",
       "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
-      "Indicadores": "",
-      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
-      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
-      "Perfiles": "",
-      "Niveles de enseñanza": "",
-      "Fuente": "",
-      "Fecha de referencia": "",
-      "Observaciones": ""
-    },
-    {
-      "Código": "ARA",
-      "Jurisdicción": "Salta",
-      "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
-      "Indicadores": "",
-      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
-      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
-      "Perfiles": "",
-      "Niveles de enseñanza": "",
-      "Fuente": "",
-      "Fecha de referencia": "",
-      "Observaciones": ""
-    },
-    {
-      "Código": "ARZ",
-      "Jurisdicción": "Santa Cruz",
-      "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
-      "Indicadores": "",
-      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
-      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
-      "Perfiles": "",
-      "Niveles de enseñanza": "",
-      "Fuente": "",
-      "Fecha de referencia": "",
-      "Observaciones": ""
-    },
-    {
-      "Código": "ARG",
-      "Jurisdicción": "Santiago del Estero",
-      "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
-      "Indicadores": "",
-      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
-      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
-      "Perfiles": "",
-      "Niveles de enseñanza": "",
-      "Fuente": "",
-      "Fecha de referencia": "",
-      "Observaciones": ""
-    },
-    {
-      "Código": "ARV",
-      "Jurisdicción": "Tierra del Fuego",
-      "Tipo de sistema": "SInIDE Gestión Escolar",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
-      "Indicadores": "",
-      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
-      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
-      "Perfiles": "",
-      "Niveles de enseñanza": "",
-      "Fuente": "",
-      "Fecha de referencia": "",
-      "Observaciones": ""
-    },
-    {
-      "Código": "ARH",
-      "Jurisdicción": "Chaco",
-      "Tipo de sistema": "Propio",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
+      "Año de inicio": "2022",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
-      "Unidades de registro": "",
-      "Variables": "",
+      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
+      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
       "Perfiles": "",
       "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
@@ -323,11 +243,91 @@ window.SIGED_DATA = {
       "Observaciones": ""
     },
     {
+      "Código": "ARA",
+      "Jurisdicción": "Salta",
+      "Tipo de sistema": "SGE",
+      "Nombre del sistema": "Sistema de Gestión escolar",
+      "Año de inicio": "2022",
+      "Sectores de gestión": "Estatal\nPrivado",
+      "Indicadores": "",
+      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
+      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
+      "Perfiles": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
+      "Fuente": "",
+      "Fecha de referencia": "2026-12-01",
+      "Observaciones": ""
+    },
+    {
+      "Código": "ARZ",
+      "Jurisdicción": "Santa Cruz",
+      "Tipo de sistema": "SIIE",
+      "Nombre del sistema": "Sistema Integrado de Información Educativa",
+      "Año de inicio": "2022",
+      "Sectores de gestión": "Estatal\nPrivado",
+      "Indicadores": "",
+      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
+      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
+      "Perfiles": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
+      "Fuente": "",
+      "Fecha de referencia": "2026-12-01",
+      "Observaciones": ""
+    },
+    {
+      "Código": "ARG",
+      "Jurisdicción": "Santiago del Estero",
+      "Tipo de sistema": "SInIDE Gestión Escolar",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
+      "Año de inicio": "2012",
+      "Sectores de gestión": "Estatal\nPrivado",
+      "Indicadores": "",
+      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
+      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
+      "Perfiles": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
+      "Fuente": "",
+      "Fecha de referencia": "2026-12-01",
+      "Observaciones": ""
+    },
+    {
+      "Código": "ARV",
+      "Jurisdicción": "Tierra del Fuego",
+      "Tipo de sistema": "SInIDE Gestión Escolar",
+      "Nombre del sistema": "Sistema de Información de Trayectorias Escolares",
+      "Año de inicio": "2022",
+      "Sectores de gestión": "Estatal\nPrivado",
+      "Indicadores": "",
+      "Unidades de registro": "Estudiantes (con validaciones de RENAPER y SINTyS)",
+      "Variables": "Inasistencias\nCalificaciones\nBoletines\nTitulaciones\nPases\nCajas curriculares\nCertificados",
+      "Perfiles": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
+      "Fuente": "",
+      "Fecha de referencia": "2026-12-01",
+      "Observaciones": ""
+    },
+    {
+      "Código": "ARH",
+      "Jurisdicción": "Chaco",
+      "Tipo de sistema": "Propio",
+      "Nombre del sistema": "Sistema de Gestión Educativa (Plataforma ELE)\nSistema de Gestión Educativa (SIIE Chaco)",
+      "Año de inicio": "ELE - 2020\nSIIE - 2012",
+      "Sectores de gestión": "Estatal\nPrivado",
+      "Indicadores": "",
+      "Unidades de registro": "",
+      "Variables": "",
+      "Perfiles": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
+      "Fuente": "",
+      "Fecha de referencia": "2026-12-01",
+      "Observaciones": ""
+    },
+    {
       "Código": "ARP",
       "Jurisdicción": "Formosa",
       "Tipo de sistema": "Propio",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
+      "Nombre del sistema": "Sistema de Información Educativa",
+      "Año de inicio": "2018",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "",
@@ -341,9 +341,9 @@ window.SIGED_DATA = {
     {
       "Código": "ARD",
       "Jurisdicción": "San Luis",
-      "Tipo de sistema": "Propio",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
+      "Tipo de sistema": "SINIDE SGE",
+      "Nombre del sistema": "Sistema de Gestión Educativa",
+      "Año de inicio": "2018",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "",
@@ -351,15 +351,15 @@ window.SIGED_DATA = {
       "Perfiles": "",
       "Niveles de enseñanza": "Inicial\nPrimario\nSecundario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ARS",
       "Jurisdicción": "Santa Fe",
-      "Tipo de sistema": "Propio",
-      "Nombre del sistema": "",
-      "Año de inicio": "",
+      "Tipo de sistema": "Sigae",
+      "Nombre del sistema": "Sistema de Gestión Escolar - SIGAE WEB",
+      "Año de inicio": "2009",
       "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "",
@@ -367,23 +367,23 @@ window.SIGED_DATA = {
       "Perfiles": "",
       "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     },
     {
       "Código": "ART",
       "Jurisdicción": "Tucumán",
-      "Tipo de sistema": "Sin información",
-      "Nombre del sistema": "Sin información",
-      "Año de inicio": "",
-      "Sectores de gestión": "",
+      "Tipo de sistema": "SGE",
+      "Nombre del sistema": "Sistema de Gestión Escolar",
+      "Año de inicio": "2026",
+      "Sectores de gestión": "Estatal\nPrivado",
       "Indicadores": "",
       "Unidades de registro": "",
       "Variables": "",
       "Perfiles": "",
-      "Niveles de enseñanza": "",
+      "Niveles de enseñanza": "Inicial\nPrimario\nSecundario\nSuperior No Universitario",
       "Fuente": "",
-      "Fecha de referencia": "",
+      "Fecha de referencia": "2026-12-01",
       "Observaciones": ""
     }
   ],
@@ -627,7 +627,7 @@ window.SIGED_DATA = {
       "url": "https://www.unicef.org/argentina/informes/unicef-oei-sistema-integral-de-informacion-digital-educativa-sinide",
       "cover": "pdf/sinIDE.png",
       "status": "publicado",
-      "order": 1
+      "order": 4
     },
     {
       "id": "publicacion-02",
@@ -641,7 +641,7 @@ window.SIGED_DATA = {
       "url": "https://oei.int/oficinas/argentina/publicaciones/documento-hacia-el-fortalecimiento-de-un-sistema-nacional-de-informacion-educativa-en-clave-nominalizada/",
       "cover": "pdf/normativos.png",
       "status": "publicado",
-      "order": 2
+      "order": 5
     },
     {
       "id": "publicacion-03",
@@ -655,7 +655,7 @@ window.SIGED_DATA = {
       "url": "https://www.cippec.org/publicacion/metodologia-para-el-desarrollo-de-un-sat-provincial-y-la-planificacion-de-su-implementacion/",
       "cover": "pdf/dt-228.png",
       "status": "publicado",
-      "order": 3
+      "order": 6
     },
     {
       "id": "publicacion-04",
@@ -669,7 +669,7 @@ window.SIGED_DATA = {
       "url": "https://publications.iadb.org/es/los-sistemas-de-informacion-y-gestion-educativa-siged-de-america-latina-y-el-caribe-la-ruta-hacia",
       "cover": "pdf/estudiobid.png",
       "status": "publicado",
-      "order": 4
+      "order": 7
     },
     {
       "id": "publicacion-05",
@@ -683,7 +683,7 @@ window.SIGED_DATA = {
       "url": "pdf/GT01_02_Montes_Fuentes GT Estadísticas V Coloquio.pdf",
       "cover": "pdf/gt01.png",
       "status": "publicado",
-      "order": 5
+      "order": 8
     },
     {
       "id": "publicacion-06",
@@ -697,7 +697,7 @@ window.SIGED_DATA = {
       "url": "pdf/GT01_03_ALVAREZ TORANZOS GT usos de la información SAIE 2024.pdf",
       "cover": "pdf/gt01_3.png",
       "status": "publicado",
-      "order": 6
+      "order": 9
     },
     {
       "id": "publicacion-07",
@@ -711,7 +711,7 @@ window.SIGED_DATA = {
       "url": "https://www.buenosaires.iiep.unesco.org/es/publicaciones/uso-de-los-sistemas-de-informacion-en-el-planeamiento-y-gestion-de-politicas",
       "cover": "pdf/usosDaniel.jpg",
       "status": "publicado",
-      "order": 7
+      "order": 10
     },
     {
       "id": "publicacion-08",
@@ -725,7 +725,7 @@ window.SIGED_DATA = {
       "url": "https://unesdoc.unesco.org/ark:/48223/pf0000385439",
       "cover": "pdf/usosNancyMontes.jpeg",
       "status": "publicado",
-      "order": 8
+      "order": 11
     },
     {
       "id": "publicacion-09",
@@ -739,7 +739,7 @@ window.SIGED_DATA = {
       "url": "https://unesdoc.unesco.org/ark:/48223/pf0000389743_spa",
       "cover": "pdf/policibrief.png",
       "status": "publicado",
-      "order": 9
+      "order": 12
     },
     {
       "id": "publicacion-10",
@@ -753,7 +753,7 @@ window.SIGED_DATA = {
       "url": "https://www.cippec.org/wp-content/uploads/2024/05/EDU-Sistemas-de-proteccion-de-trayectorias-educativas-en-Argentina.pdf",
       "cover": "pdf/sistemasproteccion.png",
       "status": "publicado",
-      "order": 10
+      "order": 13
     },
     {
       "id": "publicacion-11",
@@ -767,7 +767,7 @@ window.SIGED_DATA = {
       "url": "https://publications.iadb.org/es/camino-hacia-la-inclusion-educativa-4-pasos-para-la-construccion-de-sistemas-de-proteccion-de",
       "cover": "pdf/paso1.png",
       "status": "publicado",
-      "order": 11
+      "order": 14
     },
     {
       "id": "publicacion-12",
@@ -781,7 +781,7 @@ window.SIGED_DATA = {
       "url": "https://publications.iadb.org/es/publications/spanish/viewer/Camino-hacia-la-inclusion-educativa-4-pasos-para-la-construccion-de-sistemas-de-proteccion-de-trayectorias-Paso-2-como-disenar-sistemas-de-alerta-temprana.pdf",
       "cover": "pdf/paso2.png",
       "status": "publicado",
-      "order": 12
+      "order": 15
     },
     {
       "id": "publicacion-13",
@@ -795,7 +795,7 @@ window.SIGED_DATA = {
       "url": "https://publications.iadb.org/es/camino-hacia-la-inclusion-educativa-paso-3-intervenciones-oportunas-para-proteger-las-trayectorias",
       "cover": "pdf/paso3.png",
       "status": "publicado",
-      "order": 13
+      "order": 16
     },
     {
       "id": "publicacion-14",
@@ -809,7 +809,7 @@ window.SIGED_DATA = {
       "url": "pdf/Camino-hacia-la-inclusion-educativa-4.pdf",
       "cover": "pdf/paso4.png",
       "status": "publicado",
-      "order": 14
+      "order": 17
     },
     {
       "id": "mesa-01",
@@ -911,10 +911,13 @@ window.SIGED_DATA = {
       "summary": "Producción de información y usos de SIGED y SAT que tengan como destinatario a equipos territoriales y de supervisión/inspección escolar.\nTandil",
       "topic": "Mesas de diálogo",
       "section": "mesas",
-      "url": "",
+      "url": "media/mesa-07-agenda-2024.pdf",
       "cover": "",
       "status": "publicado",
-      "order": 7
+      "order": 7,
+      "link_label": "Consultar agenda",
+      "document_kind": "agenda",
+      "updated_at": "2026-12-08T09:23:45-03:00"
     },
     {
       "id": "mesa-08",
@@ -960,6 +963,83 @@ window.SIGED_DATA = {
       "cover": "",
       "status": "publicado",
       "order": 10
+    },
+    {
+      "id": "publicacion-asistencia-2026",
+      "title": "Asistencia escolar y políticas para el sostenimiento de trayectorias",
+      "author": "Juan Suasnábar; Tamara Vinacur; Silvina Alegre",
+      "institution": "BID",
+      "year": 2026,
+      "summary": "",
+      "topic": "Asistencia escolar y trayectorias educativas",
+      "section": "publicaciones",
+      "url": "media/publicacion-asistencia-2026.pdf",
+      "cover": "media/publicacion-asistencia-2026.jpg",
+      "status": "publicado",
+      "order": 1,
+      "updated_at": "2026-12-08T09:23:44-03:00"
+    },
+    {
+      "id": "publicacion-biie-2026",
+      "title": "Banco de indicadores e índices sobre estudiantes basado en sistemas nominales (BIIE-SIGED)",
+      "author": "Nancy Montes; Martín Scasso",
+      "institution": "OEI",
+      "year": 2026,
+      "summary": "",
+      "topic": "Indicadores e índices educativos",
+      "section": "publicaciones",
+      "url": "media/publicacion-biie-2026.pdf",
+      "cover": "media/publicacion-biie-2026.jpg",
+      "status": "publicado",
+      "order": 2,
+      "updated_at": "2026-12-08T09:23:45-03:00"
+    },
+    {
+      "id": "publicacion-interoperabilidad-2026",
+      "title": "Marco conceptual para la interoperabilidad en los sistemas de información educativa en América Latina y el Caribe: fundamentos, estrategias y condiciones habilitantes",
+      "author": "Javier Eusebio; Marcelo Pérez Alfaro; Tamara Vinacur",
+      "institution": "BID",
+      "year": 2026,
+      "summary": "",
+      "topic": "Interoperabilidad y sistemas de información educativa",
+      "section": "publicaciones",
+      "url": "media/publicacion-interoperabilidad-2026.pdf",
+      "cover": "media/publicacion-interoperabilidad-2026.jpg",
+      "status": "publicado",
+      "order": 3,
+      "updated_at": "2026-12-08T09:23:45-03:00"
+    },
+    {
+      "id": "mesa-12",
+      "title": "Duodécima mesa",
+      "date": "18 ago 2026",
+      "year": 2026,
+      "order": 12,
+      "summary": "Interoperabilidad en los Sistemas de Información Educativa: precisiones conceptuales, horizonte y recorridos.\nSede: BID",
+      "author": "",
+      "institution": "",
+      "topic": "Mesas de diálogo",
+      "section": "mesas",
+      "url": "media/mesa-12.pdf",
+      "cover": "",
+      "status": "publicado",
+      "updated_at": "2026-12-08T09:23:45-03:00"
+    },
+    {
+      "id": "mesa-11",
+      "title": "Undécima mesa",
+      "date": "7 may 2026",
+      "year": 2026,
+      "order": 11,
+      "summary": "Herramientas para el planeamiento frente a los escenarios de descenso de la natalidad y sus impactos en las ofertas educativas.\nSede: FLACSO Argentina",
+      "author": "",
+      "institution": "",
+      "topic": "Mesas de diálogo",
+      "section": "mesas",
+      "url": "media/mesa-11.pdf",
+      "cover": "",
+      "status": "publicado",
+      "updated_at": "2026-12-08T09:23:45-03:00"
     }
   ],
   "svg": "\u003csvg style='background:none;transform:translateX(-0%);' fill=\"#6f9c76aa\" height=\"100%\" stroke=\"#efefef\" stroke-linecap=\"round\"\n        stroke-linejoin=\"round\" stroke-width=\"1\" viewBox=\"0 0 1000 1000\" width=\"100%\"\n        xmlns=\"http://www.w3.org/2000/svg\">\n         \u003cg id=\"features\">\n            \u003cpath\n                d=\"M607.1 332.7l-1.1 0.2-1.9 0.8-1 0-0.8-0.4-2.2-2-0.3-0.1-1-0.3-0.4-0.2-1.2-1-1.5-0.9-0.3-0.3-0.4-0.2-0.6-0.1-2.1 0-0.2 0-0.1-0.2-0.1-0.2-0.1-0.1-0.2-0.2-0.1-0.1-0.2 0-0.1 0.1-0.1 0-0.1 0.1-0.2-0.1-0.1-0.1-0.1-0.2-0.1 0-0.1-0.2 0-0.7 0-0.3-0.2-0.4-0.1 0-0.2 0-0.3 0.1-0.1 0-0.1 0.3-0.1 0-1.8 0-1-0.5-0.8-1-0.9-0.6-1.1 0.4-0.6 0.2-0.7-0.2-2.8-1.5-0.3-0.3-0.8-1.2-0.3-0.4-0.4-0.2-1-0.6-0.4 0-0.4-0.2-3.5-2.5-2.7-2.8-1-0.6-0.6-0.3-0.5-0.5-0.1-0.1-0.2-0.5-0.4-0.4-0.2-0.2-0.2-0.1-0.3-0.1-0.3-0.2-1.3-0.9-1.2-1.5-0.1-0.2-0.5-1.7-0.1-0.2-0.1-0.1-0.2-0.2-0.1 0-0.4-0.6-1.1-2.3-0.3-0.9-0.1-1-0.2-2.2-0.1-0.5-0.3-0.4-0.7-1.2-0.2-0.4 0-0.4 0.1-0.5 0.6-1.6 0.1-0.5 0.1-0.5-0.2-1.5 0.1-0.5 0.1-0.5 0.4-1.5 0.1-0.4 0-0.6-0.2-1.4 0.1-0.5 0.1-0.4 0.7-1.2 0.1-0.5-0.1-0.5-0.2-0.5-0.6-0.8-0.2-0.6-0.1-0.6 0-0.6 0.2-0.5 0.6-0.8 0.2-0.4 0-0.2 0.1-0.8 0.3-0.7 0-0.4 0-0.3 0-0.1 0.1 0-0.1-0.2 0-0.2 0-0.2 0.1-0.2 0.2-0.2 0.1 0 0.6-0.2 0.4 0 0.4 0 1.5 0 0.4-0.1 0.4-0.1 0.4-0.2 0.4-0.2 0.7-0.6 0.6-0.7 1.1-1.6 0.5-0.6 0.3-0.4 0.1-0.2 0.3-0.3 0.3-0.2 0.1 0 0.2-0.4 0.2-0.2 0.1-0.1 0.2-0.1 0.3-0.1 0.1 0 0.1-0.2 0.4-0.7 0.9-1.1 0.1-0.3 0.1 0 0.6-2.1 0.2-0.3 0.8-0.7 0.3-0.3 1.3-2.4 1.2-1.8 0.8-1.5 1-1.3 0.4-0.8 1.1-1.5 1.2-2.2 0.2-0.5 0.1-1.4 0.1-0.4 0.4-1.2 0-0.4 0-1.4 0.2-0.9 0-0.4-0.1-0.4-0.5-1.1-0.2-0.4-0.2-1.1 1.7-0.1 0.3 0 1.3-0.6 0.1 0 0.1 0 0.1 0 0.5 0.2 0.2 0 1.4-0.3 1.1 0.2 1.9 0.7 1.6-0.9 0.4-0.3 0.2-0.3 0.8-0.7 1.1-0.7 0.5-0.3 0.3-0.1 0.7 0.1 1.2 0.3 0.6 0.1 0.2 0 1.7-0.3 0.4-0.2 0.4-0.2 2.6-1.1 0.6 0 0.3 0 0.3 0.1 0.2 0.1 0.5 0.4 0.1 0.1 0.2 0.1 0.5 0 0.9 0 4 1.1 0.7 0.5 0.2 0.3 0 0.2 0.2 0.5 0.3 0.5 0.5 0.6 1.2 1.2 0.9 0.8 0.3 0.4 0.1 0.4 0.1 1.1 0.2 0.5 0.8 1.6 0.2 0.4 2.4 2.5 1.1 0.9 0.2 0 0.1 0.7 0.1 0.4 0.1 0.6 0 1 0 0.2-0.2 0.6-0.1 0.4-0.2 0.1-0.5-0.1-0.9 0.3-0.4 0.2-0.1 0.5 0.1 0.2 0.9 1.3 0.1 1.2-0.3 0.8-0.6 0.8-0.2 1.1 0.1 1 0 0.7-0.2 0.2-0.4 1-0.2 0.1-0.3 0.3-0.2 0.1-0.2 0.5-0.1 1.1-0.2 0.5-0.3 0.3-0.8 0.5-0.4 0.3-0.2 0.7 0.5 0.7 0.2 0.1 0.6 0.5 0.5 0.7 0.2 1-0.2 1.1-1.3 3.8-0.2 0.3-0.5 0.2-1 0.2-0.4 0.2-0.3 0.3-0.6 0.6-0.2 0.5 0.3 0.5 0.7 0.7 0.2 0.8 0 1.1 0 1.1-0.2 0.9-0.5 0.8-0.1 0.5 0.2 0.5 1.4 1.9 0.2 0.7-0.1 0.7-1.3 2-0.5 1-0.2 0.3 0 0.1 0-0.1-0.4 1.1-0.1 1.1 0.3 3 0.3 1.7 0.3 2.5 0.2 0.5 0.6 0.9 0.1 0.4-0.1 0.5-0.3 0.9-0.1 0.6 0.3 1.1 0 0.6-0.2 0.3-0.8 0.7-0.2 0-0.5 0.1-0.3 0-2.9-0.5-0.7 0.4-0.1 0.1-0.2 0.2 0 0.2 0.4 0.2 0 0.2-0.1 0.3 0 0.2-0.1 0.5-0.2 1.1 0 0.5 0.3 1.1 0.1 0.6-0.2 0.2-0.4 0.2-0.4 0.5-0.6 0.8-0.3 0.9-0.4 1.1-0.2 1.1-0.1 1 0.2 1.1-0.1 0.3-0.2 0.5-0.1 1.8 0 0.6 0.1 1 0.4 0.8 1.1 1.6 0.2 0.4 0.1 0.5 0.1 1.1 0.2 1.4 0 0.3-0.1 0.3 0 0.1z\"\n                id=\"ARE\" name=\"Entre Ríos\">\n            \u003c/path>\n            \u003cpath\n                d=\"M398.9 121.6l0.1-0.1 0.4-0.2 0.3 0 0.4 0.1 0.4 0 0.5-0.1 0.4-0.2 0.2-0.3 0-0.5-0.4-0.6-0.7-0.6-0.5-0.6 0.1-0.9 0.1-0.2-0.1-0.2-0.1-0.1-0.1-0.2-0.1-0.1-0.2-0.2-0.1-0.1 0-0.1 0-0.1 0.1-0.1-0.2-0.3-0.1-0.2-0.2-0.1-0.4 0-0.2-0.1-0.5-0.3-0.2-0.2-0.1-0.2-0.4-1.2-0.1-0.4 0.2-0.5 1-2.1 0.3-0.8 0-0.3 0.1-0.4 0.2-0.2 0.2-0.1 0.4 0.6 0.3 0.1 0.1-0.4 0.2-0.7 0.8-1.8 0.4-0.2 0.3 0 0.4 0.2 0.4-0.1 0.2-0.2 0.8-1.3 0.2-0.6 0.1-0.2 0.4-0.2 0.7-0.3 1-0.5 1-0.4 1.1-0.4 1-0.5 2.6-1.1 2.6-1.2 2.6-1.2 2.6-1.1 0.2-0.1 0.4-0.2 0.4-0.1 0.2-0.1 0.8-0.3 1-0.6 0.5-0.7 0.4-1.5 0.7-2.2 0.7-2.3 0.5 0.5 0.2 0.1 0.1 0.1 0.6 0.2 0.1 0.1 0.1 0.1 0.4 0.6 0.1 0.1 0.1 0 0.3 0.1 0.1 0.1 0.5 0 0.2 0.1 0.1 0 0.2 0.1 0.1 0.2 0.6 0.7 0.9 0.9 0.1 0.1 0.1 0.4 0.1 0.2 0.1 0.1 0.1 0 0.2 0.1 0.2 0 0.1 0 0.1 0.1 0.1 0.2 0.1 0.3 0.1 0.1 0 0.1 0.7 0.7 0.4 0.6 0.2 0.2 0.3 0.2 1.7 0.7 0.1 0.1 0.8 0.8 0.7 1.1 0.5 0.4 0.6 0.4 0.8 0.4 0.8 0.2 1.3-0.1 0.7-0.4 1.1-1.5 0.1-0.1 0.4 0 0.1-0.2 0.2-0.3 0-0.7 0.2-0.4 0.1-0.3 0.2-0.2 0.1-0.3 0-0.7 0-0.9 0.2-2.3 0.1-2-0.1-1.3-0.1-0.7-0.7-1.5 0-0.3-0.5-1.3-0.1-0.2 0-0.7 0.1-0.6 0.5-2.3 0.1-0.1 0.1-0.2 0.1-0.1 0.1 0 0.2-0.1 0.2 0 0.2 0.1 1 0.5 0.5-0.1 0.6 0.5 0.4 0.2 0.2 0 0.3-0.1 0.1 0 0.1 0.1 0.1 0 3 1.8 0.6 0.6 0.1 0.2 0.1 0.2 0 0.1 0 0.3-0.1 0.8 0 0.4 0.1 1.1-0.2 0.5 0 0.2 0.2 0.4 0 0.2 0 0.1-0.4 0.3 0 0.1-0.2 0.5-0.1 0.1 0 0.2-0.1 1.6 0 0.1 0.1 0.1 0.1 0.1 0.1 0 0.1 0.1 0 0.4 0.1 0.1 0 0.1 0.1 0 0.1 0.1 0 0.1 0 0.2-0.2 0.2 0 0.2 0 0.3 0.4 0.5 0.2 0.3 0.2 0.3 0.1 0.1 0.1 0 0.2 0 0.1 0 0.1-0.1 0.1-0.1 0.1-0.1 0.1 0 0.1-0.1 0.1 0 0.2 0.1 0.2 0.1 0.2 0.1 0.8 0.8 0.2 0.3 0.1 0 1 0.5 0.4 0.4 0.1 0.8-0.1 0.9 0.2 0.5 0.7 1.2 2.1 2.8 0.4 0.8 0.2 0.4 0.1 0.1 0.2 0.1 0.7 0.4 0.2 0.1 0.2-0.1 0.2 0 0.2-0.2 0.1 0 0.1 0 0.1 0 0.1 0 0.2 0.1 0.2 0.1 0.5 0.5 0.2 0.2 0.5 0.1 0.5 0 0.1 0.1 0.3 0 0.9 0.5 0.8 0.2 0.5-0.1 0.3-0.1 0.5-0.3 0.8-0.6 0.1 0 0.1 0 0.1 0.1 0.1 0.2 0.1 0.2 0 0.1 0.1 0.1 1.7 1.4 0.7 0.5 2 0.7 0.3 0 0.1 0 0.1 0 0.1 0 0.1-0.1 0.9-2.3 0.3-0.5 0.3-0.3 0.3 0 3.9 3.6 0.2 0 0.1-0.1 0.2-0.1 0.1-0.2 0.1-0.3 0.2-0.5 0.2-0.5 0.3-0.3 1.2-1.1 1-0.2 0.1-0.1 0.1-0.1 0.3-0.5 0.1-0.1 0.1-0.1 0.2-0.1 0.2-0.1 0.4 0 0.1 0 0.1 0 0.3-0.1 0.4 0 0.1 0 0.1 0 0.2-0.1 0.1 0 0.3-0.3 0.6-0.6 1.2-1.7 0.7-1.3 0.3-1 0.1-0.3-0.5-14.6 0-0.3-0.1-0.3-0.4-0.1-0.3 0-2.6-0.1-0.2 0-0.2 0.1-0.2 0.3-0.4 0.4-0.1 0.2-0.2 1-0.1 0.2-0.5 0.4-0.5-0.4-0.2-0.2-0.1-0.1 0-0.1-0.5-0.5-0.3-0.6-0.1 0-0.4-0.4-0.3-0.3-0.7-0.3-0.8-0.2-0.2-0.1 0-0.1-0.1 0-0.2-0.3-0.2-0.1-0.1 0-0.3 0-0.4 0.1-0.9 0.1-0.1 0.1-0.2 0.1-0.4 0.4-0.1 0.1-0.1 0-0.1 0.1-0.1 0.1-0.4 0-0.6-0.1-0.3-0.1-0.2 0-0.1 0-0.1-0.1-0.1-0.3 0-0.7-0.1-0.2-0.1-0.2-0.7-1.4-0.2-0.7-0.4-0.6-0.2-0.2-0.7-0.4-0.1 0-0.5-0.1-0.1-0.1 0-0.1-0.1-0.1-0.1-0.1 0-0.1 0-0.1 0-0.3 0.1-0.3 0.3-1.4 0.3-2 0-0.6 0-0.1-0.1-0.2-0.1-0.2-0.1-0.2-0.4-0.3-0.2-0.2-0.1-0.1-0.6 0-1.7-0.1-0.3 0-0.2-0.1-0.5-0.4-0.2-0.3-0.1-0.1-0.1-0.2-0.4-1.5-0.1-0.2-0.2-0.3 0-0.1-0.3-2.1 0-0.1-0.1-0.3 0-0.2 0-0.6 0-0.3 0.1-0.4 0.4-0.6-0.1-0.2-0.7-0.7-0.2-0.1-0.3 0.1-0.2 0-0.1 0-0.1-0.2 0.2-1-0.1-0.5 0.1-0.2 0-0.2 0.5-0.9 0.1-0.4 0.1-0.3 0.6-1.4 0.2-0.3 0.1-0.1 0.3-0.6 0.1-0.1 0-0.2 0-1.3 0.1-0.7 0.2-0.9 0.1-0.3 0.2-0.4 0.3-0.4 0.1-0.3 0-0.5 3.5 0 3.9 0.9 1.5 0.8 0.8 0.2 0.2 0 0.4-0.2 0.1 0 0.2 0 0.4 0.1 0.4 0.3 0.5 0.2 0.4 0.1 0.2 0.2 0.6 0.6 0.1 0.3 0.2 0.5 0 0.3-0.1 0.3-0.3 0.4-0.2 0.5 0.3 0.4 0.4 0.3 0.3 0.2 0 0.3-0.1 0.4 0 0.2 0.1 0.2 0.4 0.2 0 0.2 0.2 0.5 0.3 0.4 1.1 1.1 0 0.4-0.2 0.2-0.2 0.2 0 0.3-0.1 0.2-0.1 0.4 0 0.3 0.1 0.3 0.1 0.1 0.2 0.1 0.2 0.2 0.5 1.2 0.3 0.1 0.4 0.3 0.3 0.5 0.1 0.6-0.2 0.5 0.3 0.3 0 1.1 0.4 0.1 0-0.2 0.5-1.8 0.2-0.4 0-1.6 0.9-3.4 0.3-0.5 1-1 0.5-0.8 1.6-4 0.1-0.2 0.5-0.2 0.1-0.3 0.7-1.6 0.3-1.3 0.2-0.3 0.1-0.1 0.1-0.1 0.2 0 0.1-0.2 0.1-0.2 0.1-0.4 0.2-0.5 0-0.1 0.1-0.1 0.3-0.1 0.5-0.2 1.9 0.2 0.5 0.2 0.8 0.7 0.2 0.1 1-0.8 0.3-0.2 0.8-0.1 6.6 0 6.5 0 3-0.1 0.9 0.1 0.3 0.1 0.1 0.2 0.1 0.9 0 0.2 0 0.2 0.1 0.2 0 0.7 0.2 0.4 0.3 0.3 0.9 0.5 0.9 0.7 0.3 0.2 0.1 0.2 0 0.2 0 0.2 0.2 0.1 0.2 0 0.2 0.1 0.2 0.1 0.1 0.2-0.2 0 0.1 0.3 0 0.2-0.2 0.2 0 0.2 0.1 0.2 0.3 0.2 0.3 0.1 0.2 0 0.5 0.1 0.4 0.3 0.5 0.7 0.2 0.1 0.8 0.3 0.2 0.1 0.2 0.3 0.3 0.4 1.5 1 0.4 0.2 0.1 0 0.1 24.4 0 12.8 0.1 6.4-15.7 20.5-6.4 8.2-10.9-0.2-0.7-0.2-4-1.3-0.8-0.1-0.4 0.5-4.4 9.8-0.1 0.4-0.1 0.2 0 0.8 0 0.2-0.2 0.4-0.7 1.5-0.1 0.1-0.1 0.8-4.4 0.1-0.3 0-1.1-0.3-0.7 0.1-1 0.4-0.2 0.1-0.4 0.4-0.4 0.3-0.1 0-0.2 0.1-0.3 0-0.1 0.1-0.3-0.1-0.4-0.1-0.7-0.3-0.4-0.3-0.4-0.1-0.2 0-0.3 0.1-4-1.6-0.3-0.2-0.1-0.3-0.2-0.3-0.1-0.6-0.3-0.6-0.1-0.1-0.1 0-0.1-0.1-0.2 0-0.2 0.1-0.6 0.2-1.1 0.6-0.1 0.1-0.1 0-0.3 0-2-0.5-0.3 0-0.5 0.1-1-0.3-0.1-0.1-0.5-0.2-0.1-0.1-0.1 0-0.2 0.1-0.1 0.1 0 0.1-0.1 0.3 0 0.3 0 0.9 0 0.5-0.2 0.4-0.1 0.5 0 0.3 0 0.8 0 0.2 0 0.1 0 0.1-0.1 0.2-0.1 0.1-0.1 0.1-0.1 0.1-0.2 0.1-0.7-0.1-6.1-1-0.8-0.5-0.6-0.6-0.4-0.7-0.3-0.2-0.4-0.1-0.3 0-0.4 0-0.3 0.2-0.2 0.1-0.2 0.3-0.4 0.7-0.6 0.4-0.2 0.2-0.2 0.4-1 2.4-0.1 0.1-0.1 0.1-0.2 0.2-0.1 0.1-0.2 0-0.1 0-0.1-0.1-0.2 0-0.1-0.2-0.7-0.6-1.3-1.6-0.4-0.5-0.8-1.9-0.5-0.6-0.2-0.2-0.3-1-1.7-2.2-1.6-2.5-0.5-0.8-0.3-1.1 0-0.9 0.1-0.6 0-0.2 0.1-0.2 0-0.1 0.2-0.2 0.2-0.1 0.1-0.1 0.3-0.2 0.4-0.4 0.1-0.1 0.1 0 0.1-0.1 1.4 0 0.8-0.1 0.9 0 0.2 0 0.1 0 0.2-0.1 1-0.8 0.3-0.3 0.1-0.2 0-0.1 0-0.2 0-0.2 0-0.2 0.5-1.8 0-0.3 0-0.1 0-0.2-0.1-0.2-0.2-0.3-0.4-0.5-0.3-0.4 0-0.1-0.1-0.3 0-0.1-0.2-1.7-0.1-0.2-0.2-0.5-0.1-0.1-0.1-0.1-0.1-0.1-0.1 0-0.7-0.1-25 0.4-14-2.8-0.3-0.1z\"\n                id=\"ARA\" name=\"Salta\">\n            \u003c/path>\n            \u003cpath\n                d=\"M467.4 52.4l0 0.5-0.1 0.3-0.3 0.4-0.2 0.4-0.1 0.3-0.2 0.9-0.1 0.7 0 1.3 0 0.2-0.1 0.1-0.3 0.6-0.1 0.1-0.2 0.3-0.6 1.4-0.1 0.3-0.1 0.4-0.5 0.9 0 0.2-0.1 0.2 0.1 0.5-0.2 1 0.1 0.2 0.1 0 0.2 0 0.3-0.1 0.2 0.1 0.7 0.7 0.1 0.2-0.4 0.6-0.1 0.4 0 0.3 0 0.6 0 0.2 0.1 0.3 0 0.1 0.3 2.1 0 0.1 0.2 0.3 0.1 0.2 0.4 1.5 0.1 0.2 0.1 0.1 0.2 0.3 0.5 0.4 0.2 0.1 0.3 0 1.7 0.1 0.6 0 0.1 0.1 0.2 0.2 0.4 0.3 0.1 0.2 0.1 0.2 0.1 0.2 0 0.1 0 0.6-0.3 2-0.3 1.4-0.1 0.3 0 0.3 0 0.1 0 0.1 0.1 0.1 0.1 0.1 0 0.1 0.1 0.1 0.5 0.1 0.1 0 0.7 0.4 0.2 0.2 0.4 0.6 0.2 0.7 0.7 1.4 0.1 0.2 0.1 0.2 0 0.7 0.1 0.3 0.1 0.1 0.1 0 0.2 0 0.3 0.1 0.6 0.1 0.4 0 0.1-0.1 0.1-0.1 0.1 0 0.1-0.1 0.4-0.4 0.2-0.1 0.1-0.1 0.9-0.1 0.4-0.1 0.3 0 0.1 0 0.2 0.1 0.2 0.3 0.1 0 0 0.1 0.2 0.1 0.8 0.2 0.7 0.3 0.3 0.3 0.4 0.4 0.1 0 0.3 0.6 0.5 0.5 0 0.1 0.1 0.1 0.2 0.2 0.5 0.4 0.5-0.4 0.1-0.2 0.2-1 0.1-0.2 0.4-0.4 0.2-0.3 0.2-0.1 0.2 0 2.6 0.1 0.3 0 0.4 0.1 0.1 0.3 0 0.3 0.5 14.6-0.1 0.3-0.3 1-0.7 1.3-1.2 1.7-0.6 0.6-0.3 0.3-0.1 0-0.2 0.1-0.1 0-0.1 0-0.4 0-0.3 0.1-0.1 0-0.1 0-0.4 0-0.2 0.1-0.2 0.1-0.1 0.1-0.1 0.1-0.3 0.5-0.1 0.1-0.1 0.1-1 0.2-1.2 1.1-0.3 0.3-0.2 0.5-0.2 0.5-0.1 0.3-0.1 0.2-0.2 0.1-0.1 0.1-0.2 0-3.9-3.6-0.3 0-0.3 0.3-0.3 0.5-0.9 2.3-0.1 0.1-0.1 0-0.1 0-0.1 0-0.3 0-2-0.7-0.7-0.5-1.7-1.4-0.1-0.1 0-0.1-0.1-0.2-0.1-0.2-0.1-0.1-0.1 0-0.1 0-0.8 0.6-0.5 0.3-0.3 0.1-0.5 0.1-0.8-0.2-0.9-0.5-0.3 0-0.1-0.1-0.5 0-0.5-0.1-0.2-0.2-0.5-0.5-0.2-0.1-0.2-0.1-0.1 0-0.1 0-0.1 0-0.1 0-0.2 0.2-0.2 0-0.2 0.1-0.2-0.1-0.7-0.4-0.2-0.1-0.1-0.1-0.2-0.4-0.4-0.8-2.1-2.8-0.7-1.2-0.2-0.5 0.1-0.9-0.1-0.8-0.4-0.4-1-0.5-0.1 0-0.2-0.3-0.8-0.8-0.2-0.1-0.2-0.1-0.2-0.1-0.1 0-0.1 0.1-0.1 0-0.1 0.1-0.1 0.1-0.1 0.1-0.1 0-0.2 0-0.1 0-0.1-0.1-0.2-0.3-0.2-0.3-0.4-0.5 0-0.3 0-0.2 0.2-0.2 0-0.2 0-0.1-0.1-0.1-0.1 0 0-0.1-0.1-0.1 0-0.4-0.1-0.1-0.1 0-0.1-0.1-0.1-0.1 0-0.1 0.1-1.6 0-0.2 0.1-0.1 0.2-0.5 0-0.1 0.4-0.3 0-0.1 0-0.2-0.2-0.4 0-0.2 0.2-0.5-0.1-1.1 0-0.4 0.1-0.8 0-0.3 0-0.1-0.1-0.2-0.1-0.2-0.6-0.6-3-1.8-0.1 0-0.1-0.1-0.1 0-0.3 0.1-0.2 0-0.4-0.2-0.6-0.5-0.5 0.1-1-0.5-0.2-0.1-0.2 0-0.2 0.1-0.1 0-0.1 0.1-0.1 0.2-0.1 0.1-0.5 2.3-0.1 0.6 0 0.7 0.1 0.2 0.5 1.3 0 0.3 0.7 1.5 0.1 0.7 0.1 1.3-0.1 2-0.2 2.3 0 0.9 0 0.7-0.1 0.3-0.2 0.2-0.1 0.3-0.2 0.4 0 0.7-0.2 0.3-0.1 0.2-0.4 0-0.1 0.1-1.1 1.5-0.7 0.4-1.3 0.1-0.8-0.2-0.8-0.4-0.6-0.4-0.5-0.4-0.7-1.1-0.8-0.8-0.1-0.1-1.7-0.7-0.3-0.2-0.2-0.2-0.4-0.6-0.7-0.7 0-0.1-0.1-0.1-0.1-0.3-0.1-0.2-0.1-0.1-0.1 0-0.2 0-0.2-0.1-0.1 0-0.1-0.1-0.1-0.2-0.1-0.4-0.1-0.1-0.9-0.9-0.6-0.7-0.1-0.2-0.2-0.1-0.1 0-0.2-0.1-0.5 0-0.1-0.1-0.3-0.1-0.1 0-0.1-0.1-0.4-0.6-0.1-0.1-0.1-0.1-0.6-0.2-0.1-0.1-0.2-0.1-0.5-0.5 0.1-0.3 1.5-4.8 1.4-4.8 1.5-4.7 0.3-1.3 0.1-0.7-3.7-4 1.1-1.8 0.6-0.7 1.6-1.2 0.2-0.4 0-0.5-0.1-2 0.3-0.1 0.5 0.1 0.3-0.1 0.3-0.2 0.2-0.3 0.4-0.4 0.5-0.3 2.3-0.8 0.3-0.1 0-0.3-0.1-0.6 0-0.2 0.3-0.3 0.1-0.5 0.3-1.7 0.1-0.5 0.3-0.5 0.5-0.4 0.3-0.1 0.2 0 0.2 0.1 0.4 0 0.4 0.2 0.1-0.1 0-0.1 0.1-0.2 0.1-0.1 2.4-0.6 2.7-0.8 0.5-0.4 0.1-0.3 0.1-0.2 0.2-0.2 0.2-0.1 0.2 0 0.1 0.1 0.1-0.1 0.1-0.2 0.1-0.4 0.2-2.1 1-3.6 0.3-0.1 1.8 0.5 0.9 0.5 0.6 0.7 0.3 1.1 0.1 0.1 1.9 0.3 0.4 0.3 2.7 3.1 0.6 0.5 0.6 0.2 2.9-0.4 0.2-0.1 0.1-0.1 0.1 0 0.1-0.1 1.5 0.3 1.1 0.1 5.5-0.1z\"\n                id=\"ARY\" name=\"Jujuy\">\n            \u003c/path>\n            \u003cpath\n                d=\"M526.5 98l0-12.8-0.1-24.4 0.8 0.1 0.2 0 0.1 0.1 0.1 0.1 0 0.2 0 0.2 0.1 0.2 0.1 0 0.1 0 0.1 0 0.5 0.6 0.2 0.4-0.2 0.3-0.2 0.4 0 0.3 0.2 0.3 0.5 0.2 0.3 0.1 0.1-0.1 0.1 0.1 0.1 0.2-0.1 0.5 0 0.3 0.4 0.2-0.3 0.6 0.1 0.1 0.3 0.1 0.1 0.2 0.1 0.2 0.1 0.3 0.6 0.6 0.1 0.2 0 0.2 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.2 0.2 0.1 0 0.1 0.3 0.2 0.2 0.4 0.5 0.4 0.4 0.3 0.9 0.3 0.3 0 0.2-0.1 0.5 0.1 0.2 0 0.1 0.3 0.4 0.7 0.8 2.3 1.4 0.2 0.2 0.4 0.7 0.3 0.2 0.5 0.3 0.2 0.2 0.2 0.2 0.1 0.2 0.1 0.3 0 0.4 0.1 0.4 0.2 0.2 0.3 0.1 0.3 0.2 0.3 0.4 0.2 0.1 0.3 0.1 1 0 0.3 0.1 1 1.2 0.2 0 0.2 0.1 0.4 0-0.1 0.2-0.1 0.2 0 0.3 0.3 0.2 0.2 0.5 0.2 0.1 0.5 0.1 0.3 0 0.4 0.2 0.3 0.2 0.2 0.2 0.2 0.2 0.3 0.1 0.5 0 1.4 0.6 0.1 0.3 0.1 0.3 0.3 0.3 0.4 0.2 0.2 0 0.4 0.5 0.2 0.1 0.1 0 0.4 0 0.2 0 0.2 0.2 0.3 0.3 0.3 0.3 0.4 0.1 0.2 0.2 0.1 0.5-0.1 0.5-0.2 0.4 0.2 0.2 0.4 0.6 0.5 0.3 0.4 0.4 0.2 0.5 0.1 0.3 0.1 0.1 0.3 0.5 0.2 0.2 0.6 0.4 0.8-0.2 0.8 0.4 0.7 0.6 0.6 0.3 0.4 0.1 0.6-0.1 1.2 0 0.2 0.1 0.4 0.4 0.2 0 1 0 0.2 0 0.3 0.1 0.3 0.2 0.2 0 0 0.1 0.4 0.7 0.1 0.1 0.7 0 0.4 0.2 0.7 0.5 1.3 0.3 0.7-0.1 0.2 0.1 0.2 0.1 0.4 0.4 0.2 0.1 0.2 0 0.7 0 1.6 0.2 1.6 0 0.4-0.1 1-0.4 0.4 0 0.4 0.1 7.5 4.9 0.8 0.8 0.3 0.5 0.2 0.2 0.2 0.1 0.5 0 0.4 0.2 0.3 0.1 0.2 0.1 0.2 0.3 0.3 0.2 0.4 0.2 0.5 0.2 0.1 0.2 0.1 0.1 0 0.2 0.1 0.2 0.5 0.2 0.8 0.7 0.2 0.3 0.4 0.8 0.4 0.4 0.6 0.2 0.3 0.4 0.2 0 0.3 0.1 0.2 0.1 0.1 0.2 0.2 0.1 0.9 0.3 0.5 0.4 0.5 0.2 0.8 0.5 0.4 0.2 0.4 0 0.1 0 0.2 0.1 0.5 0.4 0.2 0.2 0.6 0.2 4 3 0.4 0.1 1.1 0 0.3 0.1 0.1 0.1 0.2 0.1 0.1 0.1 0.1 0.2 0.1 0.1 4.5 0.9 0.5 0.2 0.3 0.3 0.5 0.7 1.3 1.5 0.1 0.2 0.1 0.2 0.1 0.1 0.2 0.1 0.3-0.1 0.2-0.1 0.3-0.2 0.6-0.6 0.3-0.3 0.4 0 1.9 1.3 0.2 0.4 0.2 0 1.5 0.7 0.2 0 0.4-0.1 0.2 0.1 0.2 0.2 0.1 0.2 0.1 0.3 0.3 0.1 1.6 0 0.4 0.1 0.3 0.3 0.9 1.1 0.3 0.2 0.7 0.3 0.2 0.3 0.7 1.5 0.4 0.6 0.6 0.4 0.7 1.6 0 0.3 0.9 0.7 0.4 0.3 0.2 0.3 0.2 0.3 0 0.4-0.3 2-0.1 0.4-0.2 0.3-0.3 0-0.2 0.2-0.1 0.5-0.1 0.2-0.4 0-0.6-0.1 0 0.1-0.1 0.5-0.1 0.2-0.2 0.1-0.2 0.1-0.2-0.1-0.3 0.1-0.4 0.1-0.3 0.3-0.4 0.7 0.1 0.1 0.2 0.2 0.2 0.1 0.2 0-0.2 0.3-0.4 0.4-0.4 0.3-0.3 0.1-0.3 0.2 0 0.5 0.3 0.7-0.2 0.4-0.1 0.1-0.3 0.2-0.4 0.2-0.5 0.2 0 0.1 0 0.2 0.5 0.2 0 0.2-0.1 0.3-0.1 0.2-0.7 0.6-0.2 0.3 1 0.3-0.1 0.3-0.2 0.4-2.4 1.8-0.7 0.4-1.3 0.5-0.3 0.2-0.2 0.8-0.1 0.4-0.2 0.3-0.1-0.2-0.1-0.1-0.2-0.1-0.2-0.1 0.1 0.4 0.2 0.3 0.3 0.1 0.3 0.2 0 0.4-0.3 0.2-0.5 0.2-0.3 0.1-0.2 0.2 0 0.3 0.1 0.8 0 0.4-0.1 0.3-0.7 1.2-0.2 0.4 0.1 0.3 0.5 0.5-0.1 0.2-0.3 0.2 0 0.2-0.1 0.4-0.1 0.4-0.1 0.3 0.1 0.4 0.1 0.1 0.5 0.4 0.1 0.2 0.2 0.3 0.1 0.1-0.1 0.2-0.4 0.2 0 0.1 0 0.3 0.1 0.2 0.1 0.2 0 0.2-0.1 0.1-0.2 0-0.7-0.1-0.1-0.1-0.1 0.3-0.1 0.4-0.1 1.9-0.1 0.1-0.1 0-0.3 0-0.3 0.1 0 0.2 0.2 0.3 0.1 0.2-0.3 0.3-0.4-0.1-0.4-0.1-0.3 0.1-0.3 0.5 0.3 0.4 0.4 0.2 0.1 0.4-0.3 0.3-0.4 0-0.1 0-0.4-0.2-0.1-0.1 0-0.1 0-0.1 0.1-0.1 0-0.1-0.1-0.1-0.1-0.1-0.1-0.1-0.2 0.1-0.3 0.1-0.1 0-0.2 0-0.2-0.1-0.4-0.3-0.1-0.1-0.1-0.1-0.2-0.5 0-0.1-0.2-0.2-1-0.8-0.3-0.3 0-0.2-0.1-0.1 0-0.3-0.1-0.1-0.1-0.2-0.1-0.1-0.1-0.1-0.1-0.1-1.6-1-0.4-0.5-0.3-0.4-0.1-0.1-0.1-0.1-0.2-0.1-0.2 0-0.2 0-0.2 0-0.1-0.1-0.2-0.1-0.5-0.7-0.3-0.3-0.1-0.1-0.1-0.1-0.8-0.4-0.3-0.1-0.2-0.2-0.6-0.6-0.2-0.4-0.2-0.3-0.5-0.6-0.4-0.4-0.6-0.4-0.9-0.3-0.7-0.3-0.7-0.3-0.2-0.1-0.6-0.6-0.2-0.2-0.1-0.3-0.1 0-0.2-0.1-0.2 0.1-0.1 0-0.1 0.1-0.1 0.1-0.1 0 0 0.1-0.2 0.2-0.2 0.1-0.2 0.1-0.3 0.1-0.4 0.2-0.2 0.1-0.2 0.1-0.2 0-0.2-0.1-0.5-0.2-0.2 0-0.1 0-0.1 0.1-0.1 0-0.2 0-0.1-0.2-0.2-0.2-0.4-0.5-0.1-0.3 0-0.1 0.1-0.1 0-0.2-0.1-0.1-0.3-0.4-0.1-0.2-0.1-0.2 0-0.6 0-0.3 0-0.1-0.2-0.1-0.2-0.2-0.4-0.2-0.3-0.1-0.2 0-0.4 0-0.1 0-0.1 0-0.5-0.2-0.1 0-0.2 0-0.3 0.1-0.2 0-0.2-0.1-0.4-0.3-0.5-0.2-0.1 0-0.1 0-0.2 0.1-0.2 0-0.1 0-0.1 0-0.1-0.1-0.1-0.2 0-0.2 0-0.3 0-0.6-0.1-1.5-0.4 0-0.1 0-0.1-0.1-1.4-2-0.9-0.8-0.3-0.2-0.4-0.2-0.2-0.1 0-0.1-0.1-0.2 0-0.1 0-0.3 0-0.1 0-0.1-0.1-0.2-0.2-0.1-0.7-0.4-0.6-0.3-0.1-0.1-0.1-0.1-0.2-0.4-0.1-0.1-0.1-0.1-0.3-0.1-0.6-0.1-0.1-0.1-0.1-0.1-0.1-0.1-0.1-0.2 0-0.2-0.1-0.2-0.1 0-0.2-0.1-0.3-0.1-0.2 0-0.2-0.1-0.2-0.2-0.2-0.1-0.2 0-0.2 0-0.1-0.1-0.1 0-0.2-0.2-0.2 0-0.2 0.2-0.1 0-0.1 0-0.2-0.1-0.1-0.2-0.1-0.2 0-0.1 0-0.2 0-0.1 0-0.1-0.1-0.2-0.4-0.5-0.1-0.2-0.1-0.1-0.1-0.3 0-0.1 0-0.1-0.2-0.3 0-0.2 0-0.1 0.1 0 0.1-0.1 0-0.1 0-0.1 0-0.1-0.1-0.2-0.1-0.2 0-0.1-0.1 0-0.3-0.1-0.5-0.1-0.2 0-0.1-0.1 0-0.3-0.1-0.1 0-0.2 0-0.1-0.1-0.2-0.7-0.3-0.1-0.1-0.1-0.2 0-0.1 0.2-0.1 0-0.1-0.1-0.2-0.2-0.4-0.1-0.3-0.1-0.1-0.2-0.1-0.5-0.2-0.2-0.3-0.4-0.3-0.2-0.3-0.3-0.5-0.3-0.3-0.2-0.3-0.2-0.6-0.3-0.4 0-0.1-0.2-0.2-0.3-0.1-0.2 0-0.2 0-0.2 0.1-0.1 0-0.2-0.1-0.4-0.3-0.2-0.1-0.1-0.1-0.8-0.2-0.1-0.1-0.2-0.1-0.2-0.3-0.2-0.1-0.6-0.4-0.2-0.1-1.2-0.8-0.6-0.2-0.2-0.1-0.7-0.7-0.5-0.5-0.1 0-0.3-0.1-0.2-0.2-2.9-2.5-0.1 0-0.1 0-0.1 0-0.2 0.1-0.1 0.1-0.1-0.1-0.2-0.1-0.4-0.4-0.1-0.2 0-0.1-0.1-0.3 0-0.2 0.1-0.1 0.1-0.2 0-0.1-0.1-0.2-0.8-1.2-0.1-0.3 0-0.2 0-0.3 0-0.1-0.1-0.1-0.3-0.1-0.1-0.1-0.6-0.8-0.1-0.2-0.1-0.1-0.3-0.1-0.8-0.3-0.3 0-1.1 0-0.2-0.1-0.4-0.1-0.7-0.3-0.1 0-0.2 0-0.2 0.1-0.1 0-0.5-0.1-0.1-0.1-1-0.9-0.3-0.4-0.8-0.7-0.2-0.3-0.1-0.1 0-0.2 0-0.1-0.1-0.2 0-0.1-0.1 0-0.1-0.1-0.2 0-0.1 0-0.2 0.1-0.2-0.1-0.2 0-0.3-0.1-0.1 0-0.1 0.1 0 0.1-0.2-0.1-0.1-0.2-0.7-1.4-0.1-0.2-0.1-0.2-0.1-0.2-0.2-0.1-0.5-0.3-0.7-0.6-0.1-0.1-0.2 0-0.3 0-0.4-0.1-0.8-0.2-0.5 0-0.1-0.1-0.2-0.1-0.7-0.6-1-0.6-0.1-0.2-0.1-0.1-0.1-0.2 0-0.1-0.1 0-0.1-0.2-0.3-0.2-0.1-0.1-0.2-0.1-0.2 0-1.6-0.3-4.4-1.7z\"\n                id=\"ARP\" name=\"Formosa\">\n            \u003c/path>\n            \u003cpath\n                d=\"M665.6 190.8l-0.1-0.1-1.6-1.1-0.7-0.6-0.3-0.4-0.1-0.2-0.1-0.3-0.1-0.2 0-0.5-0.1-0.3-0.2-0.3-0.2-0.3-0.7-0.7-0.2-0.3-0.1-0.3-0.1-1.1-0.1-1.7-0.2-0.8-0.3-0.8-3-6.2 0-0.3 0-0.5 0-0.3 0.1-0.3 0.3-0.7 0-0.1 0.1-0.2 0.6-0.4 0.1 0 0.5-0.1 0.5 0 0.4 0.2 0.3 0.4 0.3 0.9 0.2 0.2 0.2 0.2 0.6 0.1 1.2 0.7 0.8-0.6 0.8-0.9 0.5-0.4 0.6-0.1 0.4-0.3 0.3-0.4 0.2-0.5 0.1-0.3-0.1-0.2 0-0.2 0.3-0.5 0-0.2 0-0.3-0.1-0.2-0.5-1 0-0.3 0.5-0.2 0.4-0.2 0.1-0.4 0.1-0.5 0.2-0.3 0.4-0.1 0.6 0.1 0.5-0.1 0.2-0.3 0.1-1.1 0.1-0.5 0.3-0.4 0.3-0.4 0.4-0.2 0.4-0.2 1-0.1 1-0.6 0.5 0 0.4 0.2 0.4 0.2 0.3 0.1 0.8 0.1 0.5-0.1 0.3-0.3 0.1-0.5-0.3-0.9 0.2-0.4 1.3-1.4 0.4-0.1 1-0.1 0.4-0.2 0.3-0.3 0.2-0.4 0.1-0.4 0.3-1 0.2-0.5 0.4-0.3 0.5-0.2 0.9 0 0.2 0.1 0 0.2 0.2 0 0.2-0.1 0.3-0.4 0.1-0.5 0.1-0.6 0-0.5 0-0.4-0.1-0.3-0.1-0.4 0.2-0.4 0.3-0.4 0.6-0.4 0.7-0.8 0.1-0.3 0.1-0.4 0.2-1.4 0.1-0.1 0-0.1 0.3-0.8 0-1 0-0.5 0-0.1 0.2-0.3 0.2-0.4 0.2-0.2-0.1-0.3-0.4-0.5-0.1-0.3 0.5-1.5 0-0.5-0.2-0.8-0.1-0.7-0.1-0.2 0-0.2 0.1-0.3 0.2-0.1 0.5 0 0.1-0.1 0.2-0.3 0-0.4-0.2-1.1 0.2-0.3 0.2-0.4 0.2-0.4 0-0.5-0.1-0.3-0.5-0.6-0.1-0.3-0.1-0.5-0.3-1.2 0-0.6 0.2-0.2 0.7 0.1 0.3-0.2-0.1-0.5-0.3-0.8 0.1-0.4 0.8-0.1 0.3 0.1 0.1 0.3 0 0.4 0.2 0.2 0.4-0.1 0.4 0.1 0.4 0.3 0.3 0.4 0 0.5 0 0.2 0.1 0.2 0.1 0.2 0.2-0.1 0.1-0.2-0.1-0.5 0-0.2 0.2-0.2 0.3-0.3 0.2-0.1 0-0.2 0-0.3 0-0.2 0.2-0.2 0.2-0.1 0.2 0 0.3 0.2 0.2-0.1 0.4-0.5 0.2-0.1 0.5-0.1 0.3 0.1 0.2 0.3 0.2 0.5 0.2 0.2 0.1-0.1 0.1-0.4 0.2 0 0.1 0 0.4 0.1 0.5 0-0.1-0.4-0.5-0.8 0.2 0 0.2 0 0.4 0.1 0.3 0 0.2-0.1 0.5-0.7 0.2-0.1 0.1 0 0.1 0 0.1 0.1-0.1 0.5-0.2 0.3-0.1 0.4 0 0.5 0.2 0.2 0.1 0.2 0.2 0.2 0.2 0 0.1-0.2 0-0.2 0-0.3-0.1-0.2 0.2-0.2 0.2 0.1 0.3 0.4 0.3-0.1 0.1-0.1 0.2 0 0.2 0 0.4 0.2 0.3 0.4 0.1 0.4 0.1 0.5 0.2 0.5 0.4 0 0.8-0.5 0.2 0.2 0.2 0.5 0.3 0.9-0.1 0.2-0.1 0.1 0 0.2 0 0.3 0.1 0.3 0.4 0.4 0.2 0.2 0.2 0.4 0.1 0.4-0.1 1.4 0.2 1.2 0 0.3-0.1 0.2 0 0.2 0 0.3 0.2 0.2 0.7 0.6 0.6 0.7 0.2 0.7 0.1 0.7 0.3 0.8 1 1.5 0.4 0.7 0.1 0.9-0.2 0.8-0.9 1.2-0.2 0.7 0.2 2.2 0 0.7-0.3 0.2-0.1 0.2-0.1 0.2 0.1 0.2 0 0.2 0.1 0.2 0-0.1 0 0.4-0.3 0.8 0 0.4 0.1 0.9 0 0.4-0.1 0.5-0.2 0.1-0.2 0-0.2 0.1 0 0.2 0.1 0.3 0.1 0.2 0.2 0 0.1 0.1 0 0.2-0.1 0.4 0 0.2 0.1 0 0.2 0.1 0.1 0 0.2 0.9 0.3 1.3-0.1 0.8-0.2 0.8-0.9 1.9-0.1 0.2-0.2 0.1-0.3 0-0.1 0.1-0.1 0.3 0.1 0.6-0.1 0.4-0.1 0.1-0.3 0.2-0.1 0.1 0 0.2 0.2 0.2 0 0.2-0.2 0.4-0.2 0.2-0.2-0.2-0.2-0.4-0.2-0.3-0.3-0.1-0.1 0.1-0.2 0.8-0.2 0.2-0.4-0.1-0.2-0.2-0.3-0.2-0.3 0.2 0 0.3 0.1 0.3 0 0.2-0.4 0.1-0.2 0-0.1-0.1-0.1-0.1-0.1 0-0.1 0.2-0.2 0.4-1.5 1.7-0.8 0.1-0.6-0.2 0.1-0.5-0.2-0.2-0.3-0.2-0.2 0.4-0.6 1.6-0.1 0.2-0.1 0.2-0.1 0.2 0 0.4 0 0.2-0.2 0.1-0.2 0-0.2 0.1-0.1 0.2-0.1 0.2-0.1 0.3-0.1 0.2-0.2 0-0.4 0.1-0.3-0.3-0.2-0.3-0.3-0.2 0 0.7 0 0.2-0.1 0.3-0.2 0.1-0.2 0.1-0.1-0.2-0.1-0.6-0.2-0.3-0.3 0-0.8 0-0.4 0.1 0 0.2 0.3 0.6 0 0.3-0.4 0.2-1.4 0.4-0.2 0-0.2-0.1-0.1-0.1-0.2-0.4 0-0.1-0.2 0-0.1-0.1-0.1 0-0.2 0.2-0.1 0.2-0.1 0.2-0.2 0.4-0.2 0.5-0.3 0.2-0.2 0-0.1-0.4-0.1-0.1-0.1 0-0.2 0.1 0 0.3 0 0.3 0 0.2-0.1 0.1-0.2 0.1-0.2 0.1-0.5-0.1-0.2 0-0.8 0.3-0.2 0 0-0.1-0.1-0.1-0.1-0.1 0-0.1 0.1-0.2 0-0.1-0.1-0.2-0.3 0-0.3 0.3-0.1 0.2-0.2 0.4 0 0.6-0.2 0.5-0.4 0.2-0.5 0-0.2 0.1 0 0.9-0.1 1-0.1 0.5-0.1 0.3-0.4 0.1-1.1 1-0.5 0.1-0.4-0.2-0.3-0.2-0.5 0-0.3 0.1 0.2 0.4 0.6 0.6 0.3 0.5 0 0.2-0.4 0-0.4-0.2-0.2 0-0.5 0.1-0.2 0 0 0.2-0.2 0.6-0.4-0.1-0.5-0.4-0.3-0.1-0.4 0.2-0.3 0.3-0.3 0.4-0.7 0.6-0.2 0.1-0.2 0-0.5-0.2-0.2 0-0.4 0.3 0 0.5-0.1 0.4-0.5 0.1-0.2 0-0.1 0.1-0.1 0.1 0 0.2 0 0.5-0.1 0.2-0.1 0.2-0.9 1.1-0.1 0.2-0.5 0.1-0.3 0-0.1 0-0.1-0.2-0.1 0-0.3 0.1-0.1 0.1-0.2 0.5-0.1 0.1-0.3 0.2-0.1 0.1-0.1 0.2 0 0.2-0.1 0.1-0.2 0.1-0.3-0.1 0-0.2 0-0.2-0.1-0.1-0.4-0.1-0.3 0.3-0.1 0.3z\"\n                id=\"ARN\" name=\"Misiones\">\n            \u003c/path>\n            \u003cpath\n                d=\"M504.5 133.1l6.4-8.2 15.7-20.5-0.1-6.4 4.4 1.7 1.6 0.3 0.2 0 0.2 0.1 0.1 0.1 0.3 0.2 0.1 0.2 0.1 0 0 0.1 0.1 0.2 0.1 0.1 0.1 0.2 1 0.6 0.7 0.6 0.2 0.1 0.1 0.1 0.5 0 0.8 0.2 0.4 0.1 0.3 0 0.2 0 0.1 0.1 0.7 0.6 0.5 0.3 0.2 0.1 0.1 0.2 0.1 0.2 0.1 0.2 0.7 1.4 0.1 0.2 0.2 0.1 0-0.1 0.1-0.1 0.1 0 0.3 0.1 0.2 0 0.2 0.1 0.2-0.1 0.1 0 0.2 0 0.1 0.1 0.1 0 0 0.1 0.1 0.2 0 0.1 0 0.2 0.1 0.1 0.2 0.3 0.8 0.7 0.3 0.4 1 0.9 0.1 0.1 0.5 0.1 0.1 0 0.2-0.1 0.2 0 0.1 0 0.7 0.3 0.4 0.1 0.2 0.1 1.1 0 0.3 0 0.8 0.3 0.3 0.1 0.1 0.1 0.1 0.2 0.6 0.8 0.1 0.1 0.3 0.1 0.1 0.1 0 0.1 0 0.3 0 0.2 0.1 0.3 0.8 1.2 0.1 0.2 0 0.1-0.1 0.2-0.1 0.1 0 0.2 0.1 0.3 0 0.1 0.1 0.2 0.4 0.4 0.2 0.1 0.1 0.1 0.1-0.1 0.2-0.1 0.1 0 0.1 0 0.1 0 2.9 2.5 0.2 0.2 0.3 0.1 0.1 0 0.5 0.5 0.7 0.7 0.2 0.1 0.6 0.2 1.2 0.8 0.2 0.1 0.6 0.4 0.2 0.1 0.2 0.3 0.2 0.1 0.1 0.1 0.8 0.2 0.1 0.1 0.2 0.1 0.4 0.3 0.2 0.1 0.1 0 0.2-0.1 0.2 0 0.2 0 0.3 0.1 0.2 0.2 0 0.1 0.3 0.4 0.2 0.6 0.2 0.3 0.3 0.3 0.3 0.5 0.2 0.3 0.4 0.3 0.2 0.3 0.5 0.2 0.2 0.1 0.1 0.1 0.1 0.3 0.2 0.4 0.1 0.2 0 0.1-0.2 0.1 0 0.1 0.1 0.2 0.1 0.1 0.7 0.3 0.1 0.2 0 0.1 0 0.2 0.1 0.1 0 0.3 0.1 0.1 0.2 0 0.5 0.1 0.3 0.1 0.1 0 0 0.1 0.1 0.2 0.1 0.2 0 0.1 0 0.1 0 0.1-0.1 0.1-0.1 0 0 0.1 0 0.2 0.2 0.3 0 0.1 0 0.1 0.1 0.3 0.1 0.1 0.1 0.2 0.4 0.5 0.1 0.2 0 0.1 0 0.1 0 0.2 0 0.1 0.1 0.2 0.1 0.2 0.2 0.1 0.1 0 0.1 0 0.2-0.2 0.2 0 0.2 0.2 0.1 0 0.1 0.1 0.2 0 0.2 0 0.2 0.1 0.2 0.2 0.2 0.1 0.2 0 0.3 0.1 0.2 0.1 0.1 0 0.1 0.2 0 0.2 0.1 0.2 0.1 0.1 0.1 0.1 0.1 0.1 0.6 0.1 0.3 0.1 0.1 0.1 0.1 0.1 0.2 0.4 0.1 0.1 0.1 0.1 0.6 0.3 0.7 0.4 0.2 0.1 0.1 0.2 0 0.1 0 0.1 0 0.3 0 0.1 0.1 0.2 0 0.1 0.2 0.1 0.4 0.2 0.3 0.2 0.9 0.8 1.4 2 0.1 0.1 0.1 0 0.4 0 0.1 1.5 0 0.6 0 0.3 0 0.2 0.1 0.2 0.1 0.1 0.1 0 0.1 0 0.2 0 0.2-0.1 0.1 0 0.1 0 0.5 0.2 0.4 0.3 0.2 0.1 0.2 0 0.3-0.1 0.2 0 0.1 0 0.5 0.2 0.1 0 0.1 0 0.4 0 0.2 0 0.3 0.1 0.4 0.2 0.2 0.2 0.2 0.1 0 0.1 0 0.3 0 0.6 0.1 0.2 0.1 0.2 0.3 0.4 0.1 0.1 0 0.2-0.1 0.1 0 0.1 0.1 0.3 0.4 0.5 0.2 0.2 0.1 0.2 0.2 0 0.1 0 0.1-0.1 0.1 0 0.2 0 0.5 0.2 0.2 0.1 0.2 0 0.2-0.1 0.2-0.1 0.4-0.2 0.3-0.1 0.2-0.1 0.2-0.1 0.2-0.2 0-0.1 0.1 0 0.1-0.1 0.1-0.1 0.1 0 0.2-0.1 0.2 0.1 0.1 0 0.1 0.3 0.2 0.2 0.6 0.6 0.2 0.1 0.7 0.3 0.7 0.3 0.9 0.3 0.6 0.4 0.4 0.4 0.5 0.6 0.2 0.3 0.2 0.4 0.6 0.6 0.2 0.2 0.3 0.1 0.8 0.4 0.1 0.1 0.1 0.1 0.3 0.3 0.5 0.7 0.2 0.1 0.1 0.1 0.2 0 0.2 0 0.2 0 0.2 0.1 0.1 0.1 0.1 0.1 0.3 0.4 0.4 0.5 1.6 1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.2 0.1 0.1 0 0.3 0.1 0.1 0 0.2 0.3 0.3 1 0.8 0.2 0.2 0 0.1 0.2 0.5 0.1 0.1 0.1 0.1 0.4 0.3 0.2 0.1 0.2 0 0.1 0 0.3-0.1 0.2-0.1 0.1 0.1 0.1 0.1 0.1 0.1 0 0.1-0.1 0.1 0 0.1 0 0.1 0.1 0.1 0.4 0.2 0.1 0-0.5 0.1-0.2 0.2-0.2 0.3-0.5 0.2-0.9 0.2-0.3 0.2-0.2 0.3 0.1 0.3 0.3 0.3-0.2 0.3-0.4 0.5-0.1 0.3-0.1 0.2-0.1 0.2 0 0.4-0.1 0.1-0.1-0.1-0.2-0.1 0-0.1 0-0.2-0.2-0.1-0.2 0.1-0.1 0.2-0.1 0.2 0 0.1-0.1 0.2 0 0.5 0 0.3-0.1 0.3-1 0.1-0.5 0.3-0.3 0.5-0.1 0.7 0.1 0.3 0.3 0.3 0.5 0.3 0.3 0.5 0 0.5-0.1 1.1-0.2 0.1-0.6 0.1-0.2 0.2-0.8 0.6-1.5 1-0.1 0.1-0.1 0.2-2.2 1.5-0.1 0-0.1 0.9 0 0.4 0.1 0.4 0.2 0.4 0.5 1 0.4 0.8 0.2 0.8 0.1 0.9 0.1 0.9-0.1 0.4-0.4 1.2-0.1 0.4 0 0.4 0 0.9 0 0.5-0.5 1.9-15.1 0-9.2 0-14.6 0.1-20-0.1 0-4.4 0-23.7 0-12.4 0-2.6-0.3-9.3-0.6-1.9-34.1 0z\"\n                id=\"ARH\" name=\"Chaco\">\n            \u003c/path>\n            \u003cpath\n                d=\"M620.3 252.7l-0.2 0-1.1-0.9-2.4-2.5-0.2-0.4-0.8-1.6-0.2-0.5-0.1-1.1-0.1-0.4-0.3-0.4-0.9-0.8-1.2-1.2-0.5-0.6-0.3-0.5-0.2-0.5 0-0.2-0.2-0.3-0.7-0.5-4-1.1-0.9 0-0.5 0-0.2-0.1-0.1-0.1-0.5-0.4-0.2-0.1-0.3-0.1-0.3 0-0.6 0-2.6 1.1-0.4 0.2-0.4 0.2-1.7 0.3-0.2 0-0.6-0.1-1.2-0.3-0.7-0.1-0.3 0.1-0.5 0.3-1.1 0.7-0.8 0.7-0.2 0.3-0.4 0.3-1.6 0.9-1.9-0.7-1.1-0.2-1.4 0.3-0.2 0-0.5-0.2-0.1 0-0.1 0-0.1 0-1.3 0.6-0.3 0-1.7 0.1-0.1-1.1 0-0.4 0.4-1.2 0.1-0.5 0-0.9 0.1-0.4 0.2-0.4 0.6-1.2 0.1-0.4 0-0.4-0.1-0.9-0.6-2-0.7-1.2-0.2-0.8 0.2-0.6 0.6-1.3 0.1-0.4 0.8-3.2 0-4.9 0.2-0.7 0.7-2.9 0.3-0.6 0.4-0.6 0.6-0.4 0.6-0.4 2-0.7 0.6-0.5 0.6-0.5 0.6-0.5 0.9-0.5 0.3-0.3 0.3-0.6 0.1-0.8 0-1.6 0.1 0 0.2-0.4 0.4-0.8 0.2-0.5 0-0.6 0.2-0.8 0-0.2 0-0.2 0-0.2 0-0.4 0.1-0.4 0.8-1.6 0.1-0.4 0.1-0.4 0.1-0.5-0.1-1.8 0.5-3-0.1-0.4-0.4-1.1-0.1-0.4 0.2-1.3 0-0.5-0.1-0.8 0-0.5 0-0.4 0.1-0.4 0.2-0.4 0.3-0.2 0.4-0.2 0.4-0.1 0.8 0 0.7-0.1 0.6-0.5 0.5-0.5 0.4-0.7 0.2-1 0.5-1.9 0-0.5 0-0.9 0-0.4 0.1-0.4 0.4-1.2 0.1-0.4-0.1-0.9-0.1-0.9-0.2-0.8-0.4-0.8-0.5-1-0.2-0.4-0.1-0.4 0-0.4 0.1-0.9 0.1 0 2.2-1.5 0.1-0.2 0.1-0.1 1.5-1 0.8-0.6 0.2-0.2 0.6-0.1 0.2-0.1 0.1 0 1.9-0.9 5.6-0.4 2.3 0.2 0.3 0 1.2-0.2 0.7 0 0.4 0.1 1.2 0.3 0.6 0.2 0.3 0.1 0.9 0.2 0.1 0 0.8 0.3 2.2 0.4 0.2 0.1 3.4 1.8 0.3 0.1 0.1 0 0.6 0.1 2-0.3 0.6 0 0.1 0 0.4 0.1 0.2 0.1 0.3 0.4 0.2 0.1 0.2 0.1 0.2 0.1 0.9 0.2 0 0.1 0.3 0.1 0.5 0.4 0.2 0.1 0.2 0.1 0.5 0 0.2 0.1 0.8 0 0.7-0.2 2-1.1 0.8-0.3 0.7-0.1 0.8 0.3 1.2 1.3 0.8 0.5 0.8-0.2 1-0.8 1-0.3 0.5-0.1 1.3 0.2 0.9 1 0.4 0.7 0.5 0.6 0.6 0.5 0.7 0.2 0.7-0.1 0.3-0.6 0.3-0.7 0.4-0.6 0.4-0.4 0.3-0.5 0-0.5 0-0.7 0.1-0.5 0.4-0.2 0.6-0.2 0.5-0.2 0.8-0.9 0.4-0.3 0.5-0.3 0.5 0.1 0.5 0.1 1.4 0.5 0.5 0.1 0.4 0-0.6 0.4-0.1 0.2 0 0.1-0.3 0.7-0.1 0.3 0 0.3 0 0.5 0 0.3 3 6.2 0.3 0.8 0.2 0.8 0.1 1.7 0.1 1.1 0.1 0.3 0.2 0.3 0.7 0.7 0.2 0.3 0.2 0.3 0.1 0.3 0 0.5 0.1 0.2 0.1 0.3 0.1 0.2 0.3 0.4 0.7 0.6 1.6 1.1 0.1 0.1 0 0.1-0.2 0.2-0.2 0.1-0.9 0.8-1.3 0.5-0.5 0.4 0.1 0.6 0.2 0.2 0.9 0.3 0.3 0.1 0.2 0.1 0.3 0.3 0.2 0.6-0.3 1.1-0.1 0.3-0.2 0.3-0.2 0.2-0.2-0.1-0.1-0.4-0.3-0.5-0.8-0.2-0.8-0.1-0.7-0.1-0.9 0.4-0.4 0.3 0.1 0.5 0.1 0.2 0 1.1 0 0.2-0.1 0.1-0.2 0.1-0.2 0.1-0.6 0-0.6 0.3-0.7 0.2-0.2 0.3 0 0.4 0 0.5 0 0.9-0.4 0.5-1.3 1-1.7 2.2-0.7 0.5-0.9 0.2-0.5 0.2-0.1 0.4-0.2 2-0.4 0.8-1.4 0.9-0.4 0.9-0.1 0.9 0 0.5-0.3 0.4-0.3 0.2-1.5 0.4-0.7 0.4-0.7 0.5-0.7 0.7-0.6 0.8-0.1 0.3-0.1 0.4 0 0.3 0.1 0.3-0.2 0.5-0.4 1-0.2 0.4-0.3 0.3-0.3 0.2-0.7 0.4-0.2 0.1-0.2 0.2-0.1 0.2-0.1 0.2 0 0.2 0 0.3-0.1 0.2-0.3 0.2-0.2 0.2-0.1 0.3 0 0.3-0.1 0.2-1.6 1.4-0.2 0.3-0.1 0.2-0.8 0.7-0.3 0.4-0.3 0.8-0.6 0.6-0.1 0.3-0.2 0.2-1.5 1.7-0.4 0.3-0.4 0.1-0.9 0.1-0.9 0.1-0.9 0.3-0.6 0.6-0.3 0.8-0.2 2.8-0.2 0.3-1.8 1.4-1.9 2.5-0.9 0.7-0.4 0.1-0.9 0.2-0.5 0-0.2 0.2 0.1 0.5 0.3 1.1-0.1 0.9-0.5 0.8-4 3.7-0.6 0.7-0.3 0.9 0.1 0.9 0.5 1 0.3 0.4 0.4 1 0.2 0.6 0.2 0.8z\"\n                id=\"ARW\" name=\"Corrientes\">\n            \u003c/path>\n            \u003cpath\n                d=\"M398.9 121.6l0.3 0.1 14 2.8 25-0.4 0.7 0.1 0.1 0 0.1 0.1 0.1 0.1 0.1 0.1 0.2 0.5 0.1 0.2 0.2 1.7 0 0.1 0.1 0.3 0 0.1 0.3 0.4 0.4 0.5 0.2 0.3 0.1 0.2 0 0.2 0 0.1 0 0.3-0.5 1.8 0 0.2 0 0.2 0 0.2 0 0.1-0.1 0.2-0.3 0.3-1 0.8-0.2 0.1-0.1 0-0.2 0-0.9 0-0.8 0.1-1.4 0-0.1 0.1-0.1 0-0.1 0.1-0.4 0.4-0.3 0.2-0.1 0.1-0.2 0.1-0.2 0.2 0 0.1-0.1 0.2 0 0.2-0.1 0.6 0 0.9 0.3 1.1 0.5 0.8 1.6 2.5 1.7 2.2 0.3 1 0.2 0.2 0.5 0.6 0.8 1.9 0.4 0.5 1.3 1.6 0.7 0.6 0.1 0.2 0.2 0 0.1 0.1 0.1 0 0.2 0 0.1-0.1 0.2-0.2 0.1-0.1 0.1-0.1 1-2.4 0.2-0.4 0.2-0.2 0.6-0.4 0.4-0.7 0.2-0.3 0.2-0.1 0.3-0.2 0.4 0 0.3 0 0.4 0.1 0.3 0.2 0.4 0.7 0.6 0.6 0.8 0.5-0.1 0.5-0.2 0.1-0.2 0.3-0.3 0.3-0.1 0.3-0.1 0.5 0 0.4-0.1 0.5-0.1 0.6-0.5 1-0.4 1.1 0 0.4 0 0.2 0.1 0.3 0.3 0.5 0.3 0.2 0.5 0.2 0.4 0 0.5 0.2 0.5 0.2 0.3 0.2 0.7 0.7 1.4 1.1 0.9 0.5 0.1 0.1 0.1 0 0.1 0.2 0 0.1 0.1 0.1 0 0.2 0 0.2 0 0.3 0 0.2-0.3 1.4 0 0.3 0 1.3 0 0.3-0.1 0.3-0.2 0.6-0.6 0.9-1.4 1.5-0.7 0.7-0.5 0.7-0.4 0.7-0.1 0.3-0.1 0.2-0.1 0.1-0.1 0.2-0.4 0.5-0.5 0.4-0.6 0.7-0.4 0.9-0.5 0.8-0.1 0.1 0 0.1 0.1 0.1 0.2 0.2 0.4 0.1 0.4 0.1 0.7 0.1 0.3 0.1 1.5 0.9 0.6 0.1 0.1 0 0.1 0 0.1 0.2 0 0.1-0.2 0.6 0.7 3.4 0.3 0.6 0.1 1 0.1 0.2 0.1 0.2 0.1 0.1 0.3 0.3 0.2 0.1 0.3 0.2 0.1 0.1 0.1 0.3 0.3 0.9 0 0.5 0.1 0.3 0.2 0.2 0.1 0.1 0.4 0.3 0.5-0.2 0.2-0.1 0.2-0.1 0.4 0 0.9 0.5 0.2 0.2 0.1 0.1 0.2 0.7 0.2 1.2 0.3 0.9 0.2 0.3 1.7 2.2 0.3 0.1 0.1-0.2 0.5-1.1 0.5-0.8 0.2-0.1 0.7-0.5 0.6-0.7 1.7-1.1 0.2 0 0.2 0 0.3 0.2 0.3 0.2 0.4 0.4 0.4 0.3 0.4 0.2 0.3 0.1 0.3 0 0.4 0 0.6-0.3 1.8 8.6 0.2 3.5-0.2 1.3-0.2 0.6-0.3 0.4-0.5 0.5-0.3 0.5-0.2 0.5-0.1 0.1-0.4 0.2-0.1 0.1 0 0.2 0 0.8 0.1 0.1 0 0.1 0.1 0.1 0.2 0 0.8 0.5 0.4 0.4 0.1 0.1 0.1 0.1 0 0.4 0.4 4.6-0.1 2 0.9 6.9 0.9 2.2 1.4 2.4 0.2 0.5 0 0.1 0.2 0.5 0.5 0.6-1.4 0.5-0.2 0.8 0.6 5.5-0.1 0.5-0.2 0.4-2.2 2.5-1.8 1.9-1 0.6-4.5 1.2-3.4-7.1-0.8-2.2-1.2-2.7-1.4-3.2-0.2-0.9-0.2-1.4 0-0.3 0-0.5 0-1.1-0.1-0.2-0.1-0.4-0.7-1.2-3.6-3.7-0.2-0.1-0.5-0.2-2.5-2.6-0.9-0.6-3.5-1.7-0.4-0.3-0.2-0.2-0.3-0.4 0-0.1 0-0.2 0-0.1 0.2-0.3 0.1-0.2 0.2-0.2 0.4-0.7 0-0.1 0-0.1 0-0.2 0-0.2-0.3-0.2-0.5-0.2-0.1 0-0.4-0.3-0.6-0.7-0.8-1-0.2-0.4-0.2-1.9-0.2-0.8-0.1-0.2-0.1-0.1-0.1-0.2-0.2-0.3-0.7-0.5-0.7-1-4-1.7-4.1-1.5-0.6 0-0.5 0.3-0.2 0.1-0.2 0.1 0 0.1-0.1 0-0.1 0.2 0 0.1-0.1 0.1-0.4 0.4-0.1 0.2-0.2 0.1-0.3 0.1-1.5 0.3-1.6 0-9.2-0.4-1.3 0.3-0.3 0.2-0.5 0.5-0.3 0-0.2-0.3-0.1-0.2-0.1-0.4 0-0.1 0-0.1-0.2-0.2-0.3-0.3-1-1.4 0-0.1-0.2-0.8-0.1-1-0.1-0.3 0-0.2 0.1-0.4 0-0.2-0.1-0.1-0.1-0.1-0.2 0-0.3 0-0.2 0.1-0.3 0.1-0.2 0.1-0.3 0-0.1 0-0.4 0.1-0.4 0.2-0.4 0.2-0.2 0.1-0.2-0.1-0.2 0-0.2-0.2-0.3-0.3 0-0.1-0.2-0.3-0.2-0.1-0.1-0.1-0.2-0.1-0.9-0.3-0.6 0-0.6 0-0.2 0-0.1-0.1-0.2 0-0.2-0.2-0.2-0.3-0.2-0.4-0.3-0.3-0.2-0.2-0.2-0.1-0.1-0.1-0.2 0-0.4-0.1-0.4 0-0.2 0-0.2 0-0.1-0.1-0.3-0.2-0.1 0 0-0.2 0-0.1 0-0.2 0-0.3 0.3-1.2 0-0.1 0-0.1 0-0.2 0-0.1-0.3-0.4 0-0.1-0.1-0.2 0-0.3 0.1-0.3 0-0.1 0.3-1.1 0.1-0.3 0-0.2-0.1-0.1 0-0.1 0-0.1-0.1-0.1-0.1-0.1-0.3-0.1-0.9-0.1-0.2 0.1-0.3 0.1-0.2 0.2-0.2 0.1-0.1 0.2-0.1 0-0.4 0.2-0.1 0-0.2 0-0.3-0.1-0.2-0.1-0.5-0.2-0.1-0.1-0.2 0-0.2 0-0.5 0.1-1.5 0.2-0.2 0.1-0.4 0.2-1.4 0.4-5.6-0.5-0.3 0 0.2-0.9 0.2-0.3 0.2-0.1 0.5-0.3 0.1-0.2 0-0.3-0.2-0.3-0.1-0.3 0-0.4 0.1-0.3 0.5-0.4 0.2-0.3 0.5-1.1 0.2-0.6 0.1-0.6-0.1-0.3 0-0.3 0-0.3 0.2-0.3 0.3-0.2 0.8-0.4 0.3-0.3 0.2-0.3 1-2.4 0.1-0.3 0-1 0-0.4 0.2-0.5 0.9-1.5 0.3-0.3 0.2-0.2 0.8-0.2 0.9 0.1 0.8 0.4 0.7 0.6 0.8 0.3 0.5 0 0.2-0.4 0.1-0.4 0.3-0.5 0.3-0.4 0.5-0.3 0.5-0.2 1-0.1 0.5-0.1 0.9-0.4 0.2 0 0.6 0 0.2 0 0-0.2 0-0.5 0-0.3 0.1-0.5 0.4-0.8 0.1-0.4-0.1-0.7-0.3-0.6-3.9-5.6-0.7-1-0.6-0.9-0.3-0.9-0.2-1.2 0-1.8 0.2-1 0.2-0.8 0.6-0.8 2.6-2 0.3-0.8-0.2-1.2-1.5-5.9-0.2-1.9-0.2-0.6-0.3-0.6-0.4-0.4-0.4-0.5 0-0.7 0-0.6-0.2-0.5 0.3-0.3-0.2-0.5-0.8-0.9-0.1-0.4 0-0.5 0.1-0.8 1-3.4 0.8-2.4 0.4-0.6z\"\n                id=\"ARK\" name=\"Catamarca\">\n            \u003c/path>\n            \u003cpath\n                d=\"M385.7 182.1l0.3 0 5.6 0.5 1.4-0.4 0.4-0.2 0.2-0.1 1.5-0.2 0.5-0.1 0.2 0 0.2 0 0.1 0.1 0.5 0.2 0.2 0.1 0.3 0.1 0.2 0 0.1 0 0.4-0.2 0.1 0 0.1-0.2 0.2-0.1 0.2-0.2 0.3-0.1 0.2-0.1 0.9 0.1 0.3 0.1 0.1 0.1 0.1 0.1 0 0.1 0 0.1 0.1 0.1 0 0.2-0.1 0.3-0.3 1.1 0 0.1-0.1 0.3 0 0.3 0.1 0.2 0 0.1 0.3 0.4 0 0.1 0 0.2 0 0.1 0 0.1-0.3 1.2 0 0.3 0 0.2 0 0.1 0 0.2 0.1 0 0.3 0.2 0.1 0.1 0.2 0 0.2 0 0.4 0 0.4 0.1 0.2 0 0.1 0.1 0.2 0.1 0.2 0.2 0.3 0.3 0.2 0.4 0.2 0.3 0.2 0.2 0.2 0 0.1 0.1 0.2 0 0.6 0 0.6 0 0.9 0.3 0.2 0.1 0.1 0.1 0.2 0.1 0.2 0.3 0 0.1 0.3 0.3 0.2 0.2 0.2 0 0.2 0.1 0.2-0.1 0.4-0.2 0.4-0.2 0.4-0.1 0.1 0 0.3 0 0.2-0.1 0.3-0.1 0.2-0.1 0.3 0 0.2 0 0.1 0.1 0.1 0.1 0 0.2-0.1 0.4 0 0.2 0.1 0.3 0.1 1 0.2 0.8 0 0.1 1 1.4 0.3 0.3 0.2 0.2 0 0.1 0 0.1 0.1 0.4 0.1 0.2 0.2 0.3 0.3 0 0.5-0.5 0.3-0.2 1.3-0.3 9.2 0.4 1.6 0 1.5-0.3 0.3-0.1 0.2-0.1 0.1-0.2 0.4-0.4 0.1-0.1 0-0.1 0.1-0.2 0.1 0 0-0.1 0.2-0.1 0.2-0.1 0.5-0.3 0.6 0 4.1 1.5 4 1.7 0.7 1 0.7 0.5 0.2 0.3 0.1 0.2 0.1 0.1 0.1 0.2 0.2 0.8 0.2 1.9 0.2 0.4 0.8 1 0.6 0.7 0.4 0.3 0.1 0 0.5 0.2 0.3 0.2 0 0.2 0 0.2 0 0.1 0 0.1-0.4 0.7-0.2 0.2-0.1 0.2-0.2 0.3 0 0.1 0 0.2 0 0.1 0.3 0.4 0.2 0.2 0.4 0.3 3.5 1.7 0.9 0.6 2.5 2.6 0.5 0.2 0.2 0.1 3.6 3.7 0.7 1.2 0.1 0.4 0.1 0.2 0 1.1 0 0.5 0 0.3 0.2 1.4 0.2 0.9 1.4 3.2 1.2 2.7 0.8 2.2 3.4 7.1-1.7 5-0.3 0.7-0.4 0.7-0.1 0.3-0.3 0.9-0.5 1.7-0.2 0.7 0 0.4-1.7 5.1-0.4 1.2-0.3 0.8-1.4 4.1-0.2 1.5 0 4.2 0.1 8.5 0 6.4-2 0.4-1 0-0.4-0.1-0.1 0-0.2-0.1-0.3-0.2-0.1-0.1-0.2 0-1-0.2-0.8 0-1 0.2-0.5 0.2-0.8 0.5-1.1 0.4-1 0.1-1-0.1-0.3 0-0.7 0.2-0.2 0-0.2 0-0.5-0.3-0.3-0.1-0.2-0.1-0.2 0-1.1 0.2-0.1 0-0.5-0.3-0.2-0.1-0.1-0.1-0.2 0.1-0.4 0.2-0.4 0-0.2 0-0.1 0-0.2-0.1-0.6-0.3-0.5-0.2-1.4-0.3-0.5-1.5-0.6-1-0.2-0.2-0.1-0.1-0.2 0.1-0.1 0-0.2-0.1-0.2-0.2-0.1-0.1 0-0.2 0-0.7-0.3-1 0-0.2 0-0.4-0.1-0.3-0.1-0.1-0.1-0.1-1.2-0.1-0.3-0.1-0.1 0-0.2-0.2-1.7-1.7-0.2-0.2-0.1-0.2 0-0.3 0-1.2-0.2-0.6-0.7-1.4-0.2-0.6 0.9-6.6-1.1-1-0.1-0.8 0.8-2.5-0.1-0.2 0-0.1-0.4-0.6-0.3-0.6-0.3-0.4-0.2-0.4-0.8-2-0.2-0.3-0.2-0.1-0.1-0.1-0.9-0.4-0.2-0.1-0.1-0.2-0.6-0.8-0.1-0.2-1-1.6-0.3-0.3-0.2-0.2-0.4-0.3-0.9-0.7-0.3-0.3-0.1-0.2-0.5-1.1-0.1-0.1-0.2-0.2-1.3-0.8-0.2-0.2-0.1-0.1 0-0.1-0.1-0.3-0.2-1-0.3-0.5-0.6-1.1-0.2-0.2-2.9-2.3-0.2-0.2-0.5-0.9-0.2-0.1-0.1-0.2-1.1-0.4-0.2-0.2-0.6-0.4-0.3-0.3-0.5-0.9-0.2-0.1-0.1-0.1-0.8-0.5-0.1-0.1-0.1-0.2-0.2-0.4-0.1-0.4-1-1-0.4-0.4-1-0.2-0.1-0.1-0.1-0.1-0.1-0.1 0-0.1-0.1-0.3-0.1-0.3-0.2-0.2-0.2-0.3-1.2-0.8-0.9-0.5-0.3-0.4-0.5-0.8-0.1-0.1-0.2-0.1-0.6 0-2.6-0.9-0.6 0-0.3 0-0.5 0.1-0.3 0-0.2 0-0.3-0.1-0.2 0-0.2-0.1-1.1-0.8-0.3-0.1-0.2 0-0.5 0.1-0.6 0.1-1.1 0.5-0.1 0-0.2 0-0.3 0-0.3 0-0.6-0.3-0.2 0-0.2 0-1.1 0.4-0.5 0-0.8-0.3 0-0.1-0.1-0.2-0.1-0.2 0-0.7 0.1-1.2 0.1-0.3 0-0.1 0.3-0.5 0.3-0.4 0.1-0.1 0-0.3 0-0.2-0.1-0.6 0.1-1.5 0.1-0.3 0.1-0.2 0.1 0 0.1 0 0.2-0.1 0.1-0.1 0.1-0.2 0-0.1 0-0.2-0.1-0.1 0-0.1-0.2-0.3-0.2-0.5-0.4-0.3-0.3-0.4-0.1-0.9 0-1 0.1-0.8 0.6-0.9 0.1-0.2 0.3-0.2 0.2-0.1 0.3-0.1 0.2-0.1 0.2-0.4 0-0.3 0-0.2-0.1-0.3-0.1-0.1-0.1-0.2-0.1-0.1-0.2-0.3-0.5-0.4-0.3-0.2-0.1-0.3-0.3-0.8-0.2-0.8-0.3-0.4-0.3-0.4-1.4-1.3-0.2-0.6-0.2-0.9-0.3-0.8-0.3-0.5-0.2-0.9-0.6-0.6-3.1-2.6-0.1-0.1-0.2 0-1 0.1-0.2-0.1-0.2-0.1-0.3-0.1-0.1-0.1-0.1-0.2-0.3-0.5-0.1-0.2-0.2-0.1-0.1 0-0.2 0.1-0.2 0.1-0.4 0.1-0.2 0-0.3 0-0.2-0.1-0.2 0-0.4-0.3-0.1-0.1-1.4-0.4 0.9-1 1.1-0.9 0.9-1.2 0.2-0.4 0.3-1.2 0.2-0.3 0.5 0.2 0.4 0.3 0.3 0.1 0.2-0.2 0.4-1 0.5-0.7 0.8-1.8 0.4-0.4 0-0.2-0.1-0.1 0-0.2 0.2-0.4 0.3-0.2 0.3-0.2 1.2-0.3 0.6-0.4 0.3-0.7 0.8-3.5z\"\n                id=\"ARF\" name=\"La Rioja\">\n            \u003c/path>\n            \u003cpath\n                d=\"M375 196.8l1.4 0.4 0.1 0.1 0.4 0.3 0.2 0 0.2 0.1 0.3 0 0.2 0 0.4-0.1 0.2-0.1 0.2-0.1 0.1 0 0.2 0.1 0.1 0.2 0.3 0.5 0.1 0.2 0.1 0.1 0.3 0.1 0.2 0.1 0.2 0.1 1-0.1 0.2 0 0.1 0.1 3.1 2.6 0.6 0.6 0.2 0.9 0.3 0.5 0.3 0.8 0.2 0.9 0.2 0.6 1.4 1.3 0.3 0.4 0.3 0.4 0.2 0.8 0.3 0.8 0.1 0.3 0.3 0.2 0.5 0.4 0.2 0.3 0.1 0.1 0.1 0.2 0.1 0.1 0.1 0.3 0 0.2 0 0.3-0.2 0.4-0.2 0.1-0.3 0.1-0.2 0.1-0.3 0.2-0.1 0.2-0.6 0.9-0.1 0.8 0 1 0.1 0.9 0.3 0.4 0.4 0.3 0.2 0.5 0.2 0.3 0 0.1 0.1 0.1 0 0.2 0 0.1-0.1 0.2-0.1 0.1-0.2 0.1-0.1 0-0.1 0-0.1 0.2-0.1 0.3-0.1 1.5 0.1 0.6 0 0.2 0 0.3-0.1 0.1-0.3 0.4-0.3 0.5 0 0.1-0.1 0.3-0.1 1.2 0 0.7 0.1 0.2 0.1 0.2 0 0.1 0.8 0.3 0.5 0 1.1-0.4 0.2 0 0.2 0 0.6 0.3 0.3 0 0.3 0 0.2 0 0.1 0 1.1-0.5 0.6-0.1 0.5-0.1 0.2 0 0.3 0.1 1.1 0.8 0.2 0.1 0.2 0 0.3 0.1 0.2 0 0.3 0 0.5-0.1 0.3 0 0.6 0 2.6 0.9 0.6 0 0.2 0.1 0.1 0.1 0.5 0.8 0.3 0.4 0.9 0.5 1.2 0.8 0.2 0.3 0.2 0.2 0.1 0.3 0.1 0.3 0 0.1 0.1 0.1 0.1 0.1 0.1 0.1 1 0.2 0.4 0.4 1 1 0.1 0.4 0.2 0.4 0.1 0.2 0.1 0.1 0.8 0.5 0.1 0.1 0.2 0.1 0.5 0.9 0.3 0.3 0.6 0.4 0.2 0.2 1.1 0.4 0.1 0.2 0.2 0.1 0.5 0.9 0.2 0.2 2.9 2.3 0.2 0.2 0.6 1.1 0.3 0.5 0.2 1 0.1 0.3 0 0.1 0.1 0.1 0.2 0.2 1.3 0.8 0.2 0.2 0.1 0.1 0.5 1.1 0.1 0.2 0.3 0.3 0.9 0.7 0.4 0.3 0.2 0.2 0.3 0.3 1 1.6 0.1 0.2 0.6 0.8 0.1 0.2 0.2 0.1 0.9 0.4 0.1 0.1 0.2 0.1 0.2 0.3 0.8 2 0.2 0.4 0.3 0.4 0.3 0.6 0.4 0.6 0 0.1 0.1 0.2-0.8 2.5 0.1 0.8 1.1 1-0.9 6.6 0.2 0.6 0.7 1.4 0.2 0.6 0 1.2 0 0.3 0.1 0.2 0.2 0.2 1.7 1.7 0.2 0.2 0.1 0 0.3 0.1 1.2 0.1 0.1 0.1 0.1 0.1 0.1 0.3 0 0.4 0 0.2 0.3 1 0 0.7 0 0.2 0.1 0.1 0.2 0.2 0.2 0.1 0.1 0 0.2-0.1 0.1 0.1 0.2 0.2 0.6 1 0.5 1.5-5.3 0.3-0.7-0.2-0.2 0-0.1-0.1-0.1 0-0.2-0.3-0.2-0.1-0.3-0.1-0.4-0.1-0.3 0-0.2 0-0.7 0.2-1.7 0.2-0.5-0.1-0.3 0-0.6-0.2-0.9-0.2-0.5 0.3-0.2 0.2-0.1 0.2-0.1 0.2 0 0.2 0 0.1 0 0.3 0.1 0.6 0.1 0.2-0.1 0.4 0 0.1 0.1 0.1 0 0.2 0.1 0.3 0 0.2-0.1 0.1-0.3 1.1 0 0.3-0.1 0.2 0.1 0.5 0 0.4 0 1.5 0 0.8 0 1.6-1.5-1.1-0.6-0.1-0.2 0.2-0.2 0.1-0.3 0.1-1.4 0-1.2 0.2-0.6 0.1-0.1 0-0.4 0.2-0.2-0.1-0.1 0-0.3 0.2-0.1 0-1.9-0.3-0.2-0.1-0.4-0.8-0.3-0.2-0.3-0.3-0.8-0.4-0.2-0.2-0.2-0.8-0.2-0.3-0.6-0.6-0.7-0.5-0.7 0-2.3 0.6-0.2 0.1-0.9 0.7-0.7 0.3-0.4 0.1-2.5 0.2-0.3 0.2-0.2 0.2-0.3 0.5-0.6 0.5-3.7 2.5-1.1 0.6-4 0.1-0.2-0.1-0.2-0.2-0.4-6.1 0-0.1-0.1 0-0.3 0-1 0.2-0.7-0.1-0.3-0.2-0.4-0.3-0.2-0.3-0.1-0.2-0.2-0.4-0.8-1-0.3-0.3-0.2-0.1-0.3-0.1-0.3-0.1-0.2 0.1-0.1 0-0.1 0.1-0.1 0.1-0.3 0.4-0.1 0.1-0.1 0.1-0.3 0-0.3 0.2-0.1 0.1-0.1 0.2-0.3 0.7 0 0.1-0.1 0.1-0.1 0-0.1 0.1-0.2 0.1-0.4 0.1-1-0.2-1.1-0.1-0.6 0.1-0.1 0-0.4 0.3-0.5 0.4-0.2 0.2-0.5 0.2-1.3 0.4-0.1 0-0.2 0.2-0.1 0-0.1 0.2-0.1 0.1-0.1 0.2 0 0.1 0 0.2 0 1.3 0 0.3 0 0.2-0.1 0.1 0 0.2-0.1 0.1-0.1 0.1-0.2 0.1-0.2 0.1-0.2 0.1-2.4 0.1-4 1-1-0.2-0.4-0.2-0.9 0-3.2 0.5-0.2 0.1-0.3-0.4-0.5-0.2-0.3 0-0.3-0.2-0.1-0.6 0-0.2 0-0.5 0-0.2-0.1-0.3-0.2-0.5-0.1-0.3 0.1-0.2 0.1-0.4 0.1-0.3-0.1-0.1-0.4-0.3-0.1-0.2 0.1-0.5-0.1-0.2-0.1-0.2-0.4-0.4-0.1-0.2 0.1-0.3 0.3-0.2 0.4 0 0.9 0.4 0.5 0 0.2-0.3 0.2-0.9 0.2-0.3 0.2-0.3 0.1-0.3-0.1-0.5-0.2-0.4-0.4-0.5-0.4-0.3-0.4-0.3-0.9-0.1-0.8 0-0.7-0.2-0.7-0.7-0.2-0.5-0.2-0.5-0.1-0.6 0-1-0.2-0.4-0.6-0.8-1.1-2.2-0.2-0.6-0.1-0.5 0.3-1 0-0.9 0-0.9 0.1-0.5 0.3-0.7 0.1-0.5-0.1-0.5-0.2-0.5 0-0.4 0.5-1 0.1-0.4-0.1-0.9 0.1-0.5 0.1-0.4 1.2-1.8 0.2-0.2 0.4 0.2 0.2 0.5 0.1 0.5 0.2 0.3 0.3 0 0.4-0.3 0.2-0.4 0.2-0.7 0.2-0.5 0.5-0.8 0.3-0.2 0.9 0.2 0.3-0.1 0-0.3-0.3-0.3-0.6-0.6-0.3-0.4-0.2-0.3-0.1-0.5 0.4-3.3 0.3-0.8 0.1-0.2 0.4-0.5 0.1-0.3 0-0.2-0.1-0.3 0-0.3 0.1-0.5 0.1-0.3 0.4-0.8 0.3-0.8 0.4-1.9 0.4-0.6 0.4-0.3 0.3-0.1 0.3-0.3 0.1-0.5-0.1-0.5-0.5-0.9 0-0.4 0.6-0.2 1.7 0.8 0.7 0.2 0.7-0.2 0.6-0.3 0.6-0.5 0.5-0.6 0.2-0.4 0.1-0.5 0-0.9 0.1-0.4 0.1-0.2 0.1-0.2 0.1-0.2 0.5-0.2 0.1-0.1 0.3-0.9-0.3-0.9-0.6-0.6-0.8-0.3-0.8 0.1-0.3-0.1-0.2-0.4 0.1-0.3 0.7-1.1 0.3-0.9 0.1-0.9 0.1-3.2-0.2-2 0-0.1-0.2-0.3-0.5-0.4-0.2-0.5 0-0.5 0-0.7 0.1-0.8-0.5-2.2-0.1-0.3-0.1-0.3-0.2-0.2-0.2-1.2-0.2-0.4-0.1-0.3-0.2-0.3 0-0.4 0.1-1.2 0.2-0.4 0.4-0.3 0.2-0.1 0.2-0.1 0.2-0.2 0.1-0.2 0-0.2-0.3-0.3 0-0.1 0.1-0.2 0.1 0 0.1-0.1 0.3-0.3 0.6-0.3 0.2-0.2 0.2-0.3 0-0.2 0-0.1 0.4-0.2 1-0.1 0.5-0.3 0.4-0.5 0.1-0.5 0-0.6-0.1-1.2-0.1-0.5 0-0.5 0.1-0.4 0.1-0.5 0.2-0.3 0.3-0.4 0.1-0.2 0-0.1 0-0.2 0.1-0.3 0.6-1 0-0.5 0-0.5-0.3-1-0.1-0.5 0-0.8 0.3-0.8 0.4-0.7 0.4-0.6 0.2-0.1 0.1-0.1 0.2-0.1 0-0.2 0.1-2.5 0.4-1.4z\"\n                id=\"ARJ\" name=\"San Juan\">\n            \u003c/path>\n            \u003cpath\n                d=\"M362.5 290.8l0.2-0.1 3.2-0.5 0.9 0 0.4 0.2 1 0.2 4-1 2.4-0.1 0.2-0.1 0.2-0.1 0.2-0.1 0.1-0.1 0.1-0.1 0-0.2 0.1-0.1 0-0.2 0-0.3 0-1.3 0-0.2 0-0.1 0.1-0.2 0.1-0.1 0.1-0.2 0.1 0 0.2-0.2 0.1 0 1.3-0.4 0.5-0.2 0.2-0.2 0.5-0.4 0.4-0.3 0.1 0 0.6-0.1 1.1 0.1 1 0.2 0.4-0.1 0.2-0.1 0.1-0.1 0.1 0 0.1-0.1 0-0.1 0.3-0.7 0.1-0.2 0.1-0.1 0.3-0.2 0.3 0 0.1-0.1 0.1-0.1 0.3-0.4 0.1-0.1 0.1-0.1 0.1 0 0.2-0.1 0.3 0.1 0.3 0.1 0.2 0.1 0.3 0.3 0.8 1 0.2 0.4 0.1 0.2 0.2 0.3 0.4 0.3 0.3 0.2 0.7 0.1 1-0.2 0.3 0 0.1 0 0 0.1 0.4 6.1 0.2 0.2 0.2 0.1 4-0.1 1.1-0.6 3.7-2.5 0.6-0.5 0.3-0.5 0.2-0.2 0.3-0.2 2.5-0.2 0.4-0.1 0.7-0.3 0.9-0.7 0.2-0.1 2.3-0.6 0.7 0 0.7 0.5 0.6 0.6 0.2 0.3 0.2 0.8 0.2 0.2 0.8 0.4 0.3 0.3 0.3 0.2 0.4 0.8 0.2 0.1 1.9 0.3 0.1 0 0.3-0.2 0.1 0 0.2 0.1 0.4-0.2 0.1 0 0.6-0.1 1.2-0.2 1.4 0 0.3-0.1 0.2-0.1 0.2-0.2 0.6 0.1 1.5 1.1 0.1 1.1 0.5 2.2 0.5 0.4 0.2 0.2 0.2 0.3 0 0.2 0 0.4 0.1 0.1 0.1 0.2 0.1 0.2 0.1 0.2 0.1 0.7 0.3 0.7 0 0.4 0.1 0.3 0.4 2 0.1 0.4 0.2 0.2 0.2 0.3 0.2 0.2 0.2 0.2 0.1 0.4 0.1 0.4 0.2 0.3 0.1 0.3-0.4 0.7-0.1 0.7-0.1 0.2 0.3 1.1 0 0.5-0.4 0.3-0.1 0.3 0.2 0.7 0.4 1 0 0.3-0.1 0.5 0 0.3 0.1 0.2 0.2 0.5 0.1 2.3-0.1 1.9 0.1 0.7 0.2 0.2 0 0.9 0.5 1.2 0 0.4 0 1.1 0 0.5 0.2 0.6 2 3.4 0.4 0.4 0.1 0.3 0.3 0.8 0.1 0.3 0.3 1.1 0.5 0.8 0.5 1.7 0 0.5 0.2 0.3 0.4 0.3 0.7 0.5 0.3 0.3 0.4 0.3 0.2 0.5 0.2 1.1 0.3 0.4 0.3 0.2 0.3 0.2 0.2 0.4 0.1 0.8 0.4 0.6 0 0.4-0.1 0.8-0.1 1.3-0.1 0.5-0.3 0.4-0.1 0-0.3-0.2-0.1 0-0.1 0.1-0.1 0.4-0.3 0.5 0 0.3 0.2 0.6 0 1.9 0.3 0.5-0.3 0.5 0.2 0.4 0.3 0.2 0.2 0.5 0.1 2.2 0.5 1.6 0.1 0.5 0.2 0.4 0.9 1.1 2.5 4.9 0.5 1.9 0.1 0.5-0.2 1.3 0 0.3 0.3 1 0.1 0.4 0.1 0.3 0.4 0.8 0.1 0.4 0 0.4-0.4 1.5 0.2 0.3 0.1 0.2 0.1 0.2 0 0.3-0.1 0.3-0.1 0.2-0.1 0.1 0.3 1.6 0 0.4-0.3 1.6 0 2.3-0.1 0.5-0.7 1.4-0.2 2.6-0.9 4-0.1 1.9-0.3 1.2 0 0.4 0.1 0.8 0.2 0.1-9.2 0-1.6 0-23 0-0.4 0.2-0.3 0.3-0.2 1.7-0.1 1.1 0.1 0.4 0.1 0.3 0.6 3.1 0.2 14.3 0 18.9-3.7-0.5-0.4-0.3-0.3-0.4-0.7-1.4-0.3-0.3-0.4-0.2-1.3 0-0.3 0-0.4-0.3-0.3-0.1-0.6 0.1-0.2-0.1-0.4-0.2-0.8-1-0.5-0.2-2.6 0.3-1.1-0.2-1-0.3-0.7-0.5-0.4-0.8-0.5-2-0.5-0.8-0.4-0.2-1-0.4-0.9-0.2-1.3-0.6-0.9-0.1-3.6 0.7-1.1 0-1-0.3-0.9-0.3-1.7-1-0.7-0.7-1.5-2-0.1-0.3 0.1-0.3 0.3-0.4 0.2-0.3 0-0.3 0-0.5 0.1-0.2-0.1-0.4-0.1-1.1-0.3-0.4-0.3-0.1-0.3-0.2-0.6-0.3-0.1 0-0.8-0.7-0.2-0.3-0.1-0.2-0.3-1-0.2-0.5-0.2-0.4-0.7-0.6-0.4-0.2-0.1-0.1-0.1-0.1-0.1-0.1-0.2-0.5-0.4-0.4-0.1-0.2-0.2-0.2-0.1-0.1-1.6-0.4-0.2-0.2-0.1-0.1-0.2-0.3-0.5-0.9-0.6-1.7 0-0.4-0.5-1.7-0.1-0.2-0.1-0.1-0.2-0.3-0.2-0.1-0.2 0-0.1 0-0.1 0-0.1 0.1-0.1 0.1-0.2 0.2-0.1 0.1-0.1 0-0.1 0-0.2 0-0.1-0.1-0.1-0.1-0.1-0.1-0.2-0.4-0.2-0.7-0.1-0.2 0-0.2 0-0.5 0-0.2 0.1-0.2 0.1-0.1 0.1-0.1 0-0.1 0.1-0.1 0.1-0.1 0-0.3 0-0.8 0-0.3-0.1-0.2-0.1-0.4-0.1-0.1-0.3-0.3-0.8-0.6-0.1-0.2 0.1-0.3 0.3-0.9 0.1-0.2 0.4-0.4 0.1-0.3 0-0.4-0.7-1.6 0.1-0.3 0.1-0.5 0.1-0.1 0.2-0.2 0.1-0.1 0.1-0.2-0.2-0.2-0.4 0-0.2-0.1 0-0.9 1.3-1.3-0.1-0.9-0.3-0.5-0.9-2.6-0.1-0.4 0.3-0.9 0-0.5-0.2-1.1 0.2-1-0.1-0.4-0.3-0.3-0.3-0.5-0.5-1.6-0.1-0.4 0.3-0.2 0.4-0.2 0.2-0.2-0.2-0.6-0.7-0.5-1-0.1-0.8-0.3-0.4-1 0.8-1.3 3.2-1 0.4-1.8-0.1-1.8 0.4-1.8 1.6-3.9-0.1-0.3-0.3-0.3-0.3-0.3-0.2-0.5 0.2-0.1 0.3-0.1 0.4-0.2 0.5-0.8 0.2-2 0.3-0.8 0.4-0.4 0.8-0.8 0.4-0.5 0.4-1.2 0.3-0.6 1-0.8 0.2-0.5 0-0.5-0.1-0.8 0-0.7 0.1-0.6 0.2-0.2 0.2-0.2 1-0.2 0.5 0.1 0.4 0.1 0.7 0.2 0.1-0.1 0.1-0.1 0-0.2 1.5-0.6 0-0.2-0.1-0.6-0.5-1-0.2-0.4-0.1-0.4 0-0.2 0.1-0.2 0.1-0.4 0.2-1.9 0-1.2-0.2-0.6-0.4-0.1-0.3 0.1-0.2-0.1 0-0.7 0.2-1 0-0.4-0.3-1.9 0-0.6 0.1-0.3 0.7-0.5 0.3-0.3 0-0.4-0.6-0.8-0.1-0.4 0-0.5 0.4-1.4 0-0.3-0.1-0.2 0-0.2 0.1-0.3 0.1-0.1 0.4-0.1 0.2-0.1 0.1-0.3 0-1.2 0.1-0.4 0.2-0.4 0.6-0.7 0.1-0.3 0-0.5-0.4-0.9-0.1-1.4-0.5-0.6-0.7-0.4-0.7-0.2-0.8 0.1-0.9 1.3-0.5 0.1-0.7-1.5-0.2-0.4-0.7-0.5-0.3-0.4-0.2-0.4 0-0.5 0.4-1.5-0.1-0.5-0.2-0.4-0.1-0.4 0.2-0.5 0.3-0.2 0.6-0.2 0.3-0.2 0.2-0.4 0.2-1 0.1-0.5 0.4-0.7 0-0.3-0.3-0.2-0.5-0.2-0.3-0.2-0.7-0.7-1.1-1.3-0.3-0.8-0.5-2.6-0.1-0.6 0.1-0.5 0.1-0.2 0.1-0.1 0.5-0.1 0.1 0-0.4-0.7 0-0.4 0-0.5 0-0.5-0.3-0.5-0.3-0.3-0.8-0.4-0.4-0.8 0.1-1.8-0.3-0.4z\"\n                id=\"ARM\" name=\"Mendoza\">\n            \u003c/path>\n            \u003cpath\n                d=\"M358.9 386.4l0.1 0.2 0.8 0.6 0.3 0.3 0.1 0.1 0.1 0.4 0.1 0.2 0 0.3 0 0.8 0 0.3-0.1 0.1-0.1 0.1 0 0.1-0.1 0.1-0.1 0.1-0.1 0.2 0 0.2 0 0.5 0 0.2 0.1 0.2 0.2 0.7 0.2 0.4 0.1 0.1 0.1 0.1 0.1 0.1 0.2 0 0.1 0 0.1 0 0.1-0.1 0.2-0.2 0.1-0.1 0.1-0.1 0.1 0 0.1 0 0.2 0 0.2 0.1 0.2 0.3 0.1 0.1 0.1 0.2 0.5 1.7 0 0.4 0.6 1.7 0.5 0.9 0.2 0.3 0.1 0.1 0.2 0.2 1.6 0.4 0.1 0.1 0.2 0.2 0.1 0.2 0.4 0.4 0.2 0.5 0.1 0.1 0.1 0.1 0.1 0.1 0.4 0.2 0.7 0.6 0.2 0.4 0.2 0.5 0.3 1 0.1 0.2 0.2 0.3 0.8 0.7 0.1 0 0.6 0.3 0.3 0.2 0.3 0.1 0.3 0.4 0.1 1.1 0.1 0.4-0.1 0.2 0 0.5 0 0.3-0.2 0.3-0.3 0.4-0.1 0.3 0.1 0.3 1.5 2 0.7 0.7 1.7 1 0.9 0.3 1 0.3 1.1 0 3.6-0.7 0.9 0.1 1.3 0.6 0.9 0.2 1 0.4 0.4 0.2 0.5 0.8 0.5 2 0.4 0.8 0.7 0.5 1 0.3 1.1 0.2 2.6-0.3 0.5 0.2 0.8 1 0.4 0.2 0.2 0.1 0.6-0.1 0.3 0.1 0.4 0.3 0.3 0 1.3 0 0.4 0.2 0.3 0.3 0.7 1.4 0.3 0.4 0.4 0.3 3.7 0.5 0 0.2-0.1 4.1 0 24.7 0.1 0.6 0.4 0.4 1 1.2 2.7 4.3 0.2 0.6 0.1 0.5 0 0.3 0.1 0.3 0.3 0.2 0.1 0-2.2 0.6-0.7 0-1-0.4-0.3 0-0.4 0.1-0.2 0.1-0.3 0.1-0.6-0.3-0.5-0.6-0.2 0-0.9 0.8-0.3 0.1-0.7 0.4-1.4 1.7-0.6 0.4-0.7 0.1-0.7 0.4-0.6 0.6-0.5 0.7-0.6 1.2-0.3 0.3-0.3 0.4-0.4 0.2-0.9 0.4-0.2 0.4-0.2 0.3-0.6 0.5-0.2 0.3-0.4 1.4-0.1 0.3-0.1 0.1-1.1 0.7-0.2 0.2-0.1 0.2-0.8 1.4-0.2 0.4-0.2 0.2-0.2 0.1-1 0.5-0.5 0.3-0.2 0.1-0.5 0-0.7 0-0.2 0.1-0.3 0.1-1 0.8-0.1 0-0.5 0.2-0.7 0.4-0.4 0.3-0.3 0.5-0.5 0.7 0 0.1-0.1 0.3-1.1 1.6-0.4 0.4-0.8 0.6-1.5 1.5-0.5 0.4-0.5 0.1-1.9-0.2-0.6 0-0.4 0.1-5 3-0.5 0.4-0.3 0.4-0.1 0.2 0 0.2 0 0.5-0.1 0.3-0.3 0.7-0.1 0.5-0.2 1.6 0 0.3-0.2 0.6-0.1 0.3 0.1 0.8 0 0.3-0.2 0.5-0.4 0.8-0.8 2.1-0.1 0.6 0 1.4-0.1 0.7-0.2 0.5-0.2 0.3-0.2 0.1-0.3 0.2-0.2 0.1-0.2 0-0.5 0-0.1 0-0.3 0.3-0.2 1.2-0.2 0.5-0.6 0.3-1.7-0.1-1.7 0.6-0.8 0-0.7-0.6-0.4-0.4-0.4-0.4-0.4-0.1-0.5 0.1-0.3 0.2-0.9 0.9-0.6 0.5-0.7 0.4-0.8 0.2-0.6-0.1-0.3-0.1-0.7-0.1-0.3 0-0.4 0.1-0.5 0.4-0.3 0.2 0 0.1-0.5 0-0.6 0.2-1 0.5-0.2 0.1-0.2 0.3-0.2 0.2-0.1 0.3-0.1 0.2-0.1 0.4 0 0.2-0.3 0.2-0.7 0.2-0.3 0.2-0.2 0.1-0.1 0.4-0.1 0.1-0.1 0.2-0.4 0.3-0.1 0.1-0.1 0.3-0.1 0.2 0 0.3 0.1 0.3 0.2 0.4 0.4 0.3 0.4 0.2 0.4 0.3 0.3 0.4 0.3 0.5 0.1 0.6-0.1 0.6-0.2 0.4-0.3 0.5-1.3 1.5-0.3 0.6-0.1 0.1-0.2 0.2-0.5 0.3-0.3 0.2-0.6 0.3-1.1 0.4-0.6 0-1.3-0.1-4-1.6-0.7-0.1-1.6 0-1.4-0.3-2.6-0.2-0.2 0 0-0.3 0.4-1.1 0-0.6-0.2-0.7-0.3-0.4-0.8-1.3-0.2-0.6-0.7-2.9 0.1-0.3 1.6-1.7 0.4-0.9 0.1-1 0-0.2-0.2-0.3-0.1-0.3 0.1-0.2 0.4-0.7 0.7-2.5 0.2-0.3 0.2-0.1 0.9 0.3 0.3 0 0.2-0.2 0.8-2 0.1-0.4 0-0.3 0-0.3-0.1-0.2-0.1-0.2-0.3-0.2-0.1 0-0.3 0.1-0.1 0.1 0 0.2-0.1 0.1-0.3-0.1-0.1-0.1-0.5-0.7-0.6-0.7-0.3-0.4-0.2-0.4 0.1-0.2 0.1-0.4 0.1-0.1-0.1-0.3 0-0.3 0.1-0.8 0.1-0.3 0.1-0.2-0.1-0.2-0.2-0.2 0-0.2 0.3-0.4 0.7 0 0.9 0.4 0.8 0.2 0.3-1.1-0.1-0.3-0.1-0.5-0.1-0.3 0.1-0.3 0.1-0.1 0.2-0.1 0.1-0.2 0.7-1.7 0.2-0.6-0.1-0.4-0.3-0.3-0.7-0.6-0.2-0.3-0.1-0.4 0-0.6-0.1-0.6-0.4-1.1-0.1-0.6 0.1-0.5 0.2-0.5 0.1-0.4-0.4-0.8-0.1-0.6 0.1-0.6 0.2-0.5 0.3-0.4 0.3 0 0.7 0.9 0.2 0.2 0.3 0.2 0.3 0.1 0.5-0.1 0.5-0.1 0.4 0.1 0.3 0 0.4-0.4 0.1-0.9-0.9-0.9 0.5-0.9 0.3-0.3 0.4-0.7 0.2-0.4 0.2-0.4-0.3-0.8 0-0.5 0.3-0.5 0.5-0.3 0.4-0.3 0.2-0.7 0.2-2.2-0.3-3.6-0.3-2 0-0.7 0.3-1.7 0.3-0.7 0.6-0.6 1.9-1 0.5-0.4 0.3-0.4 0.1-0.2 0.2-0.1 1.5-0.2 0.4-0.2 1.2-0.9 0.6-0.3 0.8 0 0.9 0.1 0.4-0.1 0.3-0.3 0.3-0.6 0.2-0.2 0.6-0.3 0.1-0.1 0-0.2-0.1-0.2-0.1-0.2 0-0.2 0-0.3 0-0.2 0.2-0.4 0.5-0.7 0.2-0.4 0.1-0.5-0.3-1-0.6-0.7-0.8-0.5-0.7-0.6-0.5-0.9-0.9-4.3 0-0.8 0-0.8 0.2-0.9 0-0.1 0-0.1-0.1-0.5-0.2-0.5 0-0.5 0.3-0.4 0-0.2 0-0.1 0-0.2 0-0.1-0.6-0.8-0.2-0.4-0.1-0.6-0.2-0.5-0.5-1-0.2-1.1-0.8-1.6-1-3.4-0.2-1.2 0-0.6 0.2-0.3 0.2-0.3 0.3-0.4 0.5-0.3 0.1-0.1 0-0.3-0.2-0.5-0.1-0.3 0.2-0.5 0.3-1 0-0.5-0.1-0.6-0.2-0.5-0.7-0.9-0.5-1.2-0.3-0.7 0-0.6 0.2-0.5 0.8-1 0.3-0.6 0-0.5-0.1-0.5 0-0.5 0.2-0.6 0.3-0.3 0.7-0.5-0.7-0.6-0.3-0.4-0.2-1.3-0.1-0.3-0.7-0.4-0.4-0.4 0.1 0 0.4 0.1 0.4 0 0.4-0.2 0.2-0.4-0.1-0.4-0.6-0.4 0-0.2 0.1-0.2 0-0.2 0.1-0.2 0-0.1 0-0.1-0.1-0.3-0.2-0.1-0.2-0.1-0.2-0.1-0.1-0.3 0-0.2 0.2-0.2 0.1-0.2 0.1-0.2 0.5-1.4 0.1-0.5 0-1 0.1-0.4 0.3-0.3 0.4 0 0.4 0.3 0.4 0.2 0.3-0.2 0-0.4-0.3-1.8 0.1-1 0.1-1.1 0.4-1 0.3-0.1 0.4 0 0.4 0.1 0.4 0.1 0.4-0.1 0.3-0.3 0.3-0.4 0.1-0.9 0.2-0.4 0.4-0.1 0.4 0.1 0.8 0.4 0.2 0.1 0.1 0.1 0.2 0.1 1.8-0.5 0.2-0.3 0-0.6-0.1-0.3-0.3-0.5-0.1-0.3 0.1-0.3 0.3-0.6 0.1-0.2-0.1-0.2 0-0.3 0.1-0.2 0.1-0.1 0.2-0.1 0.4-0.1 0.3-0.2 0.8-1.1 0.1 0 0.2-0.1 0.1-0.1 0-0.2 0.1-0.3 0-0.2 0.2-0.5 0.2-0.1 0.2-0.1 0.5 0 1 0.6 0.5 0 0.4-0.3 0.4-0.4 0.1-0.2z\"\n                id=\"ARQ\" name=\"Neuquén\">\n            \u003c/path>\n            \u003cpath\n                d=\"M331.2 543.2l0.2 0 10.9-0.1 37.9 0.1 2.4 0 17.7 0 7.3 0 24.7-0.1 17.7 0.1 6.2 0 12.5 0 1.4 0.2 0.1 0.1 1.1 2.3 0.6 0.9 0.8 0.8 1.6 1.1 0.3 0 0.4 0 0.3 0 0.1 0.1 0.4 0.3 0.5 0.3 0.5 0.2 0.4 0.1 1.1 0 0.4 0.1 0.4 0.4 0.5 0.3 0.5-0.1 0.5-0.2 0.5-0.1 0.5 0 0.3 0.1 0.2 0.2 0.3 0.4 0.1 0.2-0.6 0.2-0.4 0.4-1.6 2.3-0.1 0.3-0.2 0.9 0.1 0.2 0.6 0.2 1.7-0.2 0.9 0.5 0.7-0.1 0.7-0.1 0.4-0.1 0.5-0.3 0.3-0.1 3.9 0.3 0.5-0.2 0.2-0.4 0.1-0.1 0.6-0.6 0.2-0.2 0-0.2 0-0.5 0-0.2-0.1-0.1-0.1-0.2 0.1-0.1 0.1-0.1 0.1 0 0-0.2 0-0.3-0.2-0.6-0.1-0.3-0.1-0.3-0.5-0.2-0.9-0.1-2.3 0.1-1.1-0.1-0.9-0.6 0.7-0.4 3-0.4 2.6-1.4 1.6-1.3 1.8-0.8 1.3-0.4 0.9 0.2 0.7 0.8 0.5 0.8 0.6 1.7 0.1 0.5 0.1 0.5 0.4 0.3 0.6 0.6 0.5 1 0.2 1.2-0.2 2.8 0.4 4.3-0.3 1.1-0.5 1.2-0.3 1.1 0.2 1-1 1.5-1.4 0.6-4.2 1-1.3 0-0.5 0.1-0.9 0.4-0.8 0.2-0.6-0.5-0.5-0.6-0.7-1.1-0.4-0.4-0.4-0.2-0.3-0.3 0-0.6 0.1-0.7 0.2-0.3 0.3-1.8 0.3-0.2 0.2-0.1-0.1-0.2-0.5-0.4-0.1-0.1-0.3-0.2-0.1-0.1-0.1-0.1-0.1-0.1-0.7-0.4-0.3-0.3-0.1-0.6-0.2-0.3-0.5-0.4-0.9-0.4-1-0.2-2.2-0.1-1.5 0.3-0.5 0.2-0.5 0.2-0.5 0.5-0.7 0.1-0.2 0.2-0.2 0.1-0.9 1.3-0.4 0.4-0.4 0.1-1 0.1-1 0.3-0.5 0.4-0.3 0.4-0.2 0.5-0.2 0.6-0.7 0.7-0.1 0.4 0.1 0.7 0.3 0.4 0.9 0.2 0.6 0.5 1.3 0.5 2.6 1.2 0.7 0.5 0.8 0.8 0.4 0.3 0.7 0.1 0.4 0.3 0.3 0.1 0.3-0.1 0.5-0.1 0.5 0 0.2 0 0.2 0.1 0.3 0.3 0.4 0.3 0.2 0.1 0.4 0.3 0.5 0 1.7-0.7 0.2 0 0 0.1 0.3 0.7-0.1 0.4-0.4 0.4-2.5 1.7-2.4 1-4.2 1.2-3.7 2.7-0.6 0.8-0.4 0.4-0.5 0.3-0.3 0.2-0.2 0.6 0 0.5 0.1 0.5 0.1 0.6-0.2 0.5-0.3 0.3-0.4 0.3-1.7 1.8-0.7 1.4-0.4 0.5-1.1 1-0.2 0.2-0.8 1.4-0.1 0.3-0.3 0.5-0.1 0.2 0.1 1.7 0.1 0.4 0.4 1-0.1 0.3-0.1 0.6 0 0.6 0.1 0.2 0.3 0.2 0.2 0.5 0.1 0.6 0.2 0.4 0 0.4 0 1.1 0 0.4 0.3 0.1 0.4-0.1 0.2 0.3-0.5 0.4 0.2 0.6 0 0.5 0.5 0.3 0.7-0.1-0.5 0.5-0.4 0.5-0.2 0.4 0.1 0.5 0 0.4 0.3 0.1 0.1 0.6-0.3 0.1-0.7 0.2-0.4 0.2-0.3 0.3-0.2 1 0 0.7 0 0.4 0.3 0.5 0.2 0.2 0.1 0.1 0.2 0.2-0.1 0.3 0.1 0.2 0.1 0.3 0.2 0.2-0.1 0.2 0 0.2 0.3 0.4 0.3 0 0.2 0.1 0 0.5 0.1 0.3-0.3 0.1-0.1 0.3 0 0.2-0.3 0-0.2 0-0.1 0.2-0.1 0.3-0.2 0.1-0.2 0.1 0.2 0.2 0 0.1-0.2 0.1 0.1 0.1-0.1 0.1-0.2 0-0.2-0.2-0.1 0.1 0 0.2 0.1 0.1 0 0.2-0.2 0-0.1 0.2-0.1 0-0.1 0.2 0.1 0.1 0.2 0.1 0.1 0.1 0 0.2-0.1 0.2-0.1 0.1 0.2 0.2 0.1 0 0.1-0.1 0.1 0 0.3 0.1 0 0.1-0.1 0.2 0 0.1 0.2 0.1 0 0.1-0.2 0.1-0.3-0.1-0.1 0.1-0.1 0.2-0.1 0.2-0.1 0 0-0.2 0-0.3-0.1-0.2-0.2 0-0.3 0 0 0.2-0.2 0-0.1 0-0.2 0 0 0.2 0.1 0.2 0.2 0.2 0 0.1-0.2 0.1-0.2 0-0.2 0.1-0.1 0.2 0.1 0.2 0.2 0.2 0.2 0 0.1 0.2 0.2 0-0.1 0.2-0.2 0.2-0.1 0 0-0.3-0.2 0-0.1 0.1-0.1 0.2 0 0.2-0.1-0.1-0.2-0.1 0-0.3-0.2-0.1-0.1 0.1 0-0.1-0.1-0.1-0.2 0.1-0.3 0.1-0.2 0-0.1 0.2 0 0.2 0.1 0.3-0.3 0-0.1 0.1-0.4 0-0.9 0.5-0.7 0.8-0.4-0.2-1 0.8-0.3 0.4-0.2 0.4-0.2 0.2-0.1 0.3-0.3 0.6 0.1 0.8 0 0.5-0.1 0.4-0.1 0.2-0.3 0.1-0.2 0.2 0 0.6 0.2 0.1-0.1 0.1-0.1 0.3 0.2 0.7 0.4 0.1 0.3 0 0 0.1 0.2 0 0.1 0.1 0.1 0.2 0.3 0 0.3-0.1 0.4 0.1 0.4 0.3 0.5-0.1 0.4 0.5 0.4 0.1 0.3 0.5-0.3 0-0.3 0.4-0.2 0.1-0.1 0.2-0.2 0.1-0.3-0.1-0.2 0.3-0.2 0.2 0.1 0.3 0.3 0.3 0.1 0.4-0.4-0.1-0.2-0.2-0.2 0.3 0.1 0.1 0.3 0.5-0.9 0.5-0.4-0.1-0.4 0.1-0.1 0.5-1-0.8-0.3-0.4-0.7 0.2-0.4 0-0.3 0.3-0.2-0.1 0-0.6-0.3-0.3-0.3 0-0.3 0-0.4 0.1 0 0.5 0.1 0.4-0.5 0-0.5 0.3-0.6-0.2-0.5-0.6-0.6-0.6-0.6 0.1-1.3-0.5-1.2 0.3-0.7-0.2-0.4 0.7-0.8 0.7-0.5 0.5-0.4-0.3-0.3 0-0.4-0.1-0.3 0-0.4 0.1-0.1 0.3-0.4-0.1-0.2 0.3-1.3 0.4-0.6 0.3-0.6 0.7 0 0.6 1 0.3 0.4 0.2-0.4 0.6-2-0.8-0.3-0.1 0 0.8 0.9 0.3 0.4 0.5 0 0.7-0.8 0-2.2 0-2.4 0.4-1.8 0.2-1.2 0.6-0.7 0.6-1 0.8-1.1 1.3-0.7 1.3-0.7 1-0.7 1-0.7 1.2-0.5 0.8-1 1-0.4 0.8-0.3 0.4-0.5 0.3-0.3 0.6-0.2 0.8 0 0.9 0 0.5 0.4 0.3-0.1 0.3-0.1 0.2-0.4 0 0 0.5-0.1 0.3 0 0.2 0.2 0.3-0.1 0.3-0.3 0.2-0.4-0.1-0.6 0.5-0.3 0.3-0.3 0.2-0.4 1.1-0.6 0.5-0.2 0.6-0.5 0.5-0.2 0.5 0.3 0.8-0.5 0.2-0.4 0.8-0.1 0.2-0.1 0-16.2 0-26.2 0-41.7 0-0.1 0 0.8-0.9-0.2-1.1-0.4-0.8-0.5-0.6-0.7-0.5-0.9-0.3-0.3-0.3-0.2-0.5 0.1-0.5 0.2-0.4 0.1-0.4-0.3-0.6-0.6-0.5-0.2-0.3 0-0.5 0-0.2 0.4-0.6 0-0.2 0-0.2-0.1-0.2 0-0.2 0-0.5 0.1-0.3 0.3-0.8 0.2-0.1 0.1-0.2 0.1-0.1 0.1-0.2-0.1-0.3-0.3-0.3-0.1-0.1 0.4-0.7 0.7-0.5 0.9-0.2 0.6-0.1 1.7 0.1 0.7-0.2 0.8-0.6 0.2-0.4-0.1-0.5-0.4-0.8-0.2-0.6 0.1-0.3 2-0.9 0.4-0.2 0.3-0.4 0.5-0.8 0.4-0.3 0.4-0.6-0.1-1-0.4-1-0.5-0.7-0.7-0.7-1.1-0.8-0.8-1-0.2-0.4-0.4-1.3-0.8-1.8-0.7-0.8-0.7-0.1-0.8 0.1-0.9-0.1-0.3-0.3-0.5-0.7-0.4-0.2-0.4-0.2-0.5 0.1-0.5 0.2-0.4 0.2-0.8 0.1-0.9-0.4-0.8-0.5-0.8-0.3-0.9 0-0.4-0.1-0.2-0.5 0.1-0.9 0-0.5-0.3-1.6 0.3-0.6 0.6-0.2 0.8 0.3 0.4 0.2 2.8 0.5 0.5 0 0.3-0.3 0.3-0.4 0.3-0.2 0.5-0.1 0.5 0.1 1.4 0.6 0.8 0 1.9-0.8 0.9-0.3 0.8 0.3 1.6 1.2 0.9 0.3 0.8-0.2 0.7-0.6 0.6-0.8 0.1-1.1-0.2-1.1 0-0.4 0.1-0.6 0.5-0.9 0.3-0.5 0.2-0.2 0.4 0 0.4-0.1 0.4-0.3 0.2-0.6-0.1-0.5-0.1-0.3-0.3-0.3-0.2-0.4-0.2-0.5 0-0.4-0.2-0.4-0.3-0.4-0.5-0.3-0.5-0.1-1.1-0.1-3.1-0.6-4.2 0-1.1-0.2-0.9 0-0.9 0.3-0.8 0-0.8-0.8-0.1-0.5 0.3-0.3 0.5-0.2 0.3-0.2 0.1-0.6-0.1-0.4-0.3-0.4-0.1-0.5 0-0.5 0.5-0.9 0-0.5-0.1-0.5-0.7-1.2-0.3-1.1 0.5-0.4 0.8-0.2 0.7-0.6 0.3-0.6 1.6-2.4 0.2-0.6 0-0.4-1.1-1.9-0.3-0.4-0.2-0.1-0.4-0.2-0.1-0.2 0-0.3 0-0.3 0.1-0.2 0.1-0.2-0.1-0.7-0.1 0-0.3 0.2-0.4 0.1-0.4-0.2-0.1-0.4 0.1-0.6 0.2-0.4 0.4-0.2 0.9-0.3 0.4-0.3 0.3-0.3 0.1-0.4-0.1-1.7-0.1-0.3-0.2-0.2-0.9-0.7-0.1-0.1-0.1-0.2-0.1-0.1-0.2-0.2-0.2-0.2-0.5 0-0.5 0-0.5-0.1-0.2-0.4 0.1-0.2 0.4-0.5 0-0.1 0-0.6-0.2-0.4-0.4-0.3-0.4-0.1-0.2 0.1-0.2 0.1-0.2 0-0.2-0.1-0.2-0.2 0.1-0.2 0.2-0.1 0.1-0.2-0.1-0.8 0-0.2 0.1-0.3 0.2-0.1 0.1-0.1 0.2-0.2 0.1-0.2 0-0.9 0.1-0.2 0.3-0.1 0.5 0 0.8-0.4 0.4-0.1 0.9 0.2 0.2-0.4 0.1-0.5 0-0.5-0.1-0.2-0.1-0.5 0-0.2 0-0.3 0.2-0.5 0.1-0.2-0.2-0.5-0.4-0.4-1.9-0.8-3-0.3-1-0.5-0.8-0.7-0.7-1-0.4-1.3 0.1-1 0.5-1.8 0.1-1-0.1-4.1-0.1-0.4-0.3-1-0.1-0.4 0.2-0.6 0-0.3 0-0.2-0.2-0.4-0.1-0.2 0.1-1 0.4-0.8 0.7-0.5 1-0.6 0.1-0.3-0.2-0.3-0.6-1 0-0.3 0.3-1.5-0.2-0.6-1-1-0.3-0.7 0.2-0.7 0.4-0.6 0.6-0.6 0.4-0.6 0.1-0.8 0.2-0.7 0.7-0.6 0.6 0.1 0.4 0.5 0.2 0.6 0.6 0.3 0.2-0.1 0.2-0.3 0.2-0.3 0.2-0.2 0.2-0.1 1.5-0.3 0.6-0.3 0.5-0.4 0.2-0.6 0-1.4-0.1-0.3-0.4-0.4-0.1-0.2z\"\n                id=\"ARU\" name=\"Chubut\">\n            \u003c/path>\n            \u003cpath\n                d=\"M329.1 515.8l0.2 0 2.6 0.2 1.4 0.3 1.6 0 0.7 0.1 4 1.6 1.3 0.1 0.6 0 1.1-0.4 0.6-0.3 0.3-0.2 0.5-0.3 0.2-0.2 0.1-0.1 0.3-0.6 1.3-1.5 0.3-0.5 0.2-0.4 0.1-0.6-0.1-0.6-0.3-0.5-0.3-0.4-0.4-0.3-0.4-0.2-0.4-0.3-0.2-0.4-0.1-0.3 0-0.3 0.1-0.2 0.1-0.3 0.1-0.1 0.4-0.3 0.1-0.2 0.1-0.1 0.1-0.4 0.2-0.1 0.3-0.2 0.7-0.2 0.3-0.2 0-0.2 0.1-0.4 0.1-0.2 0.1-0.3 0.2-0.2 0.2-0.3 0.2-0.1 1-0.5 0.6-0.2 0.5 0 0-0.1 0.3-0.2 0.5-0.4 0.4-0.1 0.3 0 0.7 0.1 0.3 0.1 0.6 0.1 0.8-0.2 0.7-0.4 0.6-0.5 0.9-0.9 0.3-0.2 0.5-0.1 0.4 0.1 0.4 0.4 0.4 0.4 0.7 0.6 0.8 0 1.7-0.6 1.7 0.1 0.6-0.3 0.2-0.5 0.2-1.2 0.3-0.3 0.1 0 0.5 0 0.2 0 0.2-0.1 0.3-0.2 0.2-0.1 0.2-0.3 0.2-0.5 0.1-0.7 0-1.4 0.1-0.6 0.8-2.1 0.4-0.8 0.2-0.5 0-0.3-0.1-0.8 0.1-0.3 0.2-0.6 0-0.3 0.2-1.6 0.1-0.5 0.3-0.7 0.1-0.3 0-0.5 0-0.2 0.1-0.2 0.3-0.4 0.5-0.4 5-3 0.4-0.1 0.6 0 1.9 0.2 0.5-0.1 0.5-0.4 1.5-1.5 0.8-0.6 0.4-0.4 1.1-1.6 0.1-0.3 0-0.1 0.5-0.7 0.3-0.5 0.4-0.3 0.7-0.4 0.5-0.2 0.1 0 1-0.8 0.3-0.1 0.2-0.1 0.7 0 0.5 0 0.2-0.1 0.5-0.3 1-0.5 0.2-0.1 0.2-0.2 0.2-0.4 0.8-1.4 0.1-0.2 0.2-0.2 1.1-0.7 0.1-0.1 0.1-0.3 0.4-1.4 0.2-0.3 0.6-0.5 0.2-0.3 0.2-0.4 0.9-0.4 0.4-0.2 0.3-0.4 0.3-0.3 0.6-1.2 0.5-0.7 0.6-0.6 0.7-0.4 0.7-0.1 0.6-0.4 1.4-1.7 0.7-0.4 0.3-0.1 0.9-0.8 0.2 0 0.5 0.6 0.6 0.3 0.3-0.1 0.2-0.1 0.4-0.1 0.3 0 1 0.4 0.7 0 2.2-0.6-0.1 0-0.3-0.2-0.1-0.3 0-0.3-0.1-0.5-0.2-0.6-2.7-4.3-1-1.2-0.4-0.4-0.1-0.6 0-24.7 0.1-4.1 0-0.2 8.2 1.1 0.9 0.5 0.6 0.5 0.6 0.8 0.5 0.9 0.3 0.8 0 1.2-0.3 1-0.5 0.7-1.4 1-0.6 0.6-0.5 0.9-0.1 1.3 0.1 0.5 0.1 0.5 0.2 0.6 0.2 0.2 0.2 0 0.3 0.3 0.2 0 0.6-0.2 0.2 0 0.8 0.4 0.6 0.6 1.1 2.4 0.6 0.8 0.7 0.7 0.8 0.4 1.5-0.1 0.6-0.3 1.5 0.2 0.6-0.2 0.9-0.6 1.8-0.3 0.4 0 0.5 0.2 0.2 0.4 0.1 0.4 0 0.6 0 0.3 0.5 1.4 0.8 1.1 0.3 0.3 0.3 0.4 0.1 0.2 0.2 0 2.1 1.1 0.9 0.2 0.7 0.5 0.4 0.2 1 0.1 0.8 0.5 0.2 0.1 0.1 0.1 0.4 0.3 0.2 0.1 0.9 0.2 0.7 0.4 0.7 0.6 0.5 0.7 0.2 0.8 0.2 1.3 0.2 0.4 0.5 0.2 0.6 0 2.4 0.7 0.9 0 2.8-0.5 5.3 0.7 0.2 0 0.4 0.3 0.6 0.1 0.7 0.3 0.8 0.1 0.3 0.1 0.2 0.1 0.4 0.4 0.2 0 0.9 0 0.3 0.1 0.2 0.2 0.2 0.2 0.2 0.1 0.4 0 0.4-0.2 0.5-0.3 0.3-0.3 0.4-0.3 0.6 0 1.1 0.2 1.8 0.7 0.8 0.6 0.3 0.1 0.3 0 0.9-0.4 1 0.1 3.1-0.6 2.8 0 0.2 0 0.5 0.4 1.5-0.2 0.7 0.2 0.4-0.2 5.7 1.1 1.5 0 6.7 2.6 1.5 1 0.4 0.2 1 0.1 0.3 0.3 1.8 2.2 0.4 0.2 1.4 0.3 0.8 0.5 0.3 0.2 0.3 0.3 0.5 0.9 0.4 0.5 0.7 0.3 2.7 1.9 0.6 0.6 0.8 0.3 1.8 0.2 0.1 14.7 0 14.7 0 7 0 1 4.2 0.6 1.3 0.5 0.3 0.2 1.7 1.5 0.9 1.2 0.2 0.2 1 0.8 1.3 1.3 0.2 0.4 0.8 1.8 0.2 0.6 0 0.1-0.2 0-0.2 0.3-0.6 0.5-0.3 0.4-1.5 0.4-2.4 1.3-1 0.2-4.5-0.2-0.9 0.3-0.5 0-1.9-0.1-3 0.1-3.3 0-0.9-0.2-0.9-0.5-2-2-1-0.5-0.8 0.1-0.2-0.2-0.1-0.2 0.1-0.3 0.2-0.4-0.2-0.2-0.5 0.1-0.6 0.3-0.4 0.1-0.8-0.2-5.1-2.7-2.8-0.8-1.9-1-1.9-0.4-1-0.1-1.4 0.1-0.7 0-0.5-0.2 0-0.4 0.4-0.3 0.5-0.2 0.4 0.1-0.1 0.5 0.1 0 0.2-0.1 0.1-0.1 1.3 0 0.3-0.1 0.2-0.1-0.1-0.6-0.6-0.2-0.4-0.3 0.6-0.6-0.5-0.4-2-0.4-1.1 0.1-0.8 0.3-0.2 0.2 0.4 0.1 0.7-0.2 0.4 0.1-0.3 0.4 0.1 0.3 0.2 0.2 0.2 0.2-2.1-0.1-0.3 0.2-0.3 0.3-1.7 1.4-0.2 0.2 0 0.2 0 0.7-0.1 0.2-0.3 0.5-0.2 0.6-0.2 0.6-0.1 0.7 0 1.1 0.6 4.7 0.8 3.2 0.1 0.9 0.5 1.5 0.1 0.9 0.3 0.9 1.1 1.2 0.3 0.9 0 0.8-0.2 0.9-0.2 0.8-0.3 0.6-0.2 0.8 0.2 1 0.6 1.5 0 1-0.4 1.2-0.9 2-0.3 1.2 0.1 1 0.3 0.7-0.1-0.1-1.4-0.2-12.5 0-6.2 0-17.7-0.1-24.7 0.1-7.3 0-17.7 0-2.4 0-37.9-0.1-10.9 0.1-0.2 0-0.3-0.4 0-0.4 0.1-0.4 0-0.5-0.4-2-0.4-0.8-0.5-0.7-0.4-0.8 0-1-0.2-0.9-1.2-1.8 0-0.8 0.3-0.4 0.7-0.4 0.3-0.3 0.2-0.4-0.1-0.4-0.2-0.3-0.3-0.4-0.1-0.5 0-0.3 0.1-0.8 0.1-0.6 0-0.4-0.1-0.3-0.2-0.5-0.2-1.1 0-0.8 0.5-1.9 0.1-0.5-0.1-0.5-0.2-0.9 0-0.5 0.1-0.2 0.2-0.2 0.2-0.5 0-0.9 0.2-1 0-0.6-0.3-1 0-0.3z\"\n                id=\"ARR\" name=\"Río Negro\">\n            \u003c/path>\n            \u003cpath\n                d=\"M333.6 658.4l0.1 0 41.7 0 26.2 0 16.2 0 0.1 0-0.7 2.2-0.1 0.8-0.1 0.9 0 1 1 4.7 0.7 2.4 0.5 1.1 2 3.9 1.2 1.2 0.6 0.6 1 0.3 0.6 0.2 0.2 0.3 0.3 0.5 0.8 0.6 0.9 0.2 0.4 0.3 0.3 0.9 0.7 0.6 0.8 1.2 0.2 0.7 0.3 0.1 0.2 0 0.2 0.1 0.2 0.4 0.2 0.1 0.2 0.2 1.9 2.1 1.2 1.9 0.8 0.8 1.8 0.9 0.8 0 0.6 0.5 0.9-0.4 0.4 0.3 0.4-0.1 0.4-0.1 0.5-0.1 0.3 0.2 0.7 0.4 0.3 0.1 1.2-0.1 0.3 0.1 0.2 0.1 1.1 0.2 2.2 0.5 2.4-0.2 1.1-0.5 0.6-0.1 0.5 0.1 1.2 0.9 0.8 0 0.5 0.5 0.2 0.8 0.5 0.5 0.4 0.4 0.2 0.2 1 0.9-0.2 0.6 0.4 1.7 0.3 0.9 0.2 1-0.3 2.1-0.2 3-0.5 1.8-0.6 2-1.2 3.4-0.4 0.2-0.6 0.1-0.5-0.2-1.1-0.1-1.2-0.1-0.6 0.6-0.7 0.9-0.6 0.4-0.5 0.2-1.3 0.7-1.3 0.9-0.5 0.1-1.6 0-0.3 0 1 0.4 0.8-0.1 1.6-0.9 0.5-0.1 1.2-0.4 1.9-1.1 0.6-0.6 1-0.2 0.9 0.1 0.6 0.1 0.3 0.4 0.4 1.6 0.3 1.3 0.5 0.6 0.8 0.2 0.6 0.2-0.6 0.4-0.1 0.4 0.4 0.2 0.3 0.2-0.5 0.1-0.6 0.2-0.5 0.1-0.2-0.6-1.1-0.3-0.5 0.2-0.4 0.7-0.2 0.6 0.5 0.3-0.1 0.7-0.1 0.2-0.2 0.2 0 0.3-0.4 0.3 0.1 0.3 0.5 0.5 0.8 0.2 0.1 0.5-0.4 0.6-0.6 0.1-0.2-0.4-0.4-0.2-0.3 0.3-0.6 0-0.9 0.1-0.6 0.2-0.4 0.2-0.5 0.4-0.2 0.7-0.2 0.5-0.2 0.3-0.8 0.4-0.8 0.3-0.5 1.1-0.8 0.3-0.3 0.4-0.4 0.6-0.4 1.1 0.3 1-0.3 0.1-0.7-0.1-0.7-0.1-0.5 0-0.1 0.2-0.4 0.3 0.1 0.4-0.1 0.7-0.6 0.4-0.9 0.3-0.7 0-1.5 0.3-0.9 0.7-1.2 0.6-0.5 0.6-0.7 0.6-0.6 0.8-0.4 0.3-0.1 0.7-0.1 0.6-0.5 0.2-0.5 0.3-1.5 0.2-1.2 1-1.4 1-0.5 0.5-0.2 1.6-0.8 0.9-0.2 0.8-0.1 0.7-1 0.9-1.5 0.6-1.8 1.2-3.1 3.5-0.4 1-0.3 1.2-0.1 0.7-0.4 0.4-0.4 0.3 0 0.8 0.4 0.2 0.1 0.6-0.3 0.2-0.2 0.1-0.3 0.2-0.2 0.3 0 0.3-0.2 0.3-0.2 0.8-0.5 0.6-0.6 0.2 0.2 0.3 0.2 0.3 0.1 0.3-0.1 0.4-0.3 0.1-0.3 0.3-0.4 0.2 0.3 0.3 0 0.4-0.6 0.6-1.2 0.1 0 0.2 0.4 0.2 0.4 0 1.4 0 0.6-0.6 0.3-1.1 0-0.9 0.3-0.4 0.1-0.9 0.4-0.5 0.1-0.2 0.3 0.2 0.3 0.4 0 0.6 0 1.3-0.9 1.7-0.1 0.5-0.4 2.2-0.5 2.3-0.1 0.9 0 1.4-0.1 0.7-0.1 1.3 0.1 0.5-0.4 3.1-0.7 2.1-0.2 0.8-0.3 0.6-0.1 0.5-0.1 0.1-0.7 1.4-1.3 1.4-1.8 1.5-2 1.4-1.9 0.9-1.8 0.3-1.5-0.1-0.3-0.1-0.2-0.2-0.5-0.9-0.5-0.3-0.4-0.7-0.3-0.7-0.2-0.8-0.4-0.8-0.5-0.7-0.7-0.6-0.4-0.8-0.1-0.7-0.5-1.1-0.5-0.8-1-1.9-0.2-0.6-0.4-0.4-0.5-0.3-0.5-0.2-0.4 0 1.3 0.9 0.3 0.3 0.1 0.5 0.6 1.2 0.7 1.3 0.4 1.4 0 0.8-0.4 0.3-0.7 0.5-0.4 0.2-0.5 0.3-0.6 0.1-0.9-0.2-1.2 0.1-1.5-0.2-0.8 0.6-0.7 0.3-0.6 0-0.8 0.6 0 0.2 0.1 0 0.3 0 0.1 0 0.4 0 1.2-0.1 0.7-0.6 0.5-0.3 0.3-0.1 0.3 0 0.5 0.1 0.7-0.1 1.1 0.3 0.9 0.1 0.7-0.3 0.8-0.4 0.3 0 0.4 0.1 0.1 0.2 0.2 0.6 0.4 0.3 0.3 0.2 0 0.3 0 0.5 0.1 0.7 0.4 0.6 0.6 0.6 0.4 0.3 0.5 0.1 0.4 0.2 0.2 0.4 0.6 0.1 0.3 0.5-0.3 0.7-0.7 0.3-0.4 0.4-0.5 0.3-3.6 1.7-2.5 1.2-0.7-0.1-0.5 0.5 0 0.5-0.7 0.2-0.3 0-0.3-0.1-0.4 0.3-0.1 0.7-0.4 0.3-1 1.4-0.6 0.8-0.3 0.7-0.4 0.9-0.7 1.2-0.3 0.9-0.4 0.6 0 1.4-0.9 2.5-0.4 1.3-0.2 0.7 0.1 0.6 0.3 0.8 0.1 2 0 1.1-0.2 0.8-0.5 0.4-1 0.7-1.1 1.2-1.8 1.5-0.9 1-0.4 1.1 0.6-0.6 1.2-1.1 0.7-0.5 1.3-0.8 0.6-0.4 0.6 0 0.2 0.6 0 0.6 0.3 1.4 0.4 2.5 0.4 1.7 0.1 1 0.3 0.6 0.2 1.4 0.3 1.5 2.1 5.9 0.1 0.8 0.1 0.6-0.2 0.6-0.4 0.4-0.4-0.1-0.4-0.2-0.6 0-0.4 0.3-0.7 0.9-0.4 0.2-0.5 0-0.6-0.2-2.3-1.3-1.5-0.1-0.4 0-0.2 0.1-0.7 0.4-1.1 0.1-0.5 0.2-1 0.8-1 0.4-0.5 0.3 4.6-1.1 0.9-0.1 1 0.1 2.2 0.9 0.9 0.5-0.2 0.6-1.1 0.9 0 0.2 0.4 0 0.4-0.1 1.7-1 0.9-0.8 0.5-0.5 0.6-0.1 0.6 0.3 0.7 0.9 1.3 3.8 1 1.5 1.5 3.7 1.4 3 3.4 5.4 2.6 3.7 0.6 1.1 0.3 0.6-0.2 0.5-0.6 0.6-0.3 0.5-0.2 0.5-0.4 0.2-0.1-0.4 0.1-0.5-0.3-0.6 0-1.3-0.1-0.3-0.5-0.2-1.6-0.4-0.3-0.1-0.7-0.4-0.4-0.2-4.1-0.6-0.8-0.4-3-1.8-4.3-1.4-5.6-0.2-3.7-1.6-3.6-1.5-2.4-1.1-1.7 0-4.7-0.1-4.6-0.1-4.7 0-4.7-0.1-4.7-0.1-4.6 0-4.7-0.1-4.7-0.1-1.6 0-1-0.6 0.1-1.5 0.2-1-0.2-1-0.4-0.8-0.6-0.5-1.3-1.7-1.5-1.3-0.9-0.6-1.9-0.7-0.5-0.3-0.2-0.7-0.2-1.8-0.2-0.6-0.4-0.5-0.5-0.1-0.6 0-0.5-0.1-0.4-0.8 0.5-1 1.5-1.6 0.1-0.2-0.1-0.3 0-0.4 0-0.3 0.1-0.3 0.1-0.2 0.1-0.3 0.2-0.2 0.1-0.6 0-1.9 0-0.7 0.2-0.5 0.9-1.3 0.2-0.4 0-0.5-0.3-0.5-1.6-1.1-0.6-0.7-0.5-1.2 0-0.6 0.2-0.5 0.5-0.8 0.4-0.7 0.3-0.3 0.3-0.2 0.6-0.1 0.3-0.7 0.3-1.5 0.2-2.8-0.2-1.3-0.4-0.8-0.6-0.8-0.5-0.9-0.2-0.6 0-0.4 0.1-0.5 0.8-1.6 0-0.5-0.4-0.3-0.5-0.1-0.8-0.6-2.5-0.6-0.9 0.5-1.4 1.6-1 0.1-0.4-0.3-1-1.1-0.5-0.3-0.4 0.1-2.6 1.5-0.8 0.7-1.4 1.6-0.9 0.7-0.9 0.4-0.9 0-0.8-0.6-0.2-1.1 0-1.3-0.1-1.2-0.2-0.5-0.9-1.2-0.3-0.5-0.1-0.5 0-1.9-0.2-1.8-0.1-0.6 0.1-1.3 0-0.7-0.2-1-0.4-1.1-0.4-1-0.5-0.8-0.4-0.4-0.8-0.5-2.6-2.4-0.3-0.9 0.3-1 1-2 0-0.4-0.1-0.6-0.3-0.4-1.1-1-0.4-0.5 0.1-0.4 0.3-0.3 0.2-0.5 0.1-0.6 0-0.4 0.1-0.5 1.1-1.1 0.4-0.8-0.1-0.9 5.6-2.5 1.3-2 1.5-2.1 0.1-2.5-0.6-1.7-0.7-0.9 0.2-2.6 0.2-1.2 0-0.2-1.3-0.3-0.2-0.2-0.2-0.4-0.1-0.8 0.3-0.8 1.3-1.7 0.2-0.4 0.1-0.4 0-0.5 0.1-0.4 0.2-0.7 1.3-1.9 0.2-0.3 0.8-0.8 1-0.4 2-0.2 0.9-0.4 0.8-0.6 1.5-1.6 1.1-1.4 0.5-0.9 0.2-0.9 0.1-1.2-0.1-3.4-0.5-1.7-0.2-1.6 0.8-1.8 0.8-0.6 0.9-0.5 1.3-0.5 0.3-0.3 0.6-0.8 0.3-0.5 0.1-0.1 0.2-0.1 0.3 0 0.6 0.2 0.3 0 0.2-0.5-0.2-0.5-0.3-0.6-0.2-0.4 0.1-0.5 0.2-1.2 0.1-0.6-0.5-3.7-0.2-0.7-0.7-0.2-0.3-0.2-0.1-0.2-0.1-0.2 0-0.3-0.1-0.3-0.3-0.4-0.4-0.2-0.4-0.1-0.4-0.2-0.7-0.7-0.5-0.8-0.2-1 0.4-1 0.5-0.9 0.5-2.2 0.4-1 2-3.5 0.2-0.5 0.1-0.5 0.1-0.5 0.1-0.6 0.4-1.7-0.1-0.4-0.3-0.3-0.4-0.2-0.3-0.2 0.2-0.7 0.3-0.5 0.4-0.3 0.8-0.3 0.5-0.1 1.1 0.2 0.5-0.1 0.3-0.3 0.6-0.8 1.8-2.1 0.4-0.8 0.2-0.5-0.1-0.3-0.1-0.3-0.1-0.5-0.1-0.5 0.1-0.4 0.2-0.2 0.5 0 1.3 0.9 0.7 0.2 0.6-0.3 0.4-0.8 0-0.9-0.2-0.8-0.4-0.6-0.6-0.5-1.3-0.8-0.4-0.5 0.1-0.6 1.3-0.9 0.4-0.4-0.2-0.5-0.7-0.6-0.2-0.5 0-0.4 0.3-1.8 0.1-0.2 0.2-0.2 0.1-0.2 0-0.3-0.1-0.2-0.1-0.2-0.1-0.2 0-0.3 0.3-0.5 0.6-0.1 1.1 0 0.4-0.2 0.3-0.3 0.6-0.8 0.3-0.4 1.2-0.7 0.7-0.8 0.1-0.9-0.3-2.2 0-0.5 0.2-0.5 0.1-0.5-0.1-0.5-1.4-3.8-0.2-1.1 0-1.2 0.1-1.3-0.1-0.9-0.4-0.6-1.3-0.8-1-1-0.2-0.1-0.2-0.1-0.1-0.1 0.1-0.3 0.2-0.2 0.2-0.1 1.6-0.2 0.5-0.2 0.4-0.2 0.3-0.4 0.5-0.9 0.2-0.4 1.5-1.7z\"\n                id=\"ARZ\" name=\"Santa Cruz\">\n            \u003c/path>\n            \u003cpath\n                d=\"M395.7 948.6l0.2-1.2 0-2 0.2 0.3 0.5 0.9 0.2 0.4 0.4 0.4 0.2 0.3 0.1 0.6-0.4 0.2-1.4 0.1z m0.2-3.7l0.1-9.7 0-9.5 0-9.5 0.1-9.4 0-9.3 0-9.3 0.1-9.2 0-9.2 0.7 0.5 0.2 0.3 0.4 1.1 0.2 0.3 1.3 2 1.4 2.5 0.3 0.5 1.4 1.3 0.7 0.8 0.5 1.1 0.4 1.3 0.8 3.7 0 0.5-0.1 0.6-0.2-0.4-0.2-0.7-0.6-2.5-0.5-0.3-0.4 0.1-0.5 0.2-0.7 0.5-0.6 0.6-1 1.3-1.3 1.2-0.7 1.6-0.2 1.2 0.3 1.3 0.9 1 1.2 1.1 0.8 0 1 0.3 1.4 0.4 2.2-0.2 1.6 1.1 0.4 1.1 0.3 0.6-0.1 1.2 0.1 0.3 0.2 0.7 0.3 1.6 0.1 0.7 1.2 2.3 0.2 0.4 3.9 4.4 1.4 1.1 0.5 0.6 0.1 0.5-0.2 0.5 0.5 0 0.5-0.1 0.6 0.4 1.5 0.8 0.2 0.4-0.6 0.2-0.2 0.6 0.1 0.8 0.2 0.6 5.7 5.1 3.2 2.5 2.4 1.1 1.3 0.9 0.4 0.7 0.8 0.4 2.9 1.3 1.3 1.4 1 2.1 2.1 2 0.5 0.9 0.7 0.4 0.3 0.9 0.7 0.3 0.6 0.1 0.8 0.3 1.9 1.2 7.1 3.6 0.3 0.1 0.6 0.1 0.2 0.1 0.8 0.6 0.2 0.1 1.6 0.1 1.4 0.4 5-0.8 1 0.2 0.6 0 1.5-0.7 3.1 0.5 0.3 0.3-0.2 0.5-0.3 0.5-0.4 0.2-0.2 0.3-0.6 1.9 0.1 0.2 0.1 0.4 0.1 0.2-0.7 0.7-0.2 0.2 0.1 0.4 0.1 0.4 0 0.3-0.4 0.3-0.7 0.6-0.2 0.2-0.5 2.3-0.3 0.2-0.3 0.2-0.2 0.1-0.5-0.1-0.1-0.3 0.1-0.4-0.2-0.5-0.5-0.3-0.7 0-0.5 0.4 0.2 0.7-0.5 0.6-1.7-0.1-0.7 0.2-0.2 0.3-0.1 0.4-0.1 0.3-0.3 0.2-0.4 0.1-0.3 0-0.3-0.3-0.3-0.5 0-0.2 0.1-0.5-0.1-0.3 0-0.2-0.1-0.2-0.3-0.1-0.4 0-0.4 0-0.8 0.3-1.4-0.5-0.5 0.4-1.4-0.4-0.4 0.3 0.3 0.6 0.5 0.5-0.4 0.6-0.5 0.6-1.4 0.4-1.2 0.4-1.6-0.1-2.5 0.1-1.2 0.4 0.1 0.6-0.1 0.5-1.1 0.3-0.5 0.2-1.8 0-1.9-0.7-0.6-0.4-0.5-0.5-0.3-0.5-0.3-0.4-1.9-1.4-0.6-0.2-2.3-0.3-1.8-0.9-6.3-0.4-4.3-0.7-2.6 0.3-5.5-0.7-3-0.6-0.9-0.8-2-0.2-1.1-0.7-0.6-0.2-0.3 0.3 0.1 0.8-0.1 0.3-0.3 0.4-4 0.3-0.5-0.1-0.4-0.3-0.6-1-0.9-1-0.1 0z m98.5-2l0.4 0.2 0.5-0.4 0.4-0.3 0.3 0.5-0.5 0.4-0.2 0.2-0.1 0.3-0.3 0.7-0.1 0.3-0.3 0.1-0.4 0.1-0.3 0.1-1 0.9-0.3 0-0.2-0.1 0.1-0.4 0.4-0.8 0-0.2-0.1-0.5-0.2-0.1-0.3 0.3-0.3 0.3-0.3 0.3-0.3 0.1-0.7 0-0.1-0.1-0.1 0-0.3 0.1-0.1 0.2 0 0.2-0.1 0.2 0 0.1-0.5 0.3-2 0.3-0.1 0.4-0.3 0.2-0.3-0.1-0.2-0.3 0-0.4 0.1-0.5 0.3-0.9-0.4 0.1-0.2 0-0.1 0.2-0.3-0.3-0.3 0.1-0.4 0.4-1.2 0.8-0.2 0.2-0.4 0.5-0.2 0.2-0.3 0.2-0.4 0.1-0.7 0 0-0.1 0.1-0.1 0-0.2 0.1-0.1 0-0.2-0.2 0-0.2 0-0.2 0.2-0.2 0.2 0.1 0.1 0.2 0.2-0.3 0.3-1 0.5-0.2 0.3-0.3 0.6-0.2 0.3-0.4 0.1-1 0-0.3-0.1-0.1-0.3 0.1-0.3 0.2-0.3 0.2-0.3-1.8-1.3 0.1-0.7 0.4-0.4 0.5-0.3 0.2-0.4 0.3-0.4 0.6 0.3 1.1 0.7 0.4-0.1 1.2-0.5 0.4-0.4-1.1-1.2-0.2-0.5 0.5-0.3 0.2 0.2 0.5 0.8 0.3 0.3 0.7 0.2 0.2-0.1 0.4-0.3 0.2-0.1 0.1 0 0.2 0 0.2 0.2 0.1 0.5 0 0.5 0.1 0.2 0.1 0.1 0.3-0.1 0-0.1-0.1-0.3 0-0.2 0-0.6 0-0.5 0-0.5 0.2-0.5 0.2 0 0.3 0.3 0.4 0.3 0.3-0.3 0.1 0.2 0.1 0.1 0.1 0 0.2 0 0.2 0.1 0.7-0.1 0.3 0 0.3 0.3 0.2 0.3 0.3 0.3 0.2 0 0.2-0.4-0.1-0.4 0-0.2 0.3-0.2 0.1 0.1 0.3 0.4 0.2 0 0.2-0.1 0.1-0.2 0.2-0.2 0.2 0 0.2 0.2 0.2 0.8 0.2 0.3 0.3-0.1 0.6-0.5 2.3-0.7 0.6 0.3-0.1 0.2z\"\n                id=\"ARV\" name=\"Tierra del Fuego\">\n            \u003c/path>\n            \u003cpath\n                d=\"M568.8 314l1 0.6 2.7 2.8 3.5 2.5 0.4 0.2 0.4 0 1 0.6 0.4 0.2 0.3 0.4 0.8 1.2 0.3 0.3 2.8 1.5 0.7 0.2 0.6-0.2 1.1-0.4 0.9 0.6 0.8 1 1 0.5 1.8 0 0.1 0 0.1-0.3 0.1 0 0.3-0.1 0.2 0 0.1 0 0.2 0.4 0 0.3 0 0.7 0.1 0.2 0.1 0 0.1 0.2 0.1 0.1 0.2 0.1 0.1-0.1 0.1 0 0.1-0.1 0.2 0 0.1 0.1 0.2 0.2 0.1 0.1 0.1 0.2 0.1 0.2 0.2 0 2.1 0 0.6 0.1 0.4 0.2 0.3 0.3 1.5 0.9 1.2 1 0.4 0.2 1 0.3 0.3 0.1 2.2 2 0.8 0.4 1 0 1.9-0.8 1.1-0.2 0 0.1 0.2 0.1 0.2 0 0.5 0.3 0.2 0.1 0.1 0.4 0.1 0.5 0 1.1-0.2 0.8 0 0.3 0.1 0.1 0.2 0.4 0 0.3-0.7 0.8-0.1 0.2-0.1 0.3-0.1 0.2-0.3 0.4-0.4 0.2-0.4 0.2-0.4-0.2-0.1-0.1-0.8 0-0.1 0.1-0.1 0.2-0.1 0.2-0.3 0 1.2 0.7 0.4 0.3 0.6 0.5 0.2 0.5-0.4 0.8-0.2 0.2-0.2 0.3-0.4 0.4 0.1 0.4 0.1 0.3 0.6 0.5 0 0.2 0 0.5 0 0.3-1.3 1.1-0.5 2.2 0.4 1.4 2 1.7 0.8-1.5 0.6-0.6 0.7-0.1 0.5-0.5 0.1-0.3 1.7 1.1 0.9 0.9 0.7 0.3 0.8 0.1 0.5 0.1 0.6 0.4 0.7 0.2 0.6 0.2 0.8 0.9 0.5 0.2 1.2-0.1 0.2 0.1 0.4 0.4 1 0.6 0.9 1 1.5 0.6 1.8 1.3 1.6 0.7 0.8 0.8 0.8 0.6 2 2 0.8 1 0.9 1.1 0.4 0.4 1 1.6 0.8 1.6 0.6 1.1 0.1 0.6-0.3 1.1-0.8 1-0.9 1.2-2 3.2-0.6 0.8-0.3 1-0.1 0.6-0.2 1.1-0.3 0.8 0.2 0.9 0.2 1 0 0.8 0.1 0.2 0.1 0.3 0.3 0.3 0.1 0.3 0.1 0 0.5 1.5 0.1 0.5 0.1 0.2 0.3 0.2 0.4 0.5 0.1 0.1 0.1 0.5 0.3 0.6 2.9 2.8 2.1 1.4 1 0.1 0.4 0.3 0.2 0.3-0.3 0.4 0.1 0.2 0.4-0.4 0.4-0.3 0.9-0.4 0.5-0.1 1.4 0.1-0.3-0.6 0.1-0.3 0.3-0.1 0.4 0.3 0.1 0.3 0.3 1.1 0.1 0.2 0.4 0.5 0 3.2 0.5 1.4 0 0.6 0.1 3.5 0.1 3-0.1 1.1-0.4 0.9-2.1 2.9-2 3.2-2.7 4.8-0.8 1.7-2.3 3.2-0.7 0.8-2.2 2.1-0.9 1.4-0.2 0.2-0.4 0.2-1.6 2.1-0.6 1-0.5 1-0.4 1.1-0.2 1.1-0.1 1.1 0.1 0.2 0.1 0.3 0.1 0.2 0 0.1-0.1 0.3 0 0.1 0 0.8 0 0.3-0.5 0.9-0.7 0.9-2 1.4-2.1 1.2-1.5 1.1-3.2 2-0.7 0.1-0.3 0.1-1.1 1-0.8 0.4-2.5 1-0.7 0.5-0.4 0.2-1.8 0.3-1.6 0.5-1.5 0.9-3.4 0.8-4.3 1.5-1.2 0.8-0.7 0.2-0.7 0.3-5.9 1.2-5.9 1.2-3.4 1.4-0.4 0.1-1.5-0.1-9.4 1.8-3.3 0.6-3.2 0.4-4.3 0.9-2.3-0.1-0.6-0.1-0.2 0-0.3 0-0.2 0.1-0.2 0.3-2 0.5-4-0.6-1.9 0.1-1.3 0.4-0.2 0.2-0.3 0.1-3.3-0.4-0.3-0.3-0.3-0.1-0.2-0.2-0.2-0.1-0.1 0-0.2 0.1-0.1 0-0.1 0.1-0.9 0.2-1-0.1-3.9-1.1-0.7-0.4-0.6-0.6-0.5-0.8-0.3-0.9-0.3-0.5-0.3-0.2-3.3-0.3-0.4-0.2-0.4-0.1-0.5 0.3-0.2 0.4 0.2 0.2-0.1 0.6 0.4 1-0.2 0.5 0.3-0.3 0.3 0 0.2 0.2 0.1 0.3 0 1 0 0.2 0.3 0.2 0.2 0 0.7-0.2 0 0.2-0.1 0.3-0.1 0.4 0 0.4-0.5 0.3-0.2 0.2-0.3 1-0.2 0.5-0.1 0.3-0.2 0.2 0 0.2 0.1 0.2 0.2 0.2 0.1 0.2-0.1 0.5-0.1 0.4 0 0.4 0.2 0.5 0.3 0.5 1 0.7 0.4 0.5-0.4-0.1-0.2 0-0.6-0.3-0.2 0.3 0.1 0.3 0.5 0.2 0.5 0.1 1.6 0.1 0.5 0.1 1.7 0.8 0.8 0.7 0.5 0.7 0 0.3-0.1 0.3-0.1 0.3-0.2 0.2-0.3 0.1-0.2 0-0.1-0.2-0.1-0.1-0.4-0.2-1.2-1.1-0.4-0.5-0.1-0.2-0.1-0.3-0.1-0.1-0.2-0.1-0.1 0.1-0.1 0-0.4-0.1-1.2 0.1 0.1 0.3 0 0.2 0.1 0.3 0.2 0.2 0.2 0 0.3 0 0.3 0 0.1 0.2 0.1 0.6 0.4 0.5 0.9 0.9 0.4 0.2 1 0.3 0.5 0 0.1 0.1 0.1 0.3 0 0.3 0 0.3-0.3 0.3-0.1 0.2-0.1 1.9-0.1 0.3-0.1 0.3-0.5 3.7-0.1 2.4-0.1 0.4-0.1 0-0.7 0.4-0.1 0.2-1.6-0.3-0.4-0.3-0.9-0.7-0.1 0.3 0.1 0.2 0.4 0.6-0.5 0.2-0.1 0.2 0 0.4 0 0.7 0 0.4-0.3 1-0.2 0.9-0.4 1.1-0.1 0.3-0.1 0.2 0.6 1.6-0.1 0.6-0.3 1.1-0.1 0.5-0.1 0.5-0.5 0.3-0.5 0.2-0.4 0.2-0.4 0.3-0.3 0.5-0.3 0.6-0.2 0.5 0.1 0.4 0.7 1.2 0.3 1.6 0.2 0.3 0 0.1 0.3 0.6 0.2 0.2 0.6 0.2 0.7 0.5 0.3 0 0.1 0.2-0.1 0.6 0.1 0.2 0.3 0.2 0.2 0.4 0.3 0.3 0.4-0.4 0.3 1.3 0 0.7-0.3 0.3-1-0.2-0.1-0.1-0.4-0.5-0.2-0.2 0 0.3 0 0.2 0.1 0.2 0.1 0.2 0.2 0.3-0.1 0.2-0.1 0.1 0.2 0.5 0.1 0.1 1.6-1 0.7-0.3 0.6 0-0.2 0.3-0.8 0.6-0.1 0.3-0.1 0.4-0.1 0.8-0.1 0.5-0.1 0.4-0.6 1.2-0.6 1.5-0.5 0.7-3.1 1.7-2.5 1.5-1.4 0.6-0.3 0.3-0.4 0.3-0.4 0.2-0.5 0.1-0.5 0-0.5 0 0-0.1-0.2-0.6-0.8-1.8-0.2-0.4-1.3-1.3-1-0.8-0.2-0.2-0.9-1.2-1.7-1.5-0.3-0.2-1.3-0.5-4.2-0.6 0-1 0-7 0-14.7-0.1-14.7 0.1-13.3 0-14.7-0.1-12.9 0.1-1.2-0.1-11.7 0-11.3 0-5.8 0-5.8 0-10.7 0-0.9 0.1-11.5 0-5.7 0-6.9 0.1-10.7 0.1-4.1 0.7-0.9 10.1 0.1 11.7-0.1 10.9 0 1.1 0 6.8-7.7 5-5.6 3.7-4.2 0.7-1.1-0.2-0.8 0.2-0.6 0.2-0.2 0.2-0.2 0.1 0 0.1-0.1 0.5-0.1 0.3-0.1 0.4 0 0.3 0.1 0.2 0 0.6 0.4 0.3 0.1 2 0 0.1 0.1 0.1 0 0.8 0.6 0.6 0.6 0.2 0.1 0.1 0.1 0.4 0.1 0.5 0.1 0.3-0.1 0.1 0 0.5-0.1 0.5-0.3 0.1-0.3 0.8-1.5 0.1-0.3 0.1-0.6 0.2-1.2 0-0.1 0.1-0.2 0.9-0.6 0.2-0.3 0.1-0.2 0.1-0.1 0-0.2-0.1-0.2 0-0.2 0-0.2 0-0.2 0.1-0.3 0.1-0.2 0-0.1 0.1 0 0.2-0.1 0.2 0 0.2-0.1 0.1-0.1 0.3-0.2 0.1-0.2 0.1-0.1 0-0.4 0-0.3 0-0.1-0.4-0.5z m-33.4 151.1l0.1-0.1 0.2 0.2 0.3 0.5 0.4 1.3 0 0.4-0.2 0.4-0.4 0.1-0.5-0.2-0.2-0.3-0.4-0.3-1.3-0.5-0.5-0.3-0.3-0.3-0.9-1.3-0.2-0.5 0-0.4 0.4-0.1 0.7 0.4 2.1 0.5 0.4 0.7 0.1 0.2 0.1 0 0.1-0.1 0-0.3z m-3.7-3l-0.3 0.3-0.4-0.1-0.2-0.3 0.2-0.5 1.7 0.1 0.7 0.2 0.7 0.5 0.1 0.4-0.2 0.3-0.3 0.1-0.4 0-0.4-0.1-1.2-0.9z m-1.4 36.3l0.5 0.1 0.7 0 0.6 0.6 0.4 0.8 0.4 0.7-0.2 0.8-0.6 0.8-0.4 0.8-0.5 0.6-0.5 0-0.5-0.2 0.1-0.8-0.2-0.5-0.6 0.4-0.6 0-0.3-0.4 0.3-0.5 0.5-0.8 0.1-1 0.4-1.4 0.4 0z m0.7-6.6l0.4 0 0.6 0.2 0.7 0.2 0.5 0.8-0.1 1.2 0 1.5 0.1 1.5-0.1 0.4-0.2-0.6-0.3-0.7-0.5-0.6-0.9-1.5-0.5-1 0.3-1.4z\"\n                id=\"ARB\" name=\"Buenos Aires\">\n            \u003c/path>\n            \u003cpath\n                d=\"M609.8 349l-0.1 0.3-0.5 0.5-0.7 0.1-0.6 0.6-0.8 1.5-2-1.7-0.4-1.4 0.5-2.2 1.3-1.1 0.5 0.3 0.4 0.2 0.4 0.3 0.7 0.5 0.3 0.3 0.4 0.6 0.3 0.6 0.3 0.6z\"\n                id=\"ARC\" name=\"Ciudad de Buenos Aires\">\n            \u003c/path>\n            \u003cpath\n                d=\"M581.9 242.9l0.2 1.1 0.2 0.4 0.5 1.1 0.1 0.4 0 0.4-0.2 0.9 0 1.4 0 0.4-0.4 1.2-0.1 0.4-0.1 1.4-0.2 0.5-1.2 2.2-1.1 1.5-0.4 0.8-1 1.3-0.8 1.5-1.2 1.8-1.3 2.4-0.3 0.3-0.8 0.7-0.2 0.3-0.6 2.1-0.1 0-0.1 0.3-0.9 1.1-0.4 0.7-0.1 0.2-0.1 0-0.3 0.1-0.2 0.1-0.1 0.1-0.2 0.2-0.2 0.4-0.1 0-0.3 0.2-0.3 0.3-0.1 0.2-0.3 0.4-0.5 0.6-1.1 1.6-0.6 0.7-0.7 0.6-0.4 0.2-0.4 0.2-0.4 0.1-0.4 0.1-1.5 0-0.4 0-0.4 0-0.6 0.2-0.1 0-0.2 0.2-0.1 0.2 0 0.2 0 0.2 0.1 0.2-0.1 0 0 0.1 0 0.3 0 0.4-0.3 0.7-0.1 0.8 0 0.2-0.2 0.4-0.6 0.8-0.2 0.5 0 0.6 0.1 0.6 0.2 0.6 0.6 0.8 0.2 0.5 0.1 0.5-0.1 0.5-0.7 1.2-0.1 0.4-0.1 0.5 0.2 1.4 0 0.6-0.1 0.4-0.4 1.5-0.1 0.5-0.1 0.5 0.2 1.5-0.1 0.5-0.1 0.5-0.6 1.6-0.1 0.5 0 0.4 0.2 0.4 0.7 1.2 0.3 0.4 0.1 0.5 0.2 2.2 0.1 1 0.3 0.9 1.1 2.3 0.4 0.6 0.1 0 0.2 0.2 0.1 0.1 0.1 0.2 0.5 1.7 0.1 0.2 1.2 1.5 1.3 0.9 0.3 0.2 0.3 0.1 0.2 0.1 0.2 0.2 0.4 0.4 0.2 0.5 0.1 0.1 0.5 0.5 0.6 0.3 0.4 0.5 0 0.1 0 0.3 0 0.4-0.1 0.1-0.1 0.2-0.3 0.2-0.1 0.1-0.2 0.1-0.2 0-0.2 0.1-0.1 0 0 0.1-0.1 0.2-0.1 0.3 0 0.2 0 0.2 0 0.2 0.1 0.2 0 0.2-0.1 0.1-0.1 0.2-0.2 0.3-0.9 0.6-0.1 0.2 0 0.1-0.2 1.2-0.1 0.6-0.1 0.3-0.8 1.5-0.1 0.3-0.5 0.3-0.5 0.1-0.1 0-0.3 0.1-0.5-0.1-0.4-0.1-0.1-0.1-0.2-0.1-0.6-0.6-0.8-0.6-0.1 0-0.1-0.1-2 0-0.3-0.1-0.6-0.4-0.2 0-0.3-0.1-0.4 0-0.3 0.1-0.5 0.1-0.1 0.1-0.1 0-0.2 0.2-0.2 0.2-0.2 0.6 0.2 0.8-0.7 1.1-3.7 4.2-5 5.6-6.8 7.7-1.1 0-10.9 0-11.7 0.1 8.4-13.7 6.3-10.3 4.7-7.6 0.5-0.8 0.3 0.1 0.2 0 0.3-0.1 0.1 0 0.1-0.1 0.3-0.1 0.3-0.3 0.7-0.8 0.3-0.6 0.1-0.1 0.1-0.5 0-0.6 0-1.5 0.1-0.5 0.3-0.6 0.1-0.4 0-0.2 0-0.2 0-0.2-0.2-0.3 0-0.2-0.1-0.1-0.6-0.4-0.1-0.1 0-0.2-0.4-0.8-0.6-1.1 0-0.1-0.1-0.1-0.2 0-0.1-0.1-0.6-0.1-0.2 0-0.1-0.1 0-0.2 0-0.1 0.3-0.4 0.1-0.1 0.1-0.2 0-0.2 0-0.1 0.1-0.2 0-0.3-0.1-0.2-0.1-0.1-0.2-0.2-0.1-0.1-0.1-0.2-0.1-0.1 0-0.8-0.2-0.8-0.1-0.5-0.1-0.2-0.3-0.3-0.2-0.3-1.5-1.1-0.5-0.8-0.1-0.4-0.6-2.1-0.1-0.2-0.1-0.1-0.4-0.3-0.6-0.3-0.2-0.1-0.6-0.8-0.5-0.4-0.5-0.6 0-2 0.1-0.6 0.1-0.4 0.2-0.4 0.3-0.7 0-0.2 0-0.2-0.1-0.1-0.2-0.2-0.3-0.5 0-0.1 0-0.1-0.1-0.1-0.1-1.5 0-0.3 0.1-1.1 0-0.3 0-0.2 0-0.1-0.1-0.1-0.3-0.6 0-0.1 0-0.3 0.3-0.3 0.8-0.8 0.9-0.8 0.4-0.8 5.3-19.9 0.2-1.4-1-1.4-4.6-5.1-0.1-0.4-0.1-0.6 1-6.3 1.8-11.7 1-6.3 1.8-11.5 2-13.2 1.2-8.4 20 0.1 14.6-0.1 9.2 0 15.1 0-0.2 1-0.4 0.7-0.5 0.5-0.6 0.5-0.7 0.1-0.8 0-0.4 0.1-0.4 0.2-0.3 0.2-0.2 0.4-0.1 0.4 0 0.4 0 0.5 0.1 0.8 0 0.5-0.2 1.3 0.1 0.4 0.4 1.1 0.1 0.4-0.5 3 0.1 1.8-0.1 0.5-0.1 0.4-0.1 0.4-0.8 1.6-0.1 0.4 0 0.4 0 0.2 0 0.2 0 0.2-0.2 0.8 0 0.6-0.2 0.5-0.4 0.8-0.2 0.4-0.1 0 0 1.6-0.1 0.8-0.3 0.6-0.3 0.3-0.9 0.5-0.6 0.5-0.6 0.5-0.6 0.5-2 0.7-0.6 0.4-0.6 0.4-0.4 0.6-0.3 0.6-0.7 2.9-0.2 0.7 0 4.9-0.8 3.2-0.1 0.4-0.6 1.3-0.2 0.6 0.2 0.8 0.7 1.2 0.6 2 0.1 0.9 0 0.4-0.1 0.4-0.6 1.2-0.2 0.4-0.1 0.4 0 0.9-0.1 0.5-0.4 1.2 0 0.4 0.1 1.1z\"\n                id=\"ARS\" name=\"Santa Fe\">\n            \u003c/path>\n            \u003cpath\n                d=\"M449.5 146.8l6.1 1 0.7 0.1 0.2-0.1 0.1-0.1 0.1-0.1 0.1-0.1 0.1-0.2 0-0.1 0-0.1 0-0.2 0-0.8 0-0.3 0.1-0.5 0.2-0.4 0-0.5 0-0.9 0-0.3 0.1-0.3 0-0.1 0.1-0.1 0.2-0.1 0.1 0 0.1 0.1 0.5 0.2 0.1 0.1 1 0.3 0.5-0.1 0.3 0 2 0.5 0.3 0 0.1 0 0.1-0.1 1.1-0.6 0.6-0.2 0.2-0.1 0.2 0 0.1 0.1 0.1 0 0.1 0.1 0.3 0.6 0.1 0.6 0.2 0.3 0.1 0.3 0.3 0.2 4 1.6 0.3-0.1 0.2 0 0.4 0.1 0.4 0.3 0.7 0.3 0.4 0.1 0.3 0.1 0.1-0.1 0.3 0 0.2-0.1 0.1 0 0.4-0.3 0.4-0.4 0.2-0.1 1-0.4 0.7-0.1 1.1 0.3 0.3 0 4.4-0.1 0.1 1.6-0.1 0.7-0.7 2.5-0.1 0.2 0 0.2 0.4 2.4 0.1 1.7 0 0.9 0 0.4-0.1 0.1-1.3-0.2-0.3 0.1-0.1 0.2-0.6 2.2-0.1 0.2-0.1 0.2-0.1 0-0.3 0-0.3 0-0.1 0.1-0.2 0-0.1 0.4-0.3 1-0.7 2.9-0.3 0.6-0.1 0.1-0.2 0-0.1 0.2-0.2 0.2-0.1 0.2-0.1 0.2-0.3 1.3-0.2 1-0.6 1.7-0.4 0.5-0.1 0.1-0.5 1.4-0.1 0.2-0.1 0.1-0.5 0.1-0.2 0.1-0.3 0.3-1 1.2-0.3 0.3-1.3 1.5 0.1 0.1 0.3 0.2 0.4 0.1 0.3 0 0.4 0.2 0.4 0.3 0.1 0 0 0.2-0.1 0.2-0.2 0.4-0.1 0.2-0.1 0.1-0.2 0.1-0.1 0.1-0.1 0-0.1 0-0.2 0-0.4 0-0.1 0.1-0.2 0-0.2 0.7 0 0.5 0.9 2.1 0.5 1.2 0.1 0.3-0.1 0-0.3 0-0.1 0.1-0.2 0.2-0.6 1.9-0.2 0.4-0.2 0.2-0.2 0.1-0.3 0-0.2 0-0.3-0.1-0.2 0-0.1 0-0.3 0.1-0.2 0.2-0.6 0.3-0.4 0-0.3 0-0.3-0.1-0.4-0.2-0.4-0.3-0.4-0.4-0.3-0.2-0.3-0.2-0.2 0-0.2 0-1.7 1.1-0.6 0.7-0.7 0.5-0.2 0.1-0.5 0.8-0.5 1.1-0.1 0.2-0.3-0.1-1.7-2.2-0.2-0.3-0.3-0.9-0.2-1.2-0.2-0.7-0.1-0.1-0.2-0.2-0.9-0.5-0.4 0-0.2 0.1-0.2 0.1-0.5 0.2-0.4-0.3-0.1-0.1-0.2-0.2-0.1-0.3 0-0.5-0.3-0.9-0.1-0.3-0.1-0.1-0.3-0.2-0.2-0.1-0.3-0.3-0.1-0.1-0.1-0.2-0.1-0.2-0.1-1-0.3-0.6-0.7-3.4 0.2-0.6 0-0.1-0.1-0.2-0.1 0-0.1 0-0.6-0.1-1.5-0.9-0.3-0.1-0.7-0.1-0.4-0.1-0.4-0.1-0.2-0.2-0.1-0.1 0-0.1 0.1-0.1 0.5-0.8 0.4-0.9 0.6-0.7 0.5-0.4 0.4-0.5 0.1-0.2 0.1-0.1 0.1-0.2 0.1-0.3 0.4-0.7 0.5-0.7 0.7-0.7 1.4-1.5 0.6-0.9 0.2-0.6 0.1-0.3 0-0.3 0-1.3 0-0.3 0.3-1.4 0-0.2 0-0.3 0-0.2 0-0.2-0.1-0.1 0-0.1-0.1-0.2-0.1 0-0.1-0.1-0.9-0.5-1.4-1.1-0.7-0.7-0.3-0.2-0.5-0.2-0.5-0.2-0.4 0-0.5-0.2-0.3-0.2-0.3-0.5-0.1-0.3 0-0.2 0-0.4 0.4-1.1 0.5-1 0.1-0.6 0.1-0.5 0-0.4 0.1-0.5 0.1-0.3 0.3-0.3 0.2-0.3 0.2-0.1 0.1-0.5z\"\n                id=\"ART\" name=\"Tucumán\">\n            \u003c/path>\n            \u003cpath\n                d=\"M482 146l0.1-0.8 0.1-0.1 0.7-1.5 0.2-0.4 0-0.2 0-0.8 0.1-0.2 0.1-0.4 4.4-9.8 0.4-0.5 0.8 0.1 4 1.3 0.7 0.2 10.9 0.2 34.1 0 0.6 1.9 0.3 9.3 0 2.6 0 12.4 0 23.7 0 4.4-1.2 8.4-2 13.2-1.8 11.5-1 6.3-1.8 11.7-3.2-8.4-1-0.6-3.4-0.2-7 0.1-11.8 0-0.5-0.1-0.1-0.2-0.1-0.1 0-0.4 0-0.2 0-0.1-0.2-0.1-0.2-0.1-0.7-0.1-0.2 0-0.1-0.2 0-0.1 0.1-0.7 0-0.1 0-0.1 0-0.1-0.1-0.1-0.1-0.1-0.2 0-0.8 0.2-0.2-0.1-1.5-0.4-0.3-0.1-2.4 0.4-0.4 0-1.2-0.1-0.2 0-0.2-0.1-0.2-0.2-0.3-0.2-0.1-0.1-0.2-0.1-1.3-0.2-0.1-0.1-0.2-0.2-0.2-0.3-0.1-0.1-1.5-0.9-0.3-0.2-0.1-0.2 0-0.3 0.1-0.6-0.1-0.3 0-0.1-0.2-0.1-4.1-1-0.8 0-2.3 0.5-3.9 1.1-6 1.5-0.5-0.6-0.2-0.5 0-0.1-0.2-0.5-1.4-2.4-0.9-2.2-0.9-6.9 0.1-2-0.4-4.6 0-0.4-0.1-0.1-0.1-0.1-0.4-0.4-0.8-0.5-0.2 0-0.1-0.1 0-0.1-0.1-0.1 0-0.8 0-0.2 0.1-0.1 0.4-0.2 0.1-0.1 0.2-0.5 0.3-0.5 0.5-0.5 0.3-0.4 0.2-0.6 0.2-1.3-0.2-3.5-1.8-8.6 0.2-0.2 0.3-0.1 0.1 0 0.2 0 0.3 0.1 0.2 0 0.3 0 0.2-0.1 0.2-0.2 0.2-0.4 0.6-1.9 0.2-0.2 0.1-0.1 0.3 0 0.1 0-0.1-0.3-0.5-1.2-0.9-2.1 0-0.5 0.2-0.7 0.2 0 0.1-0.1 0.4 0 0.2 0 0.1 0 0.1 0 0.1-0.1 0.2-0.1 0.1-0.1 0.1-0.2 0.2-0.4 0.1-0.2 0-0.2-0.1 0-0.4-0.3-0.4-0.2-0.3 0-0.4-0.1-0.3-0.2-0.1-0.1 1.3-1.5 0.3-0.3 1-1.2 0.3-0.3 0.2-0.1 0.5-0.1 0.1-0.1 0.1-0.2 0.5-1.4 0.1-0.1 0.4-0.5 0.6-1.7 0.2-1 0.3-1.3 0.1-0.2 0.1-0.2 0.2-0.2 0.1-0.2 0.2 0 0.1-0.1 0.3-0.6 0.7-2.9 0.3-1 0.1-0.4 0.2 0 0.1-0.1 0.3 0 0.3 0 0.1 0 0.1-0.2 0.1-0.2 0.6-2.2 0.1-0.2 0.3-0.1 1.3 0.2 0.1-0.1 0-0.4 0-0.9-0.1-1.7-0.4-2.4 0-0.2 0.1-0.2 0.7-2.5 0.1-0.7-0.1-1.6z\"\n                id=\"ARG\" name=\"Santiago del Estero\">\n            \u003c/path>\n            \u003cpath\n                d=\"M435.5 280.1l1.4 0.3 0.5 0.2 0.6 0.3 0.2 0.1 0.1 0 0.2 0 0.4 0 0.4-0.2 0.2-0.1 0.1 0.1 0.2 0.1 0.5 0.3 0.1 0 1.1-0.2 0.2 0 0.2 0.1 0.3 0.1 0.5 0.3 0.2 0 0.2 0 0.7-0.2 0.3 0 1 0.1 1-0.1 1.1-0.4 0.8-0.5 0.5-0.2 1-0.2 0.8 0 1 0.2 0.2 0 0.1 0.1 0.3 0.2 0.2 0.1 0.1 0 0.4 0.1 1 0 2-0.4 1.8 0 0.7 0.2 1 0.5 5.8 3.6 0.6 0.7 0.6 0.5 0.1 0.2 0.1 0.2 0.1 0.4 0 0.1 0 0.4 0 0.3 0 0.3 0.2 0.5 0.2 0.4 0.3 0.5 0 0.1 0.1 0.3 0 1 0 0.2 0 0.2 0.1 0.1 0.1 0.1 0.3 0.1 2.2-0.3 2.1-0.6 0.4-0.1 0.1 0 0.1 0 0.2 0.1 0.1 0.1 0.1 0 0 0.3 0.1 0.3 0 0.7 0 0.7-0.1 0.6 0 0.6 0 0.2 0.1 0.3 0.5 0.9 0.1 0.5 0.1 0.4 0.1 0.5 0.1 0.2 0 0.2-0.1 0.8-0.1 0.7-0.5 1.1-0.1 1-0.1 0.2-0.1 0.2-0.1 0.1-0.3 0.3-0.1 0.2 0 0.1 0 0.3 0 0.4 0 0.1-0.1 0.2-0.3 0.5 0 0.2-0.1 0.2 0 0.9 0 0.2-0.1 0.2-0.8 1.5 0 0.2-0.1 0.2 0.1 0.3 0.1 0.4 0 0.2-0.1 0.3-0.5 1.1-0.1 0.3 0 0.4 0.2 0.5 0 0.2 0 0.1-0.1 0.2-0.2 0.1-0.1 0.1-0.5 0.1-0.2 0-0.1 0.1 0 0.1-0.1 0.1-0.6 1.1-0.1 0.3-0.1 0.2 1 18.8 0 26 0 0.1-0.1 21.4 0 4-0.1 0-0.8 0-18.5 0-0.8 0-11.4 0-0.2-0.1-0.1-0.8 0-0.4 0.3-1.2 0.1-1.9 0.9-4 0.2-2.6 0.7-1.4 0.1-0.5 0-2.3 0.3-1.6 0-0.4-0.3-1.6 0.1-0.1 0.1-0.2 0.1-0.3 0-0.3-0.1-0.2-0.1-0.2-0.2-0.3 0.4-1.5 0-0.4-0.1-0.4-0.4-0.8-0.1-0.3-0.1-0.4-0.3-1 0-0.3 0.2-1.3-0.1-0.5-0.5-1.9-2.5-4.9-0.9-1.1-0.2-0.4-0.1-0.5-0.5-1.6-0.1-2.2-0.2-0.5-0.3-0.2-0.2-0.4 0.3-0.5-0.3-0.5 0-1.9-0.2-0.6 0-0.3 0.3-0.5 0.1-0.4 0.1-0.1 0.1 0 0.3 0.2 0.1 0 0.3-0.4 0.1-0.5 0.1-1.3 0.1-0.8 0-0.4-0.4-0.6-0.1-0.8-0.2-0.4-0.3-0.2-0.3-0.2-0.3-0.4-0.2-1.1-0.2-0.5-0.4-0.3-0.3-0.3-0.7-0.5-0.4-0.3-0.2-0.3 0-0.5-0.5-1.7-0.5-0.8-0.3-1.1-0.1-0.3-0.3-0.8-0.1-0.3-0.4-0.4-2-3.4-0.2-0.6 0-0.5 0-1.1 0-0.4-0.5-1.2 0-0.9-0.2-0.2-0.1-0.7 0.1-1.9-0.1-2.3-0.2-0.5-0.1-0.2 0-0.3 0.1-0.5 0-0.3-0.4-1-0.2-0.7 0.1-0.3 0.4-0.3 0-0.5-0.3-1.1 0.1-0.2 0.1-0.7 0.4-0.7-0.1-0.3-0.2-0.3-0.1-0.4-0.1-0.4-0.2-0.2-0.2-0.2-0.2-0.3-0.2-0.2-0.1-0.4-0.4-2-0.1-0.3 0-0.4-0.3-0.7-0.1-0.7-0.1-0.2-0.1-0.2-0.1-0.2-0.1-0.1 0-0.4 0-0.2-0.2-0.3-0.2-0.2-0.5-0.4-0.5-2.2-0.1-1.1 0-1.6 0-0.8 0-1.5 0-0.4-0.1-0.5 0.1-0.2 0-0.3 0.3-1.1 0.1-0.1 0-0.2-0.1-0.3 0-0.2-0.1-0.1 0-0.1 0.1-0.4-0.1-0.2-0.1-0.6 0-0.3 0-0.1 0-0.2 0.1-0.2 0.1-0.2 0.2-0.2 0.5-0.3 0.9 0.2 0.6 0.2 0.3 0 0.5 0.1 1.7-0.2 0.7-0.2 0.2 0 0.3 0 0.4 0.1 0.3 0.1 0.2 0.1 0.2 0.3 0.1 0 0.1 0.1 0.2 0 0.7 0.2 5.3-0.3z\"\n                id=\"ARD\" name=\"San Luis\">\n            \u003c/path>\n            \u003cpath\n                d=\"M404.1 423.4l0-18.9-0.2-14.3-0.6-3.1-0.1-0.3-0.1-0.4 0.1-1.1 0.2-1.7 0.3-0.3 0.4-0.2 23 0 1.6 0 9.2 0 11.4 0 0.8 0 18.5 0 0.8 0 0.1 0 0-4 0.1-21.4 12.4 0 11 0 11.8 0 0 6.9 0 5.7-0.1 11.5 0 0.9 0 10.7 0 5.8 0 5.8 0 11.3 0.1 11.7-0.1 1.2 0.1 12.9 0 14.7-0.1 13.3-1.8-0.2-0.8-0.3-0.6-0.6-2.7-1.9-0.7-0.3-0.4-0.5-0.5-0.9-0.3-0.3-0.3-0.2-0.8-0.5-1.4-0.3-0.4-0.2-1.8-2.2-0.3-0.3-1-0.1-0.4-0.2-1.5-1-6.7-2.6-1.5 0-5.7-1.1-0.4 0.2-0.7-0.2-1.5 0.2-0.5-0.4-0.2 0-2.8 0-3.1 0.6-1-0.1-0.9 0.4-0.3 0-0.3-0.1-0.8-0.6-1.8-0.7-1.1-0.2-0.6 0-0.4 0.3-0.3 0.3-0.5 0.3-0.4 0.2-0.4 0-0.2-0.1-0.2-0.2-0.2-0.2-0.3-0.1-0.9 0-0.2 0-0.4-0.4-0.2-0.1-0.3-0.1-0.8-0.1-0.7-0.3-0.6-0.1-0.4-0.3-0.2 0-5.3-0.7-2.8 0.5-0.9 0-2.4-0.7-0.6 0-0.5-0.2-0.2-0.4-0.2-1.3-0.2-0.8-0.5-0.7-0.7-0.6-0.7-0.4-0.9-0.2-0.2-0.1-0.4-0.3-0.1-0.1-0.2-0.1-0.8-0.5-1-0.1-0.4-0.2-0.7-0.5-0.9-0.2-2.1-1.1-0.2 0-0.1-0.2-0.3-0.4-0.3-0.3-0.8-1.1-0.5-1.4 0-0.3 0-0.6-0.1-0.4-0.2-0.4-0.5-0.2-0.4 0-1.8 0.3-0.9 0.6-0.6 0.2-1.5-0.2-0.6 0.3-1.5 0.1-0.8-0.4-0.7-0.7-0.6-0.8-1.1-2.4-0.6-0.6-0.8-0.4-0.2 0-0.6 0.2-0.2 0-0.3-0.3-0.2 0-0.2-0.2-0.2-0.6-0.1-0.5-0.1-0.5 0.1-1.3 0.5-0.9 0.6-0.6 1.4-1 0.5-0.7 0.3-1 0-1.2-0.3-0.8-0.5-0.9-0.6-0.8-0.6-0.5-0.9-0.5-8.2-1.1z\"\n                id=\"ARL\" name=\"La Pampa\">\n            \u003c/path>\n            \u003cpath\n                d=\"M463 238.1l4.5-1.2 1-0.6 1.8-1.9 2.2-2.5 0.2-0.4 0.1-0.5-0.6-5.5 0.2-0.8 1.4-0.5 6-1.5 3.9-1.1 2.3-0.5 0.8 0 4.1 1 0.2 0.1 0 0.1 0.1 0.3-0.1 0.6 0 0.3 0.1 0.2 0.3 0.2 1.5 0.9 0.1 0.1 0.2 0.3 0.2 0.2 0.1 0.1 1.3 0.2 0.2 0.1 0.1 0.1 0.3 0.2 0.2 0.2 0.2 0.1 0.2 0 1.2 0.1 0.4 0 2.4-0.4 0.3 0.1 1.5 0.4 0.2 0.1 0.8-0.2 0.2 0 0.1 0.1 0.1 0.1 0 0.1 0 0.1 0 0.1-0.1 0.7 0 0.1 0.1 0.2 0.2 0 0.7 0.1 0.2 0.1 0.2 0.1 0 0.1 0 0.2 0 0.4 0.1 0.1 0.1 0.2 0.5 0.1 11.8 0 7-0.1 3.4 0.2 1 0.6 3.2 8.4-1 6.3 0.1 0.6 0.1 0.4 4.6 5.1 1 1.4-0.2 1.4-5.3 19.9-0.4 0.8-0.9 0.8-0.8 0.8-0.3 0.3 0 0.3 0 0.1 0.3 0.6 0.1 0.1 0 0.1 0 0.2 0 0.3-0.1 1.1 0 0.3 0.1 1.5 0.1 0.1 0 0.1 0 0.1 0.3 0.5 0.2 0.2 0.1 0.1 0 0.2 0 0.2-0.3 0.7-0.2 0.4-0.1 0.4-0.1 0.6 0 2 0.5 0.6 0.5 0.4 0.6 0.8 0.2 0.1 0.6 0.3 0.4 0.3 0.1 0.1 0.1 0.2 0.6 2.1 0.1 0.4 0.5 0.8 1.5 1.1 0.2 0.3 0.3 0.3 0.1 0.2 0.1 0.5 0.2 0.8 0 0.8 0.1 0.1 0.1 0.2 0.1 0.1 0.2 0.2 0.1 0.1 0.1 0.2 0 0.3-0.1 0.2 0 0.1 0 0.2-0.1 0.2-0.1 0.1-0.3 0.4 0 0.1 0 0.2 0.1 0.1 0.2 0 0.6 0.1 0.1 0.1 0.2 0 0.1 0.1 0 0.1 0.6 1.1 0.4 0.8 0 0.2 0.1 0.1 0.6 0.4 0.1 0.1 0 0.2 0.2 0.3 0 0.2 0 0.2 0 0.2-0.1 0.4-0.3 0.6-0.1 0.5 0 1.5 0 0.6-0.1 0.5-0.1 0.1-0.3 0.6-0.7 0.8-0.3 0.3-0.3 0.1-0.1 0.1-0.1 0-0.3 0.1-0.2 0-0.3-0.1-0.5 0.8-4.7 7.6-6.3 10.3-8.4 13.7-10.1-0.1-0.7 0.9-0.1 4.1-0.1 10.7-11.8 0-11 0-12.4 0 0-0.1 0-26-1-18.8 0.1-0.2 0.1-0.3 0.6-1.1 0.1-0.1 0-0.1 0.1-0.1 0.2 0 0.5-0.1 0.1-0.1 0.2-0.1 0.1-0.2 0-0.1 0-0.2-0.2-0.5 0-0.4 0.1-0.3 0.5-1.1 0.1-0.3 0-0.2-0.1-0.4-0.1-0.3 0.1-0.2 0-0.2 0.8-1.5 0.1-0.2 0-0.2 0-0.9 0.1-0.2 0-0.2 0.3-0.5 0.1-0.2 0-0.1 0-0.4 0-0.3 0-0.1 0.1-0.2 0.3-0.3 0.1-0.1 0.1-0.2 0.1-0.2 0.1-1 0.5-1.1 0.1-0.7 0.1-0.8 0-0.2-0.1-0.2-0.1-0.5-0.1-0.4-0.1-0.5-0.5-0.9-0.1-0.3 0-0.2 0-0.6 0.1-0.6 0-0.7 0-0.7-0.1-0.3 0-0.3-0.1 0-0.1-0.1-0.2-0.1-0.1 0-0.1 0-0.4 0.1-2.1 0.6-2.2 0.3-0.3-0.1-0.1-0.1-0.1-0.1 0-0.2 0-0.2 0-1-0.1-0.3 0-0.1-0.3-0.5-0.2-0.4-0.2-0.5 0-0.3 0-0.3 0-0.4 0-0.1-0.1-0.4-0.1-0.2-0.1-0.2-0.6-0.5-0.6-0.7-5.8-3.6-1-0.5-0.7-0.2-1.8 0 0-6.4-0.1-8.5 0-4.2 0.2-1.5 1.4-4.1 0.3-0.8 0.4-1.2 1.7-5.1 0-0.4 0.2-0.7 0.5-1.7 0.3-0.9 0.1-0.3 0.4-0.7 0.3-0.7 1.7-5z\"\n                id=\"ARX\" name=\"Córdoba\">\n            \u003c/path>\n        \u003c/g>\n\n        \u003cg id=\"points\">\n        \n        \u003c/g>\n        \u003cg id=\"label_points\">\n            \u003ccircle r='10' name=\"Entre Ríos\" cx=\"588.8\" cy=\"287.9\" data-province=\"ARE\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Salta\" cx=\"463.3\" cy=\"124.5\" data-province=\"ARA\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Jujuy\" cx=\"452.1\" cy=\"68.9\" data-province=\"ARY\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Formosa\" cx=\"581.2\" cy=\"120.3\" data-province=\"ARP\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Misiones\" cx=\"693.4\" cy=\"158.5\" data-province=\"ARN\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Chaco\" cx=\"563.5\" cy=\"160.1\" data-province=\"ARH\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Corrientes\" cx=\"619.8\" cy=\"204\" data-province=\"ARW\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Catamarca\" cx=\"423.8\" cy=\"168.7\" data-province=\"ARK\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"La Rioja\" cx=\"429.4\" cy=\"223.5\" data-province=\"ARF\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"San Juan\" cx=\"391.6\" cy=\"254.2\" data-province=\"ARJ\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Mendoza\" cx=\"401.6\" cy=\"345.1\" data-province=\"ARM\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Neuquén\" cx=\"374.8\" cy=\"447.5\" data-province=\"ARQ\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Chubut\" cx=\"396.6\" cy=\"599.8\" data-province=\"ARU\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Río Negro\" cx=\"431.5\" cy=\"494.6\" data-province=\"ARR\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Santa Cruz\" cx=\"361.1\" cy=\"736.4\" data-province=\"ARZ\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Tierra del Fuego\" cx=\"408.1\" cy=\"926.1\" data-province=\"ARV\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Buenos Aires\" cx=\"568.1\" cy=\"394\" data-province=\"ARB\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"CABA\" cx=\"607\" cy=\"348.5\" data-province=\"ARC\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Santa Fe\" cx=\"558.1\" cy=\"240.4\" data-province=\"ARS\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Tucumán\" cx=\"465.2\" cy=\"160.5\" data-province=\"ART\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Santiago del Estero\" cx=\"506.7\" cy=\"180.8\" data-province=\"ARG\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"San Luis\" cx=\"450.5\" cy=\"322\" data-province=\"ARD\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"La Pampa\" cx=\"461.2\" cy=\"419.1\" data-province=\"ARL\">\n            \u003c/circle>\n            \u003ccircle r='10' name=\"Córdoba\" cx=\"500.2\" cy=\"279.7\" data-province=\"ARX\">\n            \u003c/circle>\n        \u003c/g>\n\n        \u003cg class='dots'>\u003c/g>\n    \u003c/svg>"

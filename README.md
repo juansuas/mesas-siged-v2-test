@@ -15,6 +15,8 @@ El administrador, el Excel editable, los borradores, los respaldos y los archivo
 
 ## Contenidos
 
-Incluye 24 jurisdicciones, 25 desplegables, 14 publicaciones y 10 mesas. La clasificación territorial reproduce la versión anterior y no implica una actualización del relevamiento. Los resúmenes de publicaciones están desactivados; el campo se conserva para uso futuro y no es obligatorio cargarlos; la séptima mesa no tiene minuta disponible.
+Incluye 24 jurisdicciones actualizadas desde el Excel suministrado en diciembre de 2026, 25 desplegables, 17 publicaciones y 12 mesas. Las fechas de referencia se muestran por jurisdicción cuando están disponibles. Los resúmenes de publicaciones están desactivados; el campo se conserva para uso futuro y no es obligatorio cargarlos; la séptima mesa tiene disponible su agenda, identificada como tal.
 
 Los documentos y enlaces institucionales conservan sus respectivas fuentes y autorías.
+
+El pie incluye un carrusel manual con diez fotos seleccionadas de los encuentros. No tiene reproducción automática. Los fondos y círculos decorativos por sección respetan la preferencia de movimiento reducido.
