@@ -40,14 +40,9 @@ if(photosTrack){
  belt.append(set,duplicate);photosTrack.append(belt);
  const duration=Math.max(1,photos.length)*8000;
  const motion=belt.animate([{transform:'translate3d(0,0,0)'},{transform:'translate3d(-50%,0,0)'}],{duration,iterations:Infinity,easing:'linear'});
- const toggle=$('photos-toggle'),reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
- let paused=reducedMotion.matches;
- function update(){if(paused)motion.pause();else motion.play();toggle.textContent=paused?'Reproducir':'Pausar';toggle.setAttribute('aria-label',paused?'Reproducir animación de fotografías':'Pausar animación de fotografías');}
- function advance(direction){const current=Number(motion.currentTime)||0;motion.currentTime=((current+direction*8000)%duration+duration)%duration;}
- $('photos-prev').onclick=()=>advance(-1);$('photos-next').onclick=()=>advance(1);
- toggle.onclick=()=>{paused=!paused;update();};
- photosTrack.addEventListener('keydown',event=>{if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();advance(event.key==='ArrowRight'?1:-1);}});
- reducedMotion.addEventListener('change',event=>{if(event.matches){paused=true;update();}});
+ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+ function update(){if(reducedMotion.matches)motion.pause();else motion.play();}
+ reducedMotion.addEventListener('change',update);
  // Load the full selection as the gallery approaches the viewport, avoiding gaps in the loop.
  if('IntersectionObserver' in window){const preload=new IntersectionObserver(entries=>{if(entries[0].isIntersecting){belt.querySelectorAll('img').forEach(img=>img.loading='eager');preload.disconnect();}},{rootMargin:'500px'});preload.observe(photosTrack);}
  update();

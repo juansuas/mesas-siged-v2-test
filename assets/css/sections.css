@@ -26,14 +26,14 @@
 .gallery-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:20px}
 .gallery-heading .eyebrow{font-size:.7rem;margin-bottom:10px}
 .gallery-heading h2{font-size:1.35rem;letter-spacing:-.015em;margin:0}
-.gallery-controls{display:flex;gap:8px;flex:none}
-.gallery-controls button{font-size:.875rem;padding:6px 12px;background:#fff9}
-.gallery-controls button:disabled{cursor:default;opacity:.35}
+
+
+
 .photos-track{overflow:hidden;padding:3px 0 8px;--photo-width:272px;touch-action:pan-y}.photos-belt{display:flex;width:max-content;will-change:transform}.photos-set{display:flex;flex:none;gap:16px;padding-right:16px}
 .photo-frame{flex:0 0 var(--photo-width);width:var(--photo-width);margin:0;overflow:hidden;border-radius:10px;background:#e1e9e0;aspect-ratio:3/2}
 .photo-frame img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 40%;transition:filter .25s}
 .gallery-note{font-size:.77rem;color:var(--muted);margin:8px 0 0}
 @media(max-width:1000px){.photos-track{--photo-width:230px}}
-@media(max-width:760px){.section::before{width:240px;height:240px;right:-135px;opacity:.10}.section::after{width:220px;height:220px;left:-170px}.gallery-heading{align-items:flex-end;gap:14px}.gallery-controls button{font-size:.875rem;padding:5px 8px}.photos-track{--photo-width:220px}.gallery-heading h2{font-size:1.15rem}}
-@media(max-width:440px){.photos-track{--photo-width:250px}.gallery-heading .eyebrow{letter-spacing:.08em}.gallery-heading h2{font-size:1.1rem}.gallery-heading{flex-wrap:wrap}.gallery-controls{margin-left:auto}}
+@media(max-width:760px){.section::before{width:240px;height:240px;right:-135px;opacity:.10}.section::after{width:220px;height:220px;left:-170px}.gallery-heading{align-items:flex-end;gap:14px}.photos-track{--photo-width:220px}.gallery-heading h2{font-size:1.15rem}}
+@media(max-width:440px){.photos-track{--photo-width:250px}.gallery-heading .eyebrow{letter-spacing:.08em}.gallery-heading h2{font-size:1.1rem}.gallery-heading{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.section::before,.section::after{animation:none!important}}
